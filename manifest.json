@@ -750,12 +750,12 @@
       "sha256": "8b3107ceae02133e822f272b8570b3c6a8ed7c332e00c16640a27840648c97b6"
     },
     "LICENSE-DOCS.md": {
-      "bytes": 1263,
-      "sha256": "b16a2b7e1d759f998e64091b89ad4ea8a4296044580ca96ac17ff6d1c5667bfa"
+      "bytes": 5050,
+      "sha256": "7acfc6db804ade3a3ee0cd33e3b9c19eeb8d7fcd3781fb64cdb7b02dbe23ea41"
     },
     "LICENSING.md": {
-      "bytes": 2338,
-      "sha256": "a472eb31892230e438079b45e8807201b728eaaeb934b153d4ff1d0781dc9725"
+      "bytes": 2447,
+      "sha256": "6877ab58e322e000ebff1e0fd3ece313a5efcb6d01540c21cf5d9ca513b8a4cf"
     },
     "manual/01-runtime.md": {
       "bytes": 9105,
@@ -998,8 +998,8 @@
       "sha256": "753cdc2dfb011c21f0fbf3ae733ac0841bc0cc8192cd93c05b44d9f014ebc455"
     },
     "site/data.js": {
-      "bytes": 1422912,
-      "sha256": "f9993a7a12d1695f4a8416b7b6cca92b74b31d5e89e8f35a274c5103a61df0b8"
+      "bytes": 1432262,
+      "sha256": "8c43bb8cf658632be41702182785f81b312ab1acfdfb8e17c2297fb5864359f4"
     },
     "site/diagram.js": {
       "bytes": 8382,
