@@ -1,0 +1,8 @@
+[
+  [0.25, "log example_pos"],
+  [0.50, "trigger example_request"],
+  [0.95, "log example_pos"],
+  [1.05, "shot midway.png"],
+  [3.00, "log example_pos"],
+  [3.15, "shot end.png"]
+]

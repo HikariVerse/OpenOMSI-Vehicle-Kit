@@ -1,0 +1,108 @@
+' Isolated teaching rig. No wheel, brake or passenger control is connected.
+{init}
+0 (S.L.bench_power) (S.L.bench_ready) (S.L.bench_target) (S.L.bench_pos)
+0 (S.L.bench_permit) (S.L.bench_busy) (S.L.bench_demand) (S.L.bench_output)
+0 (S.L.bench_accepted) (S.L.bench_denied)
+"OFF-000" (S.$.bench_status)
+{end}
+
+{trigger:bench_on}
+1 (S.L.bench_power)
+{end}
+
+{trigger:bench_arm}
+(L.L.bench_power) (L.L.bench_pos) 0.001 < && (L.L.bench_target) ! &&
+{if}
+ 1 (S.L.bench_ready)
+{else}
+ (M.L.bench_refuse)
+{endif}
+{end}
+
+{trigger:bench_request}
+(L.L.bench_power) (L.L.bench_busy) ! &&
+{if}
+ (L.L.bench_target) ! (S.L.bench_target)
+ (L.L.bench_accepted) 1 + (S.L.bench_accepted)
+{else}
+ (M.L.bench_refuse)
+{endif}
+{end}
+
+{trigger:bench_occupy}
+1 (S.L.bench_busy)
+(L.L.bench_power) (L.L.bench_pos) 0.001 > &&
+{if}
+ 1 (S.L.bench_target)
+{endif}
+{end}
+
+{trigger:bench_clear}
+0 (S.L.bench_busy)
+{end}
+
+{trigger:bench_load}
+0.75 (S.L.bench_demand)
+{end}
+
+{trigger:bench_unload}
+0 (S.L.bench_demand)
+{end}
+
+{trigger:bench_reset}
+0 (S.L.bench_power) (S.L.bench_ready) (S.L.bench_target) (S.L.bench_demand)
+{end}
+
+{macro:bench_refuse}
+(L.L.bench_denied) 1 + (S.L.bench_denied)
+{end}
+
+{frame}
+(M.L.bench_travel)
+(M.L.bench_guard)
+(M.L.bench_display)
+{end}
+
+{macro:bench_travel}
+' A bench spring returns to zero when de-energized. No claim for passenger doors.
+(L.L.bench_target)
+{if}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * + 1 min (S.L.bench_pos)
+{else}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * - 0 max (S.L.bench_pos)
+{endif}
+(L.L.bench_pos) 0.999 > (S.L.bench_arrived)
+{end}
+
+{macro:bench_guard}
+(L.L.bench_power) (L.L.bench_ready) &&
+(L.L.bench_target) ! && (L.L.bench_pos) 0.001 < &&
+(L.L.bench_busy) ! && (S.L.bench_permit)
+(L.L.bench_demand) 0 max 1 min (F.L.bench_map)
+(L.L.bench_permit) * (S.L.bench_output)
+{end}
+
+{macro:bench_display}
+(L.L.bench_power) !
+{if}
+ "OFF"
+{else}
+ (L.L.bench_busy)
+ {if}
+  "PAX"
+ {else}
+  (L.L.bench_target) (L.L.bench_pos) 0.001 >= ||
+  {if}
+   "LCK"
+  {else}
+   (L.L.bench_permit)
+   {if}
+    "RUN"
+   {else}
+    "AUX"
+   {endif}
+  {endif}
+ {endif}
+{endif}
+"-" $+ (L.L.bench_output) 0.5 + trunc "03" $IntToStrEnh $+ (S.$.bench_status)
+{end}

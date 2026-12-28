@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; object-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<title>OpenOMSI 车辆工坊</title>
+<link rel="stylesheet" href="site/style.css"><link rel="icon" href="data:,">
+<script defer src="site/data.js"></script><script defer src="site/diagram.js"></script><script defer src="site/figures.js"></script><script defer src="site/ui.js"></script></head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header id="mast"><div class="mastline contained">
+<a href="#/" class="brand" aria-label="车辆工坊首页"><svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M5 30V9q0-6 6-6h12q6 0 6 6v21q-12 3-24 0Z" stroke-width="2.7"/><path d="M6 10h22M5 22h24M2 12v6m30-6v6M9 32v3m16-3v3M14 6.5h6" stroke-width="2.4"/><path stroke="#e07435" stroke-width="3" d="M9 26h2m12 0h2"/></g></svg><span><b>车辆工坊</b><small>openOMSI</small></span></a>
+<nav id="menu" aria-label="主导航"></nav>
+<button id="searchAct" aria-label="搜索全书 · Ctrl K"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span><kbd>Ctrl K</kbd></button>
+<button id="more" aria-label="显示导航" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+</div><div id="progress"></div></header>
+<main id="main" tabindex="-1">
+<div class="contained content"><h1>OpenOMSI 车辆工坊</h1>
+<p>若浏览器禁用本地脚本，可直接阅读 <a href="README.md">总索引</a>、<a href="start/README.md">新项目第一小时</a>、<a href="start/prompt.md">新车型开工提示词</a>，也可在根目录运行 <code>python -B -X utf8 tools/find.py 门阀</code>。</p></div></main>
+<footer class="contained"><span>车辆工坊　/　openOMSI 0.3.62 / 0.3.64 · K9B × NJL6108EVF</span><nav><a href="#/README">总索引</a><a href="#/start/handoff">交接演练</a><a href="#/NOTICE">来源与使用边界</a><button data-top>回顶部 ↑</button></nav></footer>
+<dialog id="finder" aria-labelledby="s-label">
+<div class="query"><label id="s-label" for="q">搜索</label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="试试门阀、空屏、F61 或 DOOR-01"><button class="dismiss" data-close aria-label="关闭搜索">×</button></div>
+<div id="scopes" class="choices"></div>
+<div id="hits"></div>
+<div class="queryFoot"><span id="found" aria-live="polite"></span><span>↑ ↓ 选择　Enter 打开　Esc 退出</span></div>
+</dialog>
+<dialog id="ref" aria-labelledby="refTitle"></dialog>
+<dialog id="photo" aria-label="查看实测原图"></dialog>
+<div id="toast" role="status"></div>
+</body></html>

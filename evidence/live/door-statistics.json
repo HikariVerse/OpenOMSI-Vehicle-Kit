@@ -1,0 +1,353 @@
+{
+  "method": "tools/soundcheck.py + examples/door-windows.json",
+  "pairs": {
+    "driver": {
+      "old": "oldDrA",
+      "new": "mixBDrive",
+      "reference": {
+        "file": "take.wav",
+        "sha256": "0e111aaa8dc8e9652556f9fc6e36af99461448979fe39b31cd0dc506d94c5a83",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -34.88086505462838,
+        "peak_dbfs": -12.197398134489507,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -12.077923758413098
+      },
+      "clip": {
+        "file": "take.wav",
+        "sha256": "dab7c7c4739e16f650d10d789846e61cae49a94e816a839d1d89b742a3427015",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -30.849137348928007,
+        "peak_dbfs": -9.070152858632628,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -9.013220869084929
+      },
+      "events": {
+        "front_open": {
+          "new_dbfs": -28.35583,
+          "ref_dbfs": -33.49829,
+          "delta_db": 5.14246,
+          "delta_K_db": 5.45509,
+          "new_K": -26.78515,
+          "new_K_peak400": -21.77367,
+          "new_K_first1120": -23.82056
+        },
+        "front_shut": {
+          "new_dbfs": -28.35822,
+          "ref_dbfs": -33.15571,
+          "delta_db": 4.7975,
+          "delta_K_db": 4.18261,
+          "new_K": -26.52568,
+          "new_K_peak400": -22.30521,
+          "new_K_first1120": -24.159
+        },
+        "rear_open": {
+          "new_dbfs": -32.98354,
+          "ref_dbfs": -36.07174,
+          "delta_db": 3.0882,
+          "delta_K_db": 3.60483,
+          "new_K": -31.6925,
+          "new_K_peak400": -27.436,
+          "new_K_first1120": -28.99732
+        },
+        "rear_shut": {
+          "new_dbfs": -32.55069,
+          "ref_dbfs": -34.99062,
+          "delta_db": 2.43993,
+          "delta_K_db": 2.11831,
+          "new_K": -30.56456,
+          "new_K_peak400": -25.71444,
+          "new_K_first1120": -29.96628
+        }
+      },
+      "pairs_b_minus_a": {
+        "front": {
+          "new_dbfs": -0.00239,
+          "new_K": 0.25947,
+          "new_K_peak400": -0.53154,
+          "new_K_first1120": -0.33844
+        },
+        "rear": {
+          "new_dbfs": 0.43285,
+          "new_K": 1.12794,
+          "new_K_peak400": 1.72156,
+          "new_K_first1120": -0.96896
+        }
+      }
+    },
+    "saloon": {
+      "old": "oldPaA",
+      "new": "mixBAisle",
+      "reference": {
+        "file": "take.wav",
+        "sha256": "1d798167cc58f466bc69078e3352b9f9ab567b633426aaad1d498b205ffc10a3",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -33.82380812861289,
+        "peak_dbfs": -12.242857099910882,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -12.151313997320878
+      },
+      "clip": {
+        "file": "take.wav",
+        "sha256": "5fb8c4ea4215a39421fd3fae75a3dee0d60793237e5c04f626f533c4142a0c60",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -29.023837553002615,
+        "peak_dbfs": -7.586006977423741,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -7.580479602392672
+      },
+      "events": {
+        "front_open": {
+          "new_dbfs": -32.42151,
+          "ref_dbfs": -36.37484,
+          "delta_db": 3.95332,
+          "delta_K_db": 4.53826,
+          "new_K": -31.06145,
+          "new_K_peak400": -26.35056,
+          "new_K_first1120": -28.2419
+        },
+        "front_shut": {
+          "new_dbfs": -32.23628,
+          "ref_dbfs": -35.77387,
+          "delta_db": 3.53759,
+          "delta_K_db": 3.27036,
+          "new_K": -30.52556,
+          "new_K_peak400": -26.81303,
+          "new_K_first1120": -28.5795
+        },
+        "rear_open": {
+          "new_dbfs": -25.99873,
+          "ref_dbfs": -31.32371,
+          "delta_db": 5.32498,
+          "delta_K_db": 5.60446,
+          "new_K": -24.34651,
+          "new_K_peak400": -19.47763,
+          "new_K_first1120": -21.40535
+        },
+        "rear_shut": {
+          "new_dbfs": -26.08043,
+          "ref_dbfs": -31.34491,
+          "delta_db": 5.26448,
+          "delta_K_db": 4.90765,
+          "new_K": -24.44511,
+          "new_K_peak400": -19.64538,
+          "new_K_first1120": -21.90286
+        }
+      },
+      "pairs_b_minus_a": {
+        "front": {
+          "new_dbfs": 0.18523,
+          "new_K": 0.53589,
+          "new_K_peak400": -0.46247,
+          "new_K_first1120": -0.3376
+        },
+        "rear": {
+          "new_dbfs": -0.0817,
+          "new_K": -0.0986,
+          "new_K_peak400": -0.16775,
+          "new_K_first1120": -0.49751
+        }
+      }
+    },
+    "front_door": {
+      "old": "prevFront",
+      "new": "mixBFront",
+      "reference": {
+        "file": "take.wav",
+        "sha256": "62a7f19662111e2d48a57c234217fdff0d94561c9f8436a6e0cd58547d685af9",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -34.985497370491785,
+        "peak_dbfs": -12.156472602329032,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -12.03450372653563
+      },
+      "clip": {
+        "file": "take.wav",
+        "sha256": "113b252490aa02aa5faf61cc383eafe12473fbb4a1a5933bc191658dfe76812b",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -30.181218370647592,
+        "peak_dbfs": -9.158719497062547,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -9.09858757144769
+      },
+      "events": {
+        "front_open": {
+          "new_dbfs": -27.093,
+          "ref_dbfs": -32.86325,
+          "delta_db": 5.77025,
+          "delta_K_db": 5.99959,
+          "new_K": -25.47538,
+          "new_K_peak400": -20.31386,
+          "new_K_first1120": -22.4232
+        },
+        "front_shut": {
+          "new_dbfs": -27.18582,
+          "ref_dbfs": -32.71806,
+          "delta_db": 5.53224,
+          "delta_K_db": 4.84855,
+          "new_K": -25.39541,
+          "new_K_peak400": -20.84396,
+          "new_K_first1120": -22.71576
+        },
+        "rear_open": {
+          "new_dbfs": -34.07153,
+          "ref_dbfs": -37.24608,
+          "delta_db": 3.17455,
+          "delta_K_db": 3.68681,
+          "new_K": -32.7605,
+          "new_K_peak400": -28.46926,
+          "new_K_first1120": -30.04861
+        },
+        "rear_shut": {
+          "new_dbfs": -33.63738,
+          "ref_dbfs": -36.14678,
+          "delta_db": 2.5094,
+          "delta_K_db": 2.17034,
+          "new_K": -31.64527,
+          "new_K_peak400": -26.81269,
+          "new_K_first1120": -30.99933
+        }
+      },
+      "pairs_b_minus_a": {
+        "front": {
+          "new_dbfs": -0.09282,
+          "new_K": 0.07997,
+          "new_K_peak400": -0.5301,
+          "new_K_first1120": -0.29256
+        },
+        "rear": {
+          "new_dbfs": 0.43415,
+          "new_K": 1.11523,
+          "new_K_peak400": 1.65657,
+          "new_K_first1120": -0.95072
+        }
+      }
+    },
+    "rear_door": {
+      "old": "prevTail",
+      "new": "mixBTail",
+      "reference": {
+        "file": "take.wav",
+        "sha256": "405c9f23465ae718b6d1d91c8d1d3eba35b0a7437b24d29ac32771953d552cc3",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -34.795073030798086,
+        "peak_dbfs": -12.247198959355487,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -12.241671584324417
+      },
+      "clip": {
+        "file": "take.wav",
+        "sha256": "c935110db67659d0d0ca8d86a13d1b430a69833704280b2bc656d229719f64a3",
+        "channels": 2,
+        "seconds": 14.983333333333333,
+        "rms_dbfs": -29.74770710209726,
+        "peak_dbfs": -7.544208229890605,
+        "near_full_scale": 0,
+        "peak4x_estimate_db": -7.538680854859535
+      },
+      "events": {
+        "front_open": {
+          "new_dbfs": -36.75685,
+          "ref_dbfs": -39.30944,
+          "delta_db": 2.55259,
+          "delta_K_db": 3.13373,
+          "new_K": -35.66381,
+          "new_K_peak400": -31.68573,
+          "new_K_first1120": -33.38035
+        },
+        "front_shut": {
+          "new_dbfs": -36.61083,
+          "ref_dbfs": -39.01145,
+          "delta_db": 2.40062,
+          "delta_K_db": 2.54231,
+          "new_K": -35.321,
+          "new_K_peak400": -31.95637,
+          "new_K_first1120": -33.5191
+        },
+        "rear_open": {
+          "new_dbfs": -26.15267,
+          "ref_dbfs": -31.64986,
+          "delta_db": 5.4972,
+          "delta_K_db": 5.73413,
+          "new_K": -24.47294,
+          "new_K_peak400": -19.57444,
+          "new_K_first1120": -21.52572
+        },
+        "rear_shut": {
+          "new_dbfs": -26.2726,
+          "ref_dbfs": -31.87608,
+          "delta_db": 5.60348,
+          "delta_K_db": 5.29883,
+          "new_K": -24.68046,
+          "new_K_peak400": -19.72355,
+          "new_K_first1120": -21.98361
+        }
+      },
+      "pairs_b_minus_a": {
+        "front": {
+          "new_dbfs": 0.14602,
+          "new_K": 0.34281,
+          "new_K_peak400": -0.27064,
+          "new_K_first1120": -0.13875
+        },
+        "rear": {
+          "new_dbfs": -0.11993,
+          "new_K": -0.20752,
+          "new_K_peak400": -0.14911,
+          "new_K_first1120": -0.45789
+        }
+      }
+    }
+  },
+  "beepers": {
+    "open": {
+      "pulse_candidates": [
+        0.07,
+        0.43,
+        0.78,
+        1.15,
+        1.5,
+        1.85,
+        2.22,
+        2.57
+      ],
+      "file": "Rear_eight_open.wav",
+      "sha256": "897f9998886a78bc55263d87ca74599792045da8f7b24387053019ce209e8d9d",
+      "channels": 1,
+      "seconds": 2.864,
+      "rms_dbfs": -19.97615877889627,
+      "peak_dbfs": -8.779830944951328,
+      "near_full_scale": 0,
+      "peak4x_estimate_db": -8.774303569920258
+    },
+    "shut": {
+      "pulse_candidates": [
+        0.08,
+        0.43,
+        0.78,
+        1.14,
+        1.51,
+        1.86,
+        2.22,
+        2.58
+      ],
+      "file": "Rear_eight_shut.wav",
+      "sha256": "30007e1afcd99d4fe290493efff9f46fb4e13e75e5e558acd8f705c6ec67e246",
+      "channels": 1,
+      "seconds": 2.864,
+      "rms_dbfs": -20.1738027616074,
+      "peak_dbfs": -8.749292878604319,
+      "near_full_scale": 0,
+      "peak4x_estimate_db": -8.734129241540183
+    }
+  },
+  "numeric_checks": 104,
+  "max_abs_db_error": 0.004979999999999762
+}

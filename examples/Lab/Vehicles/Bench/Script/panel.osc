@@ -1,0 +1,33 @@
+' Mechanical test piece. No drivetrain or passenger interface.
+{init}
+0 (S.L.bench_power) (S.L.bench_target) (S.L.bench_pos) (S.L.bench_arrived)
+{end}
+
+{trigger:bench_on}
+1 (S.L.bench_power)
+{end}
+
+{trigger:bench_request}
+(L.L.bench_power)
+{if}
+ (L.L.bench_target) ! (S.L.bench_target)
+{endif}
+{end}
+
+{trigger:bench_reset}
+0 (S.L.bench_power) (S.L.bench_target)
+{end}
+
+{frame}
+(M.L.bench_step)
+{end}
+
+{macro:bench_step}
+(L.L.bench_target)
+{if}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * + 1 min (S.L.bench_pos)
+{else}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * - 0 max (S.L.bench_pos)
+{endif}
+(L.L.bench_pos) 0.999 > (S.L.bench_arrived)
+{end}

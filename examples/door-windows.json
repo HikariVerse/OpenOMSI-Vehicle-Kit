@@ -1,0 +1,12 @@
+{
+  "events": {
+    "front_open": [0.5, 3.5],
+    "front_shut": [3.7, 6.7],
+    "rear_open": [7.0, 10.0],
+    "rear_shut": [10.85, 13.85]
+  },
+  "pairs": {
+    "front": ["front_open", "front_shut"],
+    "rear": ["rear_open", "rear_shut"]
+  }
+}

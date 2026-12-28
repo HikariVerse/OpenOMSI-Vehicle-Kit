@@ -1,0 +1,158 @@
+{
+  "doors": {
+    "input": {
+      "exe_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+      "bus": "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+      "mode": "record"
+    },
+    "bus_sha256": "75dd21130f2fa4b03c6b54fd24e33dca4ff8e20c1e5a23a9516ac06d5f610917",
+    "command": [
+      "openomsi.exe",
+      "--root",
+      "<RUN>\\content",
+      "--bus",
+      "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+      "--no-plugins",
+      "--map",
+      "maps/K9_T4775/global.cfg",
+      "--view",
+      "driver",
+      "--traffic",
+      "0",
+      "--radius",
+      "0",
+      "--time",
+      "13:05",
+      "--date",
+      "2014-03-16",
+      "--no-timetable-buses",
+      "--dirt",
+      "0",
+      "--riders",
+      "0",
+      "--weather",
+      "Weather/Shenzhen_2014.owt",
+      "--spawn=150,23,0",
+      "--autostart",
+      "--offscreen",
+      "<RUN>\\record\\take.png",
+      "--size",
+      "960x540",
+      "--drive",
+      "15.0",
+      "--triggers",
+      "bus_doorfront0@0.5,bus_doorfront0@3.7,bus_doorfront1@7,bus_doorfront1@10.85"
+    ],
+    "outcome": {
+      "exit": 0,
+      "wall_seconds": 9.655,
+      "warning_lines": 2,
+      "missing": [],
+      "variables_observed": 0,
+      "variables_expected": 0,
+      "wav": {
+        "frames": 719200,
+        "seconds": 14.983333333333333,
+        "nonzero": true,
+        "sha256": "dab7c7c4739e16f650d10d789846e61cae49a94e816a839d1d89b742a3427015"
+      },
+      "mix": {
+        "frames": 719200,
+        "starts": 24,
+        "seconds": 14.983333333333333,
+        "open_ended": 2
+      }
+    },
+    "warnings": [
+      "[2026-12-26T05:00:43Z WARN  omsi_texture] Did not find texture file \"water.tga\"!",
+      "[2026-12-26T05:00:43Z WARN  omsi_texture] Did not find texture file \"water_envmap.bmp\"!"
+    ],
+    "parameters": {
+      "OMSI_MUTE": "1",
+      "OMSI_SEED": "5291",
+      "WGPU_BACKEND": "dx12",
+      "OMSI_FIXED_SCALE": "1",
+      "OMSI_DRIVE_PROFILE": "0 0 0",
+      "OMSI_RECORD": "0.35"
+    },
+    "r06_mixBDrive_matches": true,
+    "rerun_matches": true
+  },
+  "short": {
+    "input": {
+      "exe_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+      "bus": "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+      "mode": "record"
+    },
+    "bus_sha256": "75dd21130f2fa4b03c6b54fd24e33dca4ff8e20c1e5a23a9516ac06d5f610917",
+    "command": [
+      "openomsi.exe",
+      "--root",
+      "<RUN>\\content",
+      "--bus",
+      "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+      "--no-plugins",
+      "--map",
+      "maps/K9_T4775/global.cfg",
+      "--view",
+      "driver",
+      "--traffic",
+      "0",
+      "--radius",
+      "0",
+      "--time",
+      "13:05",
+      "--date",
+      "2014-03-16",
+      "--no-timetable-buses",
+      "--dirt",
+      "0",
+      "--riders",
+      "0",
+      "--weather",
+      "Weather/Shenzhen_2014.owt",
+      "--spawn=150,23,0",
+      "--autostart",
+      "--offscreen",
+      "<RUN>\\record\\take.png",
+      "--size",
+      "960x540",
+      "--drive",
+      "7.0",
+      "--triggers",
+      "bus_doorfront1@0.5,bus_doorfront1@1.23,bus_doorfront1@2.0"
+    ],
+    "outcome": {
+      "exit": 0,
+      "wall_seconds": 9.632,
+      "warning_lines": 2,
+      "missing": [],
+      "variables_observed": 0,
+      "variables_expected": 0,
+      "wav": {
+        "frames": 335200,
+        "seconds": 6.983333333333333,
+        "nonzero": true,
+        "sha256": "e44202b7c84a84891bdfc229cfb70d4cbaa80bf8f4b9e6a63e5da592ef81ae52"
+      },
+      "mix": {
+        "frames": 335200,
+        "starts": 15,
+        "seconds": 6.983333333333333,
+        "open_ended": 2
+      }
+    },
+    "warnings": [
+      "[2026-12-26T05:01:03Z WARN  omsi_texture] Did not find texture file \"water.tga\"!",
+      "[2026-12-26T05:01:03Z WARN  omsi_texture] Did not find texture file \"water_envmap.bmp\"!"
+    ],
+    "parameters": {
+      "OMSI_MUTE": "1",
+      "OMSI_SEED": "5291",
+      "WGPU_BACKEND": "dx12",
+      "OMSI_FIXED_SCALE": "1",
+      "OMSI_DRIVE_PROFILE": "0 0 0",
+      "OMSI_RECORD": "0.35"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "Bench signals only",
+  "samples": 53,
+  "failures": [],
+  "frames": {
+    "off": {
+      "expected": "OFF-000",
+      "read": "OFF-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "6ecb0218109d3ef77a5974096681076676475f3f67ca0cb227b8b63a30bcc164",
+      "ok": true
+    },
+    "aux": {
+      "expected": "AUX-000",
+      "read": "AUX-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "72bf9cbfd3edf193da777290012695db04f2705c2675996b11404a13b0781aa3",
+      "ok": true
+    },
+    "ready": {
+      "expected": "RUN-060",
+      "read": "RUN-060",
+      "lamp": "green",
+      "expected_lamp": "green",
+      "mismatch_rows": [],
+      "sha256": "fea8b0dbffb77ec3354985d9cb15ab96553871d3b6d74ab7071ca6c1b5ad2b72",
+      "ok": true
+    },
+    "opening": {
+      "expected": "LCK-000",
+      "read": "LCK-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "0cf18d44b41a5b7b98053d048f9a215e85bf99d926d31ab8d37f6fe7c81904b5",
+      "ok": true
+    },
+    "closing": {
+      "expected": "LCK-000",
+      "read": "LCK-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "90493f39a36b24c83c23f6589c330b5fa04b6e187aadef94f836cd8df0491a27",
+      "ok": true
+    },
+    "reopen": {
+      "expected": "PAX-000",
+      "read": "PAX-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "4fd724cefc7656153c75f9a5da3213d963e4f68446697358aa49c8c549805a8c",
+      "ok": true
+    },
+    "closed": {
+      "expected": "RUN-060",
+      "read": "RUN-060",
+      "lamp": "green",
+      "expected_lamp": "green",
+      "mismatch_rows": [],
+      "sha256": "db6777c518e471692833cba999fe4f62f4ab50dc086a57689656f7df4c124d6b",
+      "ok": true
+    },
+    "reset": {
+      "expected": "OFF-000",
+      "read": "OFF-000",
+      "lamp": "red",
+      "expected_lamp": "red",
+      "mismatch_rows": [],
+      "sha256": "32415766306457f400f18181d953a730eefbdf38705a4a22b446f83504f00838",
+      "ok": true
+    }
+  },
+  "ok": true,
+  "input": {
+    "exe_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+    "bus": "Vehicles/Bench/Bench.bus",
+    "files": {
+      ".workshop-lab": "97e58bdc7179d981e657a6284eeee77ce9699e60f82ee304e79d208d481c9890",
+      "Fonts/Bench5.bmp": "2b42a571695e5519f8b9cc2e16bad55d0bc3610c6fa35c98c90f1aae714daff0",
+      "Fonts/Bench5.oft": "f82b71ff384f8fe2c95516e5fea0c22a5db75e8039af9739ac46dafb8ddc425f",
+      "maps/Bench/global.cfg": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063",
+      "maps/Bench/humans.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "maps/Bench/tile_0_0.map": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697",
+      "Vehicles/Bench/Bench.bus": "5bf05241356cff376c7f5768a9811aca35368ad0dea3a45be09bcbce7b3974a0",
+      "Vehicles/Bench/Model/Indicator.o3d": "82716d09c3180cf7f1b4f8ef5ed7d7db090da3c84f62373cbbcfc43cded730ee",
+      "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+      "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+      "Vehicles/Bench/Model/panel.cfg": "d8762c408bd59f42d2ce535382091dde4b59df1b2c34df7a524aababb000ce0a",
+      "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+      "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+      "Vehicles/Bench/Script/panel.osc": "5a84ed6c3194b6508cef9a31d83c0435d0de0e4aec819b0993361442e11a6382",
+      "Vehicles/Bench/Script/rates.txt": "b6038dadbfe1ae0f76726f4854a68d5d1d6bd93874560fd95b2052b2c49c05bf",
+      "Vehicles/Bench/Script/strings.txt": "375d4ea2171bdc6b2ef25a0b6ea9dcf1c31500a137532cee52807f1fbae82f6b",
+      "Vehicles/Bench/Script/vars.txt": "d57229ad947e169fcf4900b67cae22dfaecad43ced2b54c460a16dd489729c00",
+      "Vehicles/Bench/Texture/display.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496",
+      "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+    },
+    "mode": "session",
+    "warm": {
+      "pipelines-dx12-10de-28e0.bin": "643697a65e5d5c9392db180ccdf1a62f343854c206cd29b37ef7e131db5d1e27"
+    }
+  },
+  "offscreen": {
+    "expected": "RUN-060",
+    "read": "RUN-060",
+    "lamp": "green",
+    "expected_lamp": "green",
+    "mismatch_rows": [],
+    "sha256": "ebd2335f4003ae35fb60af0d4b4e3bbd7e019a3b2b211e20f8aaf0fc27774f1d",
+    "ok": true
+  },
+  "commands": {
+    "offscreen": [
+      "openomsi.exe",
+      "--root",
+      "<RUN>\\content",
+      "--bus",
+      "Vehicles/Bench/Bench.bus",
+      "--no-plugins",
+      "--map",
+      "maps/Bench/global.cfg",
+      "--view",
+      "driver",
+      "--traffic",
+      "0",
+      "--radius",
+      "0",
+      "--time",
+      "12:00",
+      "--date",
+      "2018-06-18",
+      "--no-timetable-buses",
+      "--dirt",
+      "0",
+      "--riders",
+      "0",
+      "--offscreen",
+      "<RUN>\\capture\\frame.png",
+      "--size",
+      "960x540",
+      "--drive",
+      "1.0",
+      "--triggers",
+      "bench_on@0.05,bench_arm@0.2,bench_load@0.35"
+    ],
+    "window": [
+      "openomsi.exe",
+      "--root",
+      "<RUN>\\content",
+      "--bus",
+      "Vehicles/Bench/Bench.bus",
+      "--no-plugins",
+      "--map",
+      "maps/Bench/global.cfg",
+      "--view",
+      "driver",
+      "--traffic",
+      "0",
+      "--radius",
+      "0",
+      "--time",
+      "12:00",
+      "--date",
+      "2018-06-18",
+      "--no-timetable-buses",
+      "--dirt",
+      "0",
+      "--riders",
+      "0",
+      "--no-menu",
+      "--exit-after",
+      "26.0",
+      "--drive-keys",
+      "arrows"
+    ]
+  }
+}

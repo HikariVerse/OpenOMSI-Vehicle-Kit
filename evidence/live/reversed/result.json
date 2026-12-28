@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "wall_seconds": 27.064,
+  "warning_lines": 3,
+  "missing": [],
+  "variables_observed": 53,
+  "variables_expected": 53,
+  "input_faults": []
+}

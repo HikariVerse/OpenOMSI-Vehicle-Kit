@@ -1,0 +1,42 @@
+{
+ "identical_to_player": [
+  {
+   "version": "1.0.0-rc.1",
+   "python": "3.13.5",
+   "edited": false,
+   "redraw": true,
+   "external_voice_inputs": false,
+   "files": 2111,
+   "manifest": "668618bbd2cc82378478fa901bb1911fff29a3cb1e149a9a363e7eede00d70c7"
+  },
+  {
+   "version": "1.0.0-rc.1",
+   "python": "3.13.5",
+   "edited": true,
+   "redraw": false,
+   "external_voice_inputs": false,
+   "files": 2111,
+   "manifest": "668618bbd2cc82378478fa901bb1911fff29a3cb1e149a9a363e7eede00d70c7"
+  },
+  {
+   "version": "1.0.0-rc.1",
+   "python": "3.13.5",
+   "edited": false,
+   "redraw": false,
+   "external_voice_inputs": false,
+   "files": 2111,
+   "manifest": "668618bbd2cc82378478fa901bb1911fff29a3cb1e149a9a363e7eede00d70c7"
+  }
+ ],
+ "public_entries": 2111,
+ "personal_entries": 2112,
+ "historic_entries": 2101,
+ "negative_rejections": [
+  "occupied",
+  "bad-base"
+ ],
+ "voices": 631,
+ "paint_files": 23,
+ "source_checkout": true,
+ "git_commit": "08d480d5f42b99538d4fd76ae052d15b8174f7bc"
+}

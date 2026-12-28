@@ -1,0 +1,15 @@
+[const]
+bench_rate
+1.5
+
+[newcurve]
+bench_map
+[pnt]
+0
+0
+[pnt]
+0.5
+20
+[pnt]
+1
+100

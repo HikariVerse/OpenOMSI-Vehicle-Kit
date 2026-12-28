@@ -1,0 +1,14 @@
+{
+  "exit": 0,
+  "wall_seconds": 8.027,
+  "warning_lines": 1,
+  "missing": [
+    "locked.png",
+    "arrived.png",
+    "reset.png",
+    "profile.json",
+    "frames.csv"
+  ],
+  "variables_observed": 0,
+  "variables_expected": 6
+}

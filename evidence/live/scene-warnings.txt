@@ -1,0 +1,2 @@
+[2026-12-26T04:36:17Z WARN  omsi_texture] Did not find texture file "water.tga"!
+[2026-12-26T04:36:17Z WARN  omsi_texture] Did not find texture file "water_envmap.bmp"!

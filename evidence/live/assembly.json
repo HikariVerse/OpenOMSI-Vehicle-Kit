@@ -1,0 +1,98 @@
+{
+  "vehicle": "Bench",
+  "lab": true,
+  "blender": "5.2.1 LTS",
+  "batch_sha256": "30e094742f128d94afd61e8f2d4313961075af8d07cb84b6822eba3016021190",
+  "replaced": {
+    "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+    "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+    "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+    "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+    "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+  },
+  "from_export": {
+    "Vehicles/Bench/Model/LampOff.o3d": {
+      "bytes": 1005,
+      "sha256": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268"
+    },
+    "Vehicles/Bench/Model/LampOn.o3d": {
+      "bytes": 1005,
+      "sha256": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d"
+    },
+    "Vehicles/Bench/Model/Rig.o3d": {
+      "bytes": 15693,
+      "sha256": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3"
+    },
+    "Vehicles/Bench/Model/Slide.o3d": {
+      "bytes": 3597,
+      "sha256": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295"
+    },
+    "Vehicles/Bench/Texture/swatch.png": {
+      "bytes": 812,
+      "sha256": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+    }
+  },
+  "required_images": [
+    "Texture/swatch.png"
+  ],
+  "files": {
+    ".workshop-lab": {
+      "bytes": 19,
+      "sha256": "97e58bdc7179d981e657a6284eeee77ce9699e60f82ee304e79d208d481c9890"
+    },
+    "maps/Bench/global.cfg": {
+      "bytes": 167,
+      "sha256": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063"
+    },
+    "maps/Bench/humans.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "maps/Bench/tile_0_0.map": {
+      "bytes": 24,
+      "sha256": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697"
+    },
+    "Vehicles/Bench/Bench.bus": {
+      "bytes": 650,
+      "sha256": "67db6f0399ab6a9a7e64f5b5e2896175e17d02785400aec84163c3b88ae4818d"
+    },
+    "Vehicles/Bench/Model/LampOff.o3d": {
+      "bytes": 1005,
+      "sha256": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268"
+    },
+    "Vehicles/Bench/Model/LampOn.o3d": {
+      "bytes": 1005,
+      "sha256": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d"
+    },
+    "Vehicles/Bench/Model/panel.cfg": {
+      "bytes": 304,
+      "sha256": "4409a0fabeb3f84a851a4a7cc41d3a93b26910f29931ee47ed6ecf652c4a79ec"
+    },
+    "Vehicles/Bench/Model/Rig.o3d": {
+      "bytes": 15693,
+      "sha256": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3"
+    },
+    "Vehicles/Bench/Model/Slide.o3d": {
+      "bytes": 3597,
+      "sha256": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295"
+    },
+    "Vehicles/Bench/Script/panel.osc": {
+      "bytes": 657,
+      "sha256": "244942286ba73e6842a8176767be85f13e4390617e118e72a9c9bea563663c43"
+    },
+    "Vehicles/Bench/Script/rates.txt": {
+      "bytes": 23,
+      "sha256": "6bdb931c8fe8435dbbc82d1d85af3dce704962d80cd18e9cfcd5a7ecb25bcb6a"
+    },
+    "Vehicles/Bench/Script/vars.txt": {
+      "bytes": 49,
+      "sha256": "09b4ee0733a6baacc5464072459196072199fe1cca4dc368879e61b1f5b1cc71"
+    },
+    "Vehicles/Bench/Texture/swatch.png": {
+      "bytes": 812,
+      "sha256": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+    }
+  },
+  "meshes": 4,
+  "triangles": 288
+}

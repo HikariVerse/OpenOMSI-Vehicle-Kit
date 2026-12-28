@@ -1,0 +1,1334 @@
+{
+  "manifest": "L01",
+  "departure_s": 60,
+  "reference": "G256",
+  "engine": "874bd3788ca2152fc2f38dbda0d4df75bf8fec0c77f67ec9f36a7d878c73f9e3",
+  "results": {
+    "B1": {
+      "joint": {
+        "detail": {
+          "joint": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 6821.0,
+            "max_wheel_N": 41737.0,
+            "peak_kmh": 21.0,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.0415,
+              0.1773
+            ],
+            "stop_y_m": 731.83,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 67.6,
+                "drop_mm": 101.2,
+                "speed_kmh": 18.6,
+                "off_ticks": 0,
+                "min_wheel_N": 6821.0,
+                "min_travel_mm": 43.7,
+                "settle_peak_mm": 177.3,
+                "peak_load_N": 28276.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 67.6,
+                "drop_mm": 107.2,
+                "speed_kmh": 18.6,
+                "off_ticks": 0,
+                "min_wheel_N": 7977.0,
+                "min_travel_mm": 41.5,
+                "settle_peak_mm": 175.1,
+                "peak_load_N": 29696.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 68.6833,
+                "drop_mm": 107.1,
+                "speed_kmh": 20.2,
+                "off_ticks": 0,
+                "min_wheel_N": 11946.0,
+                "min_travel_mm": 49.4,
+                "settle_peak_mm": 160.1,
+                "peak_load_N": 41737.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 68.6833,
+                "drop_mm": 103.5,
+                "speed_kmh": 20.2,
+                "off_ticks": 0,
+                "min_wheel_N": 10375.0,
+                "min_travel_mm": 48.6,
+                "settle_peak_mm": 164.1,
+                "peak_load_N": 40638.0
+              }
+            ],
+            "peak_z_mps2": 3.08,
+            "peak_vz_mps": 0.248
+          },
+          "jointslow": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 4354.0,
+            "max_wheel_N": 41621.0,
+            "peak_kmh": 14.6,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.04,
+              0.169
+            ],
+            "stop_y_m": 724.49,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 69.9,
+                "drop_mm": 103.2,
+                "speed_kmh": 12.2,
+                "off_ticks": 0,
+                "min_wheel_N": 4354.0,
+                "min_travel_mm": 42.8,
+                "settle_peak_mm": 168.7,
+                "peak_load_N": 28241.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 69.9167,
+                "drop_mm": 106.8,
+                "speed_kmh": 12.3,
+                "off_ticks": 0,
+                "min_wheel_N": 9525.0,
+                "min_travel_mm": 40.0,
+                "settle_peak_mm": 169.0,
+                "peak_load_N": 30133.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 71.5167,
+                "drop_mm": 107.3,
+                "speed_kmh": 14.0,
+                "off_ticks": 0,
+                "min_wheel_N": 10661.0,
+                "min_travel_mm": 44.6,
+                "settle_peak_mm": 161.5,
+                "peak_load_N": 41621.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 71.5167,
+                "drop_mm": 103.6,
+                "speed_kmh": 14.0,
+                "off_ticks": 0,
+                "min_wheel_N": 9319.0,
+                "min_travel_mm": 43.7,
+                "settle_peak_mm": 160.7,
+                "peak_load_N": 40148.0
+              }
+            ],
+            "peak_z_mps2": 3.23,
+            "peak_vz_mps": 0.253
+          },
+          "jointfast": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 3516.0,
+            "max_wheel_N": 41394.0,
+            "peak_kmh": 30.4,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.15,
+            "z_travel_m": [
+              0.0339,
+              0.1956
+            ],
+            "stop_y_m": 733.94,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 66.1667,
+                "drop_mm": 98.8,
+                "speed_kmh": 29.2,
+                "off_ticks": 0,
+                "min_wheel_N": 3516.0,
+                "min_travel_mm": 35.0,
+                "settle_peak_mm": 195.2,
+                "peak_load_N": 29524.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 66.1667,
+                "drop_mm": 106.9,
+                "speed_kmh": 29.2,
+                "off_ticks": 0,
+                "min_wheel_N": 4490.0,
+                "min_travel_mm": 33.9,
+                "settle_peak_mm": 195.6,
+                "peak_load_N": 30041.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 66.8833,
+                "drop_mm": 109.6,
+                "speed_kmh": 30.1,
+                "off_ticks": 0,
+                "min_wheel_N": 11239.0,
+                "min_travel_mm": 57.5,
+                "settle_peak_mm": 167.1,
+                "peak_load_N": 41394.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 66.8833,
+                "drop_mm": 104.1,
+                "speed_kmh": 30.1,
+                "off_ticks": 0,
+                "min_wheel_N": 9590.0,
+                "min_travel_mm": 57.6,
+                "settle_peak_mm": 172.1,
+                "peak_load_N": 40424.0
+              }
+            ],
+            "peak_z_mps2": 3.32,
+            "peak_vz_mps": 0.225
+          },
+          "jointfull": {
+            "occupancy": {
+              "WaitingForBus": 13,
+              "WalkStreet": 8,
+              "WalkingInBusToExit": 48
+            },
+            "reported": 0.0,
+            "mass_kg": 15513,
+            "min_wheel_N": 11945.0,
+            "max_wheel_N": 50260.0,
+            "peak_kmh": 18.0,
+            "peak_pitch_deg": 3.37,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.0385,
+              0.1785
+            ],
+            "stop_y_m": 726.13,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 68.3333,
+                "drop_mm": 102.7,
+                "speed_kmh": 16.8,
+                "off_ticks": 0,
+                "min_wheel_N": 11945.0,
+                "min_travel_mm": 43.3,
+                "settle_peak_mm": 178.5,
+                "peak_load_N": 35846.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 68.3333,
+                "drop_mm": 110.7,
+                "speed_kmh": 16.8,
+                "off_ticks": 0,
+                "min_wheel_N": 13099.0,
+                "min_travel_mm": 40.8,
+                "settle_peak_mm": 176.3,
+                "peak_load_N": 37537.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 69.5333,
+                "drop_mm": 108.8,
+                "speed_kmh": 17.4,
+                "off_ticks": 0,
+                "min_wheel_N": 15344.0,
+                "min_travel_mm": 39.6,
+                "settle_peak_mm": 157.2,
+                "peak_load_N": 49007.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 69.5333,
+                "drop_mm": 103.6,
+                "speed_kmh": 17.4,
+                "off_ticks": 0,
+                "min_wheel_N": 13726.0,
+                "min_travel_mm": 38.5,
+                "settle_peak_mm": 158.0,
+                "peak_load_N": 47760.0
+              }
+            ],
+            "peak_z_mps2": 2.52,
+            "peak_vz_mps": 0.239
+          },
+          "jointfastfull": {
+            "occupancy": {
+              "WaitingForBus": 12,
+              "WalkStreet": 7,
+              "WalkingInBusToExit": 48
+            },
+            "reported": 0.0,
+            "mass_kg": 15513,
+            "min_wheel_N": 11909.0,
+            "max_wheel_N": 51571.0,
+            "peak_kmh": 23.2,
+            "peak_pitch_deg": 3.37,
+            "peak_roll_deg": 0.15,
+            "z_travel_m": [
+              0.0466,
+              0.1881
+            ],
+            "stop_y_m": 733.07,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 67.25,
+                "drop_mm": 101.5,
+                "speed_kmh": 22.4,
+                "off_ticks": 0,
+                "min_wheel_N": 11909.0,
+                "min_travel_mm": 47.9,
+                "settle_peak_mm": 188.1,
+                "peak_load_N": 36620.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 67.25,
+                "drop_mm": 109.5,
+                "speed_kmh": 22.4,
+                "off_ticks": 0,
+                "min_wheel_N": 13052.0,
+                "min_travel_mm": 46.6,
+                "settle_peak_mm": 186.8,
+                "peak_load_N": 37047.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 68.1667,
+                "drop_mm": 107.7,
+                "speed_kmh": 23.2,
+                "off_ticks": 0,
+                "min_wheel_N": 17593.0,
+                "min_travel_mm": 49.0,
+                "settle_peak_mm": 167.8,
+                "peak_load_N": 48429.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 68.1667,
+                "drop_mm": 102.7,
+                "speed_kmh": 23.2,
+                "off_ticks": 0,
+                "min_wheel_N": 15829.0,
+                "min_travel_mm": 48.4,
+                "settle_peak_mm": 167.9,
+                "peak_load_N": 47362.0
+              }
+            ],
+            "peak_z_mps2": 2.6,
+            "peak_vz_mps": 0.228
+          }
+        },
+        "checked": {
+          "joint_engine": true,
+          "joint_onboard": true,
+          "joint_trace": true,
+          "joint_no_collision": true,
+          "joint_stopped": true,
+          "joint_doors": true,
+          "joint_contact": true,
+          "joint_bank": true,
+          "joint_FL_joint": true,
+          "joint_FL_supported": true,
+          "joint_FR_joint": true,
+          "joint_FR_supported": true,
+          "joint_RL_joint": true,
+          "joint_RL_supported": true,
+          "joint_RR_joint": true,
+          "joint_RR_supported": true,
+          "joint_axle_order": true,
+          "jointslow_engine": true,
+          "jointslow_onboard": true,
+          "jointslow_trace": true,
+          "jointslow_no_collision": true,
+          "jointslow_stopped": true,
+          "jointslow_doors": true,
+          "jointslow_contact": true,
+          "jointslow_bank": true,
+          "jointslow_FL_joint": true,
+          "jointslow_FL_supported": true,
+          "jointslow_FR_joint": true,
+          "jointslow_FR_supported": true,
+          "jointslow_RL_joint": true,
+          "jointslow_RL_supported": true,
+          "jointslow_RR_joint": true,
+          "jointslow_RR_supported": true,
+          "jointslow_axle_order": true,
+          "jointfast_engine": true,
+          "jointfast_onboard": true,
+          "jointfast_trace": true,
+          "jointfast_no_collision": true,
+          "jointfast_stopped": true,
+          "jointfast_doors": true,
+          "jointfast_contact": true,
+          "jointfast_bank": true,
+          "jointfast_FL_joint": true,
+          "jointfast_FL_supported": true,
+          "jointfast_FR_joint": true,
+          "jointfast_FR_supported": true,
+          "jointfast_RL_joint": true,
+          "jointfast_RL_supported": true,
+          "jointfast_RR_joint": true,
+          "jointfast_RR_supported": true,
+          "jointfast_axle_order": true,
+          "jointfull_engine": true,
+          "jointfull_onboard": true,
+          "jointfull_trace": true,
+          "jointfull_no_collision": true,
+          "jointfull_stopped": true,
+          "jointfull_doors": true,
+          "jointfull_contact": true,
+          "jointfull_bank": true,
+          "jointfull_FL_joint": true,
+          "jointfull_FL_supported": true,
+          "jointfull_FR_joint": true,
+          "jointfull_FR_supported": true,
+          "jointfull_RL_joint": true,
+          "jointfull_RL_supported": true,
+          "jointfull_RR_joint": true,
+          "jointfull_RR_supported": true,
+          "jointfull_axle_order": true,
+          "jointfastfull_engine": true,
+          "jointfastfull_onboard": true,
+          "jointfastfull_trace": true,
+          "jointfastfull_no_collision": true,
+          "jointfastfull_stopped": true,
+          "jointfastfull_doors": true,
+          "jointfastfull_contact": true,
+          "jointfastfull_bank": true,
+          "jointfastfull_FL_joint": true,
+          "jointfastfull_FL_supported": true,
+          "jointfastfull_FR_joint": true,
+          "jointfastfull_FR_supported": true,
+          "jointfastfull_RL_joint": true,
+          "jointfastfull_RL_supported": true,
+          "jointfastfull_RR_joint": true,
+          "jointfastfull_RR_supported": true,
+          "jointfastfull_axle_order": true
+        }
+      },
+      "stationary": {
+        "joint": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B1.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005032,
+            "r_factor_error": 0.005008
+          }
+        },
+        "jointslow": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B1.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005014,
+            "r_factor_error": 0.005017
+          }
+        },
+        "jointfast": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B1.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.004992,
+            "r_factor_error": 0.005018
+          }
+        },
+        "jointfull": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "48",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B1.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -198.0,
+              -199.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 5.57,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.00499,
+            "r_factor_error": 0.005025
+          }
+        },
+        "jointfastfull": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "48",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B1.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -198.0,
+              -199.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 5.57,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.004999,
+            "r_factor_error": 0.005038
+          }
+        }
+      }
+    },
+    "B2": {
+      "joint": {
+        "detail": {
+          "joint": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 6821.0,
+            "max_wheel_N": 41737.0,
+            "peak_kmh": 21.0,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.0415,
+              0.1773
+            ],
+            "stop_y_m": 731.83,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 67.6,
+                "drop_mm": 101.2,
+                "speed_kmh": 18.6,
+                "off_ticks": 0,
+                "min_wheel_N": 6821.0,
+                "min_travel_mm": 43.7,
+                "settle_peak_mm": 177.3,
+                "peak_load_N": 28276.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 67.6,
+                "drop_mm": 107.2,
+                "speed_kmh": 18.6,
+                "off_ticks": 0,
+                "min_wheel_N": 7977.0,
+                "min_travel_mm": 41.5,
+                "settle_peak_mm": 175.1,
+                "peak_load_N": 29696.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 68.6833,
+                "drop_mm": 107.1,
+                "speed_kmh": 20.2,
+                "off_ticks": 0,
+                "min_wheel_N": 11946.0,
+                "min_travel_mm": 49.4,
+                "settle_peak_mm": 160.1,
+                "peak_load_N": 41737.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 68.6833,
+                "drop_mm": 103.5,
+                "speed_kmh": 20.2,
+                "off_ticks": 0,
+                "min_wheel_N": 10375.0,
+                "min_travel_mm": 48.6,
+                "settle_peak_mm": 164.1,
+                "peak_load_N": 40638.0
+              }
+            ],
+            "peak_z_mps2": 3.08,
+            "peak_vz_mps": 0.248
+          },
+          "jointslow": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 4354.0,
+            "max_wheel_N": 41621.0,
+            "peak_kmh": 14.6,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.04,
+              0.169
+            ],
+            "stop_y_m": 724.49,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 69.9,
+                "drop_mm": 103.2,
+                "speed_kmh": 12.2,
+                "off_ticks": 0,
+                "min_wheel_N": 4354.0,
+                "min_travel_mm": 42.8,
+                "settle_peak_mm": 168.7,
+                "peak_load_N": 28241.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 69.9167,
+                "drop_mm": 106.8,
+                "speed_kmh": 12.3,
+                "off_ticks": 0,
+                "min_wheel_N": 9525.0,
+                "min_travel_mm": 40.0,
+                "settle_peak_mm": 169.0,
+                "peak_load_N": 30133.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 71.5167,
+                "drop_mm": 107.3,
+                "speed_kmh": 14.0,
+                "off_ticks": 0,
+                "min_wheel_N": 10661.0,
+                "min_travel_mm": 44.6,
+                "settle_peak_mm": 161.5,
+                "peak_load_N": 41621.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 71.5167,
+                "drop_mm": 103.6,
+                "speed_kmh": 14.0,
+                "off_ticks": 0,
+                "min_wheel_N": 9319.0,
+                "min_travel_mm": 43.7,
+                "settle_peak_mm": 160.7,
+                "peak_load_N": 40148.0
+              }
+            ],
+            "peak_z_mps2": 3.23,
+            "peak_vz_mps": 0.253
+          },
+          "jointfast": {
+            "occupancy": {},
+            "reported": 0.0,
+            "mass_kg": 12035,
+            "min_wheel_N": 3516.0,
+            "max_wheel_N": 41394.0,
+            "peak_kmh": 30.4,
+            "peak_pitch_deg": 3.35,
+            "peak_roll_deg": 0.15,
+            "z_travel_m": [
+              0.0339,
+              0.1956
+            ],
+            "stop_y_m": 733.94,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 66.1667,
+                "drop_mm": 98.8,
+                "speed_kmh": 29.2,
+                "off_ticks": 0,
+                "min_wheel_N": 3516.0,
+                "min_travel_mm": 35.0,
+                "settle_peak_mm": 195.2,
+                "peak_load_N": 29524.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 66.1667,
+                "drop_mm": 106.9,
+                "speed_kmh": 29.2,
+                "off_ticks": 0,
+                "min_wheel_N": 4490.0,
+                "min_travel_mm": 33.9,
+                "settle_peak_mm": 195.6,
+                "peak_load_N": 30041.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 66.8833,
+                "drop_mm": 109.6,
+                "speed_kmh": 30.1,
+                "off_ticks": 0,
+                "min_wheel_N": 11239.0,
+                "min_travel_mm": 57.5,
+                "settle_peak_mm": 167.1,
+                "peak_load_N": 41394.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 66.8833,
+                "drop_mm": 104.1,
+                "speed_kmh": 30.1,
+                "off_ticks": 0,
+                "min_wheel_N": 9590.0,
+                "min_travel_mm": 57.6,
+                "settle_peak_mm": 172.1,
+                "peak_load_N": 40424.0
+              }
+            ],
+            "peak_z_mps2": 3.32,
+            "peak_vz_mps": 0.225
+          },
+          "jointfull": {
+            "occupancy": {
+              "WaitingForBus": 5,
+              "WalkStreet": 6,
+              "WalkingInBusToExit": 47
+            },
+            "reported": 0.0,
+            "mass_kg": 15379,
+            "min_wheel_N": 13326.0,
+            "max_wheel_N": 49807.0,
+            "peak_kmh": 18.3,
+            "peak_pitch_deg": 3.37,
+            "peak_roll_deg": 0.16,
+            "z_travel_m": [
+              0.0411,
+              0.1786
+            ],
+            "stop_y_m": 726.88,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 68.2667,
+                "drop_mm": 101.6,
+                "speed_kmh": 17.0,
+                "off_ticks": 0,
+                "min_wheel_N": 13326.0,
+                "min_travel_mm": 43.9,
+                "settle_peak_mm": 178.6,
+                "peak_load_N": 35499.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 68.2667,
+                "drop_mm": 108.1,
+                "speed_kmh": 17.0,
+                "off_ticks": 0,
+                "min_wheel_N": 14262.0,
+                "min_travel_mm": 41.1,
+                "settle_peak_mm": 176.5,
+                "peak_load_N": 37283.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 69.45,
+                "drop_mm": 106.9,
+                "speed_kmh": 18.0,
+                "off_ticks": 0,
+                "min_wheel_N": 18521.0,
+                "min_travel_mm": 43.5,
+                "settle_peak_mm": 162.7,
+                "peak_load_N": 48284.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 69.45,
+                "drop_mm": 103.5,
+                "speed_kmh": 18.0,
+                "off_ticks": 0,
+                "min_wheel_N": 17007.0,
+                "min_travel_mm": 42.6,
+                "settle_peak_mm": 162.7,
+                "peak_load_N": 47029.0
+              }
+            ],
+            "peak_z_mps2": 2.64,
+            "peak_vz_mps": 0.238
+          },
+          "jointfastfull": {
+            "occupancy": {
+              "WaitingForBus": 9,
+              "WalkStreet": 5,
+              "WalkingInBusToExit": 47
+            },
+            "reported": 0.0,
+            "mass_kg": 15379,
+            "min_wheel_N": 11621.0,
+            "max_wheel_N": 51203.0,
+            "peak_kmh": 23.5,
+            "peak_pitch_deg": 3.37,
+            "peak_roll_deg": 0.15,
+            "z_travel_m": [
+              0.0469,
+              0.1884
+            ],
+            "stop_y_m": 733.81,
+            "crashes": 0,
+            "wheels": [
+              {
+                "wheel": "FL",
+                "time_s": 67.2,
+                "drop_mm": 101.7,
+                "speed_kmh": 22.7,
+                "off_ticks": 0,
+                "min_wheel_N": 11621.0,
+                "min_travel_mm": 48.2,
+                "settle_peak_mm": 188.4,
+                "peak_load_N": 36327.0
+              },
+              {
+                "wheel": "FR",
+                "time_s": 67.2,
+                "drop_mm": 109.7,
+                "speed_kmh": 22.7,
+                "off_ticks": 0,
+                "min_wheel_N": 12756.0,
+                "min_travel_mm": 46.9,
+                "settle_peak_mm": 187.0,
+                "peak_load_N": 36701.0
+              },
+              {
+                "wheel": "RL",
+                "time_s": 68.1167,
+                "drop_mm": 107.1,
+                "speed_kmh": 23.5,
+                "off_ticks": 0,
+                "min_wheel_N": 19999.0,
+                "min_travel_mm": 50.2,
+                "settle_peak_mm": 164.4,
+                "peak_load_N": 47979.0
+              },
+              {
+                "wheel": "RR",
+                "time_s": 68.1167,
+                "drop_mm": 103.5,
+                "speed_kmh": 23.5,
+                "off_ticks": 0,
+                "min_wheel_N": 18393.0,
+                "min_travel_mm": 49.7,
+                "settle_peak_mm": 166.0,
+                "peak_load_N": 46931.0
+              }
+            ],
+            "peak_z_mps2": 2.71,
+            "peak_vz_mps": 0.226
+          }
+        },
+        "checked": {
+          "joint_engine": true,
+          "joint_onboard": true,
+          "joint_trace": true,
+          "joint_no_collision": true,
+          "joint_stopped": true,
+          "joint_doors": true,
+          "joint_contact": true,
+          "joint_bank": true,
+          "joint_FL_joint": true,
+          "joint_FL_supported": true,
+          "joint_FR_joint": true,
+          "joint_FR_supported": true,
+          "joint_RL_joint": true,
+          "joint_RL_supported": true,
+          "joint_RR_joint": true,
+          "joint_RR_supported": true,
+          "joint_axle_order": true,
+          "jointslow_engine": true,
+          "jointslow_onboard": true,
+          "jointslow_trace": true,
+          "jointslow_no_collision": true,
+          "jointslow_stopped": true,
+          "jointslow_doors": true,
+          "jointslow_contact": true,
+          "jointslow_bank": true,
+          "jointslow_FL_joint": true,
+          "jointslow_FL_supported": true,
+          "jointslow_FR_joint": true,
+          "jointslow_FR_supported": true,
+          "jointslow_RL_joint": true,
+          "jointslow_RL_supported": true,
+          "jointslow_RR_joint": true,
+          "jointslow_RR_supported": true,
+          "jointslow_axle_order": true,
+          "jointfast_engine": true,
+          "jointfast_onboard": true,
+          "jointfast_trace": true,
+          "jointfast_no_collision": true,
+          "jointfast_stopped": true,
+          "jointfast_doors": true,
+          "jointfast_contact": true,
+          "jointfast_bank": true,
+          "jointfast_FL_joint": true,
+          "jointfast_FL_supported": true,
+          "jointfast_FR_joint": true,
+          "jointfast_FR_supported": true,
+          "jointfast_RL_joint": true,
+          "jointfast_RL_supported": true,
+          "jointfast_RR_joint": true,
+          "jointfast_RR_supported": true,
+          "jointfast_axle_order": true,
+          "jointfull_engine": true,
+          "jointfull_onboard": true,
+          "jointfull_trace": true,
+          "jointfull_no_collision": true,
+          "jointfull_stopped": true,
+          "jointfull_doors": true,
+          "jointfull_contact": true,
+          "jointfull_bank": true,
+          "jointfull_FL_joint": true,
+          "jointfull_FL_supported": true,
+          "jointfull_FR_joint": true,
+          "jointfull_FR_supported": true,
+          "jointfull_RL_joint": true,
+          "jointfull_RL_supported": true,
+          "jointfull_RR_joint": true,
+          "jointfull_RR_supported": true,
+          "jointfull_axle_order": true,
+          "jointfastfull_engine": true,
+          "jointfastfull_onboard": true,
+          "jointfastfull_trace": true,
+          "jointfastfull_no_collision": true,
+          "jointfastfull_stopped": true,
+          "jointfastfull_doors": true,
+          "jointfastfull_contact": true,
+          "jointfastfull_bank": true,
+          "jointfastfull_FL_joint": true,
+          "jointfastfull_FL_supported": true,
+          "jointfastfull_FR_joint": true,
+          "jointfastfull_FR_supported": true,
+          "jointfastfull_RL_joint": true,
+          "jointfastfull_RL_supported": true,
+          "jointfastfull_RR_joint": true,
+          "jointfastfull_RR_supported": true,
+          "jointfastfull_axle_order": true
+        }
+      },
+      "stationary": {
+        "joint": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B2.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005032,
+            "r_factor_error": 0.005008
+          }
+        },
+        "jointslow": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B2.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005014,
+            "r_factor_error": 0.005017
+          }
+        },
+        "jointfast": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "0",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B2.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -197.0,
+              -197.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 3.95,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.004992,
+            "r_factor_error": 0.005018
+          }
+        },
+        "jointfull": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "47",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B2.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -199.0,
+              -198.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 5.46,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005007,
+            "r_factor_error": 0.004991
+          }
+        },
+        "jointfastfull": {
+          "checked": {
+            "traction_start": true,
+            "same_map_and_occupancy": true,
+            "command_sequence": true,
+            "parking_brake": true,
+            "no_motion": true,
+            "no_sustained_load_transfer": true,
+            "target_off_in_motion": true,
+            "bound": true,
+            "unwound": true,
+            "f_command": true,
+            "f_travel": true,
+            "r_command": true,
+            "r_travel": true
+          },
+          "detail": {
+            "scene": {
+              "map": "maps/Grundorf/global.cfg",
+              "riders": "47",
+              "spawn": "--spawn=496.627,688.01,359.96,8.43",
+              "time": "10:00",
+              "bus": "Vehicles/NJL6108EVF/NJL6108EVF_B2.bus"
+            },
+            "all_zero_load_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "front_difference_N": [
+              -199.0,
+              -198.0
+            ],
+            "slope_N_s": 0.0,
+            "peak_parked_kmh": 0.0,
+            "park_ground_mm": [
+              8606.7,
+              8606.1,
+              8323.7,
+              8321.7
+            ],
+            "trim_peak_mm": 5.46,
+            "trim_5s_mm": -0.0,
+            "f_factor_error": 0.005014,
+            "r_factor_error": 0.005018
+          }
+        }
+      }
+    }
+  }
+}

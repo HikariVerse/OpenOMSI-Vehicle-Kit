@@ -1,0 +1,14 @@
+{
+  "name": "K9B_R06.zip",
+  "sha256": "fbab4c29b557d184eb6e0e1c91f974c6d428e0cfa25d344f81e3383c61faf3ef",
+  "outer_name": "K9B_R06_完整交付.zip",
+  "outer_sha256": "cff82ffaf9b2d90efc36883d3cca05561336fdee01c5e8dbfced3772f54be297",
+  "unpacked": 287770847,
+  "checked_paths": 3697,
+  "nested": [
+    "R06/K9B_R06.zip"
+  ],
+  "delta_target_files": 164,
+  "delta_base_rebuilt": false,
+  "delta_sha256": "2b5a5c2d04e028d3ee4102f94e43b292852299bdb78d0a878b94662293c29cee"
+}

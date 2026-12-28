@@ -1,0 +1,11 @@
+{
+ "pre": "3a47b2ce67474300a6469a3e6c0bfe3ff1311c898bb1d3fd0921644f7cae8b59",
+ "after": "2914b453e366dde3d7d59ffff9a24dff3dc1e5a387f11e172bb3b946e3f1e5af",
+ "changed": [
+  "Vehicles/NJL6108EVF_RC1/Model/B1A_model.cfg",
+  "Vehicles/NJL6108EVF_RC1/Model/B1S_model.cfg",
+  "Vehicles/NJL6108EVF_RC1/Model/B1T_model.cfg",
+  "Vehicles/NJL6108EVF_RC1/Model/B1V_model.cfg",
+  "Vehicles/NJL6108EVF_RC1/Model/B1_model.cfg"
+ ]
+}

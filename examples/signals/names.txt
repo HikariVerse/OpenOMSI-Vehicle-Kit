@@ -1,0 +1,11 @@
+bench_power
+bench_target
+bench_pos
+bench_arrived
+bench_ready
+bench_demand
+bench_busy
+bench_permit
+bench_output
+bench_accepted
+bench_denied

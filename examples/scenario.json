@@ -1,0 +1,32 @@
+{
+  "passengers": true,
+  "riders": 0,
+  "traffic": 0,
+  "timetable": false,
+  "fields": [
+    "elec_busbar_main",
+    "Velocity_Ground",
+    "IBIS_TerminusIndex",
+    "PAX_Entry0_Open",
+    "PAX_Entry0_Busy",
+    "door_0"
+  ],
+  "interval": 0.05,
+  "snapshots": [
+    1,
+    6,
+    14
+  ],
+  "drive": [
+    [
+      0,
+      0,
+      0.4,
+      0
+    ]
+  ],
+  "settings": {
+    "pax_no_ticket": 1,
+    "standing_chance": 0
+  }
+}

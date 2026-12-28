@@ -1,0 +1,504 @@
+[2026-12-26T03:30:36Z INFO  openomsi_game::spawn] physics: OMSI 2 original physics; new bodies take OMSI 2 original physics (the only model the game offers)
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script t=20.5: trigger kw_elektrik_aus
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script: trigger kw_elektrik_aus -> true
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script t=20.7: trigger kw_m_enginestart
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script: trigger kw_m_enginestart -> true
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script t=21.0: trigger kw_elektrik_ein
+[2026-12-26T03:30:48Z INFO  openomsi_game::input_script] input script: trigger kw_elektrik_ein -> true
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.4: trigger kw_m_enginestart
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: trigger kw_m_enginestart -> true
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log pose
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 150.0000001246671, -0.0797466444133832)) (ground Some(0.0)), camera at Some(DVec3(150.0, 140.34074223588107, 2.5084445841904848)), 1 tiles loaded
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log Velocity
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log Velocity_Ground
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log Throttle
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log Brake
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log M_Wheel
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log k9_airbrake
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log engine_M_additional_load
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log k9_net_kw
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log k9_inhibit
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.7: log Axle_Steering_0_L
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.8: trigger automatic_D
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: trigger automatic_D -> true
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script t=21.9: trigger parking_brake_release
+[2026-12-26T03:30:49Z INFO  openomsi_game::input_script] input script: trigger parking_brake_release -> true
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log pose
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 150.00000012466063, -0.07977995571582852)) (ground Some(0.0)), camera at Some(DVec3(150.0, 140.34074223581797, 2.508411183727795)), 1 tiles loaded
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log Velocity
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log Velocity_Ground
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log Throttle
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log Brake
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log M_Wheel
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log k9_airbrake
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log engine_M_additional_load
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log k9_net_kw
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log k9_inhibit
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.2: log Axle_Steering_0_L
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.4: keydown Up
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log pose
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 150.00959365626653, -0.07980542435510429)) (ground Some(0.0)), camera at Some(DVec3(150.0, 140.3494231561075, 2.5083852765855346)), 1 tiles loaded
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log Velocity
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.36094412), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log Velocity_Ground
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.3624043), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log Throttle
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.6000001), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log Brake
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log M_Wheel
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(5737.895), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log k9_airbrake
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log engine_M_additional_load
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log k9_net_kw
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(2.4754138), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log k9_inhibit
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script t=22.7: log Axle_Steering_0_L
+[2026-12-26T03:30:50Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log pose
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 150.1940340129167, -0.07975539910481855)) (ground Some(0.0)), camera at Some(DVec3(150.0, 140.52872010504808, 2.508435358760443)), 1 tiles loaded
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.67, 2.59), on foot None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log Velocity
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(2.3296828), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log Velocity_Ground
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(2.3525066), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log Throttle
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log Brake
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log M_Wheel
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(8473.784), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log k9_airbrake
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log engine_M_additional_load
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log k9_net_kw
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(13.52782), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log k9_inhibit
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.2: log Axle_Steering_0_L
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log pose
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 150.67198145780452, -0.0797720068445602)) (ground Some(0.0)), camera at Some(DVec3(150.0, 141.00095726039206, 2.508418134409923)), 1 tiles loaded
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.67, 2.59), on foot None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log Velocity
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(4.512385), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log Velocity_Ground
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(4.531447), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log Throttle
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log Brake
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log M_Wheel
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(8856.334), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log k9_airbrake
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log engine_M_additional_load
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log k9_net_kw
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(26.17633), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log k9_inhibit
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script t=23.7: log Axle_Steering_0_L
+[2026-12-26T03:30:51Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log pose
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 151.4594175150359, -0.07977869161186146)) (ground Some(0.0)), camera at Some(DVec3(150.0, 141.78246790038483, 2.5084119520881503)), 1 tiles loaded
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.68, 2.59), on foot None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log Velocity
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(6.782295), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log Velocity_Ground
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(6.8021765), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log Throttle
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log Brake
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log M_Wheel
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(9133.709), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log k9_airbrake
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log engine_M_additional_load
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log k9_net_kw
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(39.92716), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log k9_inhibit
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.2: log Axle_Steering_0_L
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log pose
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 152.56699172402472, -0.07978715444707274)) (ground Some(0.0)), camera at Some(DVec3(150.0, 142.88398552560494, 2.5084035935916704)), 1 tiles loaded
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.68, 2.59), on foot None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log Velocity
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(9.119597), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log Velocity_Ground
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(9.139968), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log Throttle
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log Brake
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log M_Wheel
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(9385.518), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log k9_airbrake
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log engine_M_additional_load
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log k9_net_kw
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(54.7165), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log k9_inhibit
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script t=24.7: log Axle_Steering_0_L
+[2026-12-26T03:30:52Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log pose
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 154.0040058473914, -0.07979771338891806)) (ground Some(0.0)), camera at Some(DVec3(150.0, 144.31499357700537, 2.5083930496376157)), 1 tiles loaded
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.69, 2.59), on foot None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log Velocity
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(11.524826), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log Velocity_Ground
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(11.545681), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log Throttle
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log Brake
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log M_Wheel
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(9644.87), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log k9_airbrake
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log engine_M_additional_load
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log k9_net_kw
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(70.705925), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log k9_inhibit
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.2: log Axle_Steering_0_L
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log pose
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 155.78003483190872, -0.07980907118321778)) (ground Some(0.0)), camera at Some(DVec3(150.0, 146.08429114187498, 2.508381699204408)), 1 tiles loaded
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.70, 2.59), on foot None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log Velocity
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(13.99999), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log Velocity_Ground
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(14.021358), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log Throttle
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.85), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log Brake
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log M_Wheel
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(9912.002), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log k9_airbrake
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log engine_M_additional_load
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log k9_net_kw
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(87.9771), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log k9_inhibit
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.7: log Axle_Steering_0_L
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:53Z INFO  openomsi_game::input_script] input script t=25.9: keyup Up
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log pose
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 157.89705928747748, -0.07987616750439241)) (ground Some(0.0)), camera at Some(DVec3(150.0, 148.19618261119768, 2.508319956535581)), 1 tiles loaded
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.70, 2.59), on foot None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log Velocity
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(16.274248), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log Velocity_Ground
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(16.297518), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log Throttle
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.5500003), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log Brake
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log M_Wheel
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(6544.323), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log k9_airbrake
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log engine_M_additional_load
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log k9_net_kw
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(67.79649), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log k9_inhibit
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.2: log Axle_Steering_0_L
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log pose
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 160.23732186383307, -0.08017247679891892)) (ground Some(0.0)), camera at Some(DVec3(150.0, 150.53339702612092, 2.5080214241121195)), 1 tiles loaded
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.70, 2.59), on foot None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log Velocity
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(17.139074), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log Velocity_Ground
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(17.146263), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log Throttle
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.05000016), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log Brake
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log M_Wheel
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(561.39215), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log k9_airbrake
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log engine_M_additional_load
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log k9_net_kw
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(7.198243), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log k9_inhibit
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.7: log Axle_Steering_0_L
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:54Z INFO  openomsi_game::input_script] input script t=26.9: keydown Down
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log pose
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 162.58766472101883, -0.08032788685714576)) (ground Some(0.0)), camera at Some(DVec3(150.0, 152.88604236866445, 2.5078699289600803)), 1 tiles loaded
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.70, 2.59), on foot None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log Velocity
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(16.226336), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log Velocity_Ground
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(16.224546), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log Throttle
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log Brake
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.30000004), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log M_Wheel
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(-5884.248), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log k9_airbrake
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.123750046), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log engine_M_additional_load
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(338.57532), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log k9_net_kw
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(-38.465225), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log k9_inhibit
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.2: log Axle_Steering_0_L
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log pose
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 164.40401601693333, -0.08034336847186307)) (ground Some(0.0)), camera at Some(DVec3(150.0, 154.72043809704508, 2.5078255161632743)), 1 tiles loaded
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.68, 2.59), on foot None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log Velocity
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(7.109292), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log Velocity_Ground
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(9.213957), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log Throttle
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log Brake
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(0.7999999), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log M_Wheel
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(-8068.1855), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log k9_airbrake
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(0.7424998), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log engine_M_additional_load
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(464.23752), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log k9_net_kw
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(-22.63671), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log k9_inhibit
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script t=27.7: log Axle_Steering_0_L
+[2026-12-26T03:30:55Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log pose
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.0681455257381, -0.07959525109709387)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.4074987378479, 2.50858460573843)), 1 tiles loaded
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log Velocity
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.49602583), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log Velocity_Ground
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.40923452), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log Throttle
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log Brake
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log M_Wheel
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log k9_airbrake
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log engine_M_additional_load
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log k9_net_kw
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log k9_inhibit
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.2: log Axle_Steering_0_L
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log pose
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.068565151204, -0.07993017119987411)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40931283315922, 2.5082581758810463)), 1 tiles loaded
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log Velocity
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log Velocity_Ground
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.028340472), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log Throttle
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log Brake
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log M_Wheel
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log k9_airbrake
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log engine_M_additional_load
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log k9_net_kw
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log k9_inhibit
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script t=28.7: log Axle_Steering_0_L
+[2026-12-26T03:30:56Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log pose
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.06856210247633, -0.07994414884887946)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40930465738035, 2.508246408275619)), 1 tiles loaded
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log Velocity
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log Velocity_Ground
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log Throttle
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log Brake
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log M_Wheel
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log k9_airbrake
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log engine_M_additional_load
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log k9_net_kw
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log k9_inhibit
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.2: log Axle_Steering_0_L
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.6: keyup Down
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log pose
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.0685503834585, -0.07995525006196647)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40929252510523, 2.5082353633454817)), 1 tiles loaded
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log Velocity
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log Velocity_Ground
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log Throttle
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log Brake
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log M_Wheel
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log k9_airbrake
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log engine_M_additional_load
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log k9_net_kw
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log k9_inhibit
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script t=29.7: log Axle_Steering_0_L
+[2026-12-26T03:30:57Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log pose
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.06854524774297, -0.07996211678732723)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40928743126855, 2.508228534066827)), 1 tiles loaded
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log Velocity
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log Velocity_Ground
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log Throttle
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log Brake
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log M_Wheel
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log k9_airbrake
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log engine_M_additional_load
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log k9_net_kw
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log k9_inhibit
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.2: log Axle_Steering_0_L
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.6: trigger parking_brake_set
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: trigger parking_brake_set -> true
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log pose
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.0685412243794, -0.07996761221095983)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40928340798123, 2.5082230289831786)), 1 tiles loaded
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log Velocity
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log Velocity_Ground
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log Throttle
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log Brake
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log M_Wheel
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log k9_airbrake
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log engine_M_additional_load
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log k9_net_kw
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log k9_inhibit
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=30.7: log Axle_Steering_0_L
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script t=31.0: trigger automatic_N
+[2026-12-26T03:30:58Z INFO  openomsi_game::input_script] input script: trigger automatic_N -> true
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log pose
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.0685376779591, -0.07997212332403936)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40927985168224, 2.5082185121313945)), 1 tiles loaded
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log Velocity
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log Velocity_Ground
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log Throttle
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log Brake
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log M_Wheel
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log k9_airbrake
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log engine_M_additional_load
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log k9_net_kw
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log k9_inhibit
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.2: log Axle_Steering_0_L
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log pose
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: bus at Some(DVec3(150.0, 165.06853458836878, -0.07997604879581277)) (ground Some(0.0)), camera at Some(DVec3(150.0, 155.40927675383563, 2.508214574794229)), 1 tiles loaded
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: view std camera in the bus (0.00, -9.66, 2.59), on foot None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log Velocity
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Velocity = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log Velocity_Ground
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Velocity_Ground = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log Throttle
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Throttle = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log Brake
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Brake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log M_Wheel
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: M_Wheel = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log k9_airbrake
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_airbrake = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log engine_M_additional_load
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: engine_M_additional_load = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log k9_net_kw
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_net_kw = Some((Some(1.18), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log k9_inhibit
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: k9_inhibit = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script t=31.7: log Axle_Steering_0_L
+[2026-12-26T03:30:59Z INFO  openomsi_game::input_script] input script: Axle_Steering_0_L = Some((Some(0.0), ""))  hover None / None shown as None

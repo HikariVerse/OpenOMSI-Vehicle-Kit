@@ -1,0 +1,21 @@
+{
+ "public_install": "668618bbd2cc82378478fa901bb1911fff29a3cb1e149a9a363e7eede00d70c7",
+ "personal_install": "fcf540902b67b242f546464f0ee3f627bae7720cc521bae2075081889324d3c7",
+ "same_files": 631,
+ "wav": 627,
+ "groups": {
+  "e": 146,
+  "y": 145,
+  "z": 167,
+  "sfx": 169
+ },
+ "identical_to_original_except": [
+  "B1.cfg",
+  "B2.cfg",
+  "B2E.cfg",
+  "PA/CREDITS.txt"
+ ],
+ "script_sha256": "1ac05fc1e4fd5c240bebe985b211f10cced40246de4a44ef5385e38594c6c3bb",
+ "diff_previous_rc": 320,
+ "graphics_diff": 0
+}

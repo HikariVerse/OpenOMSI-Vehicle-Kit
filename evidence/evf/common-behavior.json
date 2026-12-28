@@ -1,0 +1,418 @@
+{
+ "SharedPublic": {
+  "B1_service": [
+   [
+    1.816667,
+    "z_brand.wav"
+   ],
+   [
+    4.7,
+    "z_next.wav"
+   ],
+   [
+    6.1,
+    "z_s4aac0e1da.wav"
+   ],
+   [
+    7.733333,
+    "z_ready.wav"
+   ],
+   [
+    11.366667,
+    "z_fee.wav"
+   ],
+   [
+    24.95,
+    "y_next.wav"
+   ],
+   [
+    26.166667,
+    "y_s4aac0e1da.wav"
+   ],
+   [
+    27.933333,
+    "e_next.wav"
+   ],
+   [
+    29.616667,
+    "e_s4aac0e1da.wav"
+   ]
+  ],
+  "B2_service": [
+   [
+    1.45,
+    "z_ride.wav"
+   ],
+   [
+    3.566667,
+    "z_next.wav"
+   ],
+   [
+    4.966667,
+    "z_sd4e623641.wav"
+   ],
+   [
+    6.433333,
+    "z_ready.wav"
+   ],
+   [
+    10.066667,
+    "y_next.wav"
+   ],
+   [
+    11.283333,
+    "y_sd4e623641.wav"
+   ],
+   [
+    12.783333,
+    "e_next.wav"
+   ],
+   [
+    14.466667,
+    "e_sd4e623641.wav"
+   ]
+  ],
+  "B2R_service": [
+   [
+    1.45,
+    "z_ride.wav"
+   ],
+   [
+    3.566667,
+    "z_next.wav"
+   ],
+   [
+    4.966667,
+    "z_s7ee28a048.wav"
+   ],
+   [
+    7.216667,
+    "z_ready.wav"
+   ],
+   [
+    10.85,
+    "z_fee.wav"
+   ],
+   [
+    24.433333,
+    "y_next.wav"
+   ],
+   [
+    25.65,
+    "y_s7ee28a048.wav"
+   ],
+   [
+    28.066667,
+    "e_next.wav"
+   ],
+   [
+    29.75,
+    "e_s7ee28a048.wav"
+   ]
+  ],
+  "B1_mute": {
+   "cut": 2.25,
+   "resume": 17.166667,
+   "warnings": [
+    "door_f_tone.wav",
+    "door_r_tone.wav"
+   ]
+  },
+  "B1_locked": {
+   "samples": 108,
+   "throttle": 0.73,
+   "max_speed": 0,
+   "wheel_torque": 0,
+   "after": 19.15
+  },
+  "B1_beams": {
+   "lights_abbl": [
+    1.0,
+    1.0
+   ],
+   "lights_fern": [
+    1.0,
+    1.0
+   ],
+   "lights_stand": [
+    1.0,
+    1.0
+   ],
+   "lights_blinker_l": [
+    1.0,
+    0.0
+   ],
+   "lights_blinker_r": [
+    1.0,
+    0.0
+   ],
+   "lights_warnblinker": [
+    1.0,
+    1.0
+   ]
+  },
+  "B1_switches": {
+   "nj_ac": [
+    1.0,
+    1.0
+   ],
+   "nj_wiper_l": [
+    1.0,
+    0.69
+   ],
+   "nj_shade": [
+    1.0,
+    1.0
+   ],
+   "nj_belt": [
+    1.0,
+    1.0
+   ],
+   "nj_showcoin": [
+    1.0,
+    1.0
+   ]
+  },
+  "B1_stop_request": {
+   "nj_stop_active": [
+    1.0,
+    0.0
+   ],
+   "nj_fold1_q": [
+    1.0,
+    0.0
+   ]
+  },
+  "B2_mute": {
+   "cut": 2.25,
+   "resume": 16.8,
+   "warnings": [
+    "door_f_tone.wav",
+    "door_r_tone.wav"
+   ]
+  },
+  "B2_locked": {
+   "samples": 107,
+   "throttle": 0.73,
+   "max_speed": 0,
+   "wheel_torque": 0,
+   "after": 20.01
+  },
+  "B2_beams": {
+   "lights_abbl": [
+    1.0,
+    1.0
+   ],
+   "lights_fern": [
+    1.0,
+    1.0
+   ],
+   "lights_stand": [
+    1.0,
+    1.0
+   ],
+   "lights_blinker_l": [
+    1.0,
+    0.0
+   ],
+   "lights_blinker_r": [
+    1.0,
+    0.0
+   ],
+   "lights_warnblinker": [
+    1.0,
+    1.0
+   ]
+  },
+  "B2_switches": {
+   "nj_ac": [
+    1.0,
+    1.0
+   ],
+   "nj_wiper_l": [
+    1.0,
+    0.69
+   ],
+   "nj_shade": [
+    1.0,
+    1.0
+   ],
+   "nj_belt": [
+    1.0,
+    1.0
+   ],
+   "nj_showcoin": [
+    1.0,
+    1.0
+   ]
+  },
+  "B2_stop_request": {
+   "nj_stop_active": [
+    1.0,
+    0.0
+   ],
+   "nj_fold1_q": [
+    1.0,
+    0.0
+   ]
+  },
+  "B1_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 35
+  },
+  "B2_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 36
+  },
+  "B2E_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 38
+  }
+ },
+ "SharedPersonal": {
+  "B1_service": [
+   [
+    1.816667,
+    "z_brand.wav"
+   ],
+   [
+    4.7,
+    "z_next.wav"
+   ],
+   [
+    6.1,
+    "z_s4aac0e1da.wav"
+   ],
+   [
+    7.733333,
+    "z_ready.wav"
+   ],
+   [
+    11.366667,
+    "z_fee.wav"
+   ],
+   [
+    24.95,
+    "y_next.wav"
+   ],
+   [
+    26.166667,
+    "y_s4aac0e1da.wav"
+   ],
+   [
+    27.933333,
+    "e_next.wav"
+   ],
+   [
+    29.616667,
+    "e_s4aac0e1da.wav"
+   ]
+  ],
+  "B2_service": [
+   [
+    1.45,
+    "z_ride.wav"
+   ],
+   [
+    3.566667,
+    "z_next.wav"
+   ],
+   [
+    4.966667,
+    "z_sd4e623641.wav"
+   ],
+   [
+    6.433333,
+    "z_ready.wav"
+   ],
+   [
+    10.066667,
+    "y_next.wav"
+   ],
+   [
+    11.283333,
+    "y_sd4e623641.wav"
+   ],
+   [
+    12.783333,
+    "e_next.wav"
+   ],
+   [
+    14.466667,
+    "e_sd4e623641.wav"
+   ]
+  ],
+  "B2R_service": [
+   [
+    1.45,
+    "z_ride.wav"
+   ],
+   [
+    3.566667,
+    "z_next.wav"
+   ],
+   [
+    4.966667,
+    "z_s7ee28a048.wav"
+   ],
+   [
+    7.216667,
+    "z_ready.wav"
+   ],
+   [
+    10.85,
+    "z_fee.wav"
+   ],
+   [
+    24.433333,
+    "y_next.wav"
+   ],
+   [
+    25.65,
+    "y_s7ee28a048.wav"
+   ],
+   [
+    28.066667,
+    "e_next.wav"
+   ],
+   [
+    29.75,
+    "e_s7ee28a048.wav"
+   ]
+  ],
+  "B1_mute": {
+   "cut": 2.25,
+   "resume": 17.166667,
+   "warnings": [
+    "door_f_tone.wav",
+    "door_r_tone.wav"
+   ]
+  },
+  "B2_mute": {
+   "cut": 2.25,
+   "resume": 16.8,
+   "warnings": [
+    "door_f_tone.wav",
+    "door_r_tone.wav"
+   ]
+  },
+  "B1_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 35
+  },
+  "B2_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 36
+  },
+  "B2E_run": {
+   "peak": 33.2,
+   "end": 0.0,
+   "sources": 38
+  }
+ }
+}

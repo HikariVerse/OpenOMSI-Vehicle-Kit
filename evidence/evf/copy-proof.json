@@ -1,0 +1,14 @@
+{
+ "public_manifest": "668618bbd2cc82378478fa901bb1911fff29a3cb1e149a9a363e7eede00d70c7",
+ "personal_manifest": "b1cb0a74bb3533f1c3bcda2725412752a7a710489c804b31e57430d882f75a30",
+ "installation_files": 2111,
+ "full_files": 2119,
+ "patch_files": 62,
+ "patch_install": {
+  "Fonts": 1,
+  "Vehicles": 59
+ },
+ "shared_sound": 631,
+ "verified": "ZIP extraction + overwrite + SHA256 of every path in both directions; complete package and installation trees matched",
+ "player_programs": 0
+}

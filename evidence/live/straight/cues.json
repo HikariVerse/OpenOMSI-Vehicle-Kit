@@ -1,0 +1,974 @@
+[
+  [
+    0.5,
+    "trigger kw_elektrik_aus"
+  ],
+  [
+    0.65,
+    "trigger kw_m_enginestart"
+  ],
+  [
+    1,
+    "trigger kw_elektrik_ein"
+  ],
+  [
+    1.4,
+    "trigger kw_m_enginestart"
+  ],
+  [
+    1.7,
+    "log pose"
+  ],
+  [
+    1.7,
+    "log Velocity"
+  ],
+  [
+    1.7,
+    "log Velocity_Ground"
+  ],
+  [
+    1.7,
+    "log Throttle"
+  ],
+  [
+    1.7,
+    "log Brake"
+  ],
+  [
+    1.7,
+    "log M_Wheel"
+  ],
+  [
+    1.7,
+    "log k9_airbrake"
+  ],
+  [
+    1.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    1.7,
+    "log k9_net_kw"
+  ],
+  [
+    1.7,
+    "log k9_inhibit"
+  ],
+  [
+    1.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    1.75,
+    "trigger automatic_D"
+  ],
+  [
+    1.9,
+    "trigger parking_brake_release"
+  ],
+  [
+    2.2,
+    "log pose"
+  ],
+  [
+    2.2,
+    "log Velocity"
+  ],
+  [
+    2.2,
+    "log Velocity_Ground"
+  ],
+  [
+    2.2,
+    "log Throttle"
+  ],
+  [
+    2.2,
+    "log Brake"
+  ],
+  [
+    2.2,
+    "log M_Wheel"
+  ],
+  [
+    2.2,
+    "log k9_airbrake"
+  ],
+  [
+    2.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    2.2,
+    "log k9_net_kw"
+  ],
+  [
+    2.2,
+    "log k9_inhibit"
+  ],
+  [
+    2.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    2.4,
+    "keydown Up"
+  ],
+  [
+    2.7,
+    "log pose"
+  ],
+  [
+    2.7,
+    "log Velocity"
+  ],
+  [
+    2.7,
+    "log Velocity_Ground"
+  ],
+  [
+    2.7,
+    "log Throttle"
+  ],
+  [
+    2.7,
+    "log Brake"
+  ],
+  [
+    2.7,
+    "log M_Wheel"
+  ],
+  [
+    2.7,
+    "log k9_airbrake"
+  ],
+  [
+    2.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    2.7,
+    "log k9_net_kw"
+  ],
+  [
+    2.7,
+    "log k9_inhibit"
+  ],
+  [
+    2.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    3.2,
+    "log pose"
+  ],
+  [
+    3.2,
+    "log Velocity"
+  ],
+  [
+    3.2,
+    "log Velocity_Ground"
+  ],
+  [
+    3.2,
+    "log Throttle"
+  ],
+  [
+    3.2,
+    "log Brake"
+  ],
+  [
+    3.2,
+    "log M_Wheel"
+  ],
+  [
+    3.2,
+    "log k9_airbrake"
+  ],
+  [
+    3.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    3.2,
+    "log k9_net_kw"
+  ],
+  [
+    3.2,
+    "log k9_inhibit"
+  ],
+  [
+    3.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    3.7,
+    "log pose"
+  ],
+  [
+    3.7,
+    "log Velocity"
+  ],
+  [
+    3.7,
+    "log Velocity_Ground"
+  ],
+  [
+    3.7,
+    "log Throttle"
+  ],
+  [
+    3.7,
+    "log Brake"
+  ],
+  [
+    3.7,
+    "log M_Wheel"
+  ],
+  [
+    3.7,
+    "log k9_airbrake"
+  ],
+  [
+    3.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    3.7,
+    "log k9_net_kw"
+  ],
+  [
+    3.7,
+    "log k9_inhibit"
+  ],
+  [
+    3.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    4.2,
+    "log pose"
+  ],
+  [
+    4.2,
+    "log Velocity"
+  ],
+  [
+    4.2,
+    "log Velocity_Ground"
+  ],
+  [
+    4.2,
+    "log Throttle"
+  ],
+  [
+    4.2,
+    "log Brake"
+  ],
+  [
+    4.2,
+    "log M_Wheel"
+  ],
+  [
+    4.2,
+    "log k9_airbrake"
+  ],
+  [
+    4.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    4.2,
+    "log k9_net_kw"
+  ],
+  [
+    4.2,
+    "log k9_inhibit"
+  ],
+  [
+    4.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    4.7,
+    "log pose"
+  ],
+  [
+    4.7,
+    "log Velocity"
+  ],
+  [
+    4.7,
+    "log Velocity_Ground"
+  ],
+  [
+    4.7,
+    "log Throttle"
+  ],
+  [
+    4.7,
+    "log Brake"
+  ],
+  [
+    4.7,
+    "log M_Wheel"
+  ],
+  [
+    4.7,
+    "log k9_airbrake"
+  ],
+  [
+    4.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    4.7,
+    "log k9_net_kw"
+  ],
+  [
+    4.7,
+    "log k9_inhibit"
+  ],
+  [
+    4.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    5.2,
+    "log pose"
+  ],
+  [
+    5.2,
+    "log Velocity"
+  ],
+  [
+    5.2,
+    "log Velocity_Ground"
+  ],
+  [
+    5.2,
+    "log Throttle"
+  ],
+  [
+    5.2,
+    "log Brake"
+  ],
+  [
+    5.2,
+    "log M_Wheel"
+  ],
+  [
+    5.2,
+    "log k9_airbrake"
+  ],
+  [
+    5.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    5.2,
+    "log k9_net_kw"
+  ],
+  [
+    5.2,
+    "log k9_inhibit"
+  ],
+  [
+    5.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    5.7,
+    "log pose"
+  ],
+  [
+    5.7,
+    "log Velocity"
+  ],
+  [
+    5.7,
+    "log Velocity_Ground"
+  ],
+  [
+    5.7,
+    "log Throttle"
+  ],
+  [
+    5.7,
+    "log Brake"
+  ],
+  [
+    5.7,
+    "log M_Wheel"
+  ],
+  [
+    5.7,
+    "log k9_airbrake"
+  ],
+  [
+    5.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    5.7,
+    "log k9_net_kw"
+  ],
+  [
+    5.7,
+    "log k9_inhibit"
+  ],
+  [
+    5.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    5.9,
+    "keyup Up"
+  ],
+  [
+    6.2,
+    "log pose"
+  ],
+  [
+    6.2,
+    "log Velocity"
+  ],
+  [
+    6.2,
+    "log Velocity_Ground"
+  ],
+  [
+    6.2,
+    "log Throttle"
+  ],
+  [
+    6.2,
+    "log Brake"
+  ],
+  [
+    6.2,
+    "log M_Wheel"
+  ],
+  [
+    6.2,
+    "log k9_airbrake"
+  ],
+  [
+    6.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    6.2,
+    "log k9_net_kw"
+  ],
+  [
+    6.2,
+    "log k9_inhibit"
+  ],
+  [
+    6.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    6.7,
+    "log pose"
+  ],
+  [
+    6.7,
+    "log Velocity"
+  ],
+  [
+    6.7,
+    "log Velocity_Ground"
+  ],
+  [
+    6.7,
+    "log Throttle"
+  ],
+  [
+    6.7,
+    "log Brake"
+  ],
+  [
+    6.7,
+    "log M_Wheel"
+  ],
+  [
+    6.7,
+    "log k9_airbrake"
+  ],
+  [
+    6.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    6.7,
+    "log k9_net_kw"
+  ],
+  [
+    6.7,
+    "log k9_inhibit"
+  ],
+  [
+    6.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    6.9,
+    "keydown Down"
+  ],
+  [
+    7.2,
+    "log pose"
+  ],
+  [
+    7.2,
+    "log Velocity"
+  ],
+  [
+    7.2,
+    "log Velocity_Ground"
+  ],
+  [
+    7.2,
+    "log Throttle"
+  ],
+  [
+    7.2,
+    "log Brake"
+  ],
+  [
+    7.2,
+    "log M_Wheel"
+  ],
+  [
+    7.2,
+    "log k9_airbrake"
+  ],
+  [
+    7.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    7.2,
+    "log k9_net_kw"
+  ],
+  [
+    7.2,
+    "log k9_inhibit"
+  ],
+  [
+    7.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    7.7,
+    "log pose"
+  ],
+  [
+    7.7,
+    "log Velocity"
+  ],
+  [
+    7.7,
+    "log Velocity_Ground"
+  ],
+  [
+    7.7,
+    "log Throttle"
+  ],
+  [
+    7.7,
+    "log Brake"
+  ],
+  [
+    7.7,
+    "log M_Wheel"
+  ],
+  [
+    7.7,
+    "log k9_airbrake"
+  ],
+  [
+    7.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    7.7,
+    "log k9_net_kw"
+  ],
+  [
+    7.7,
+    "log k9_inhibit"
+  ],
+  [
+    7.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    8.2,
+    "log pose"
+  ],
+  [
+    8.2,
+    "log Velocity"
+  ],
+  [
+    8.2,
+    "log Velocity_Ground"
+  ],
+  [
+    8.2,
+    "log Throttle"
+  ],
+  [
+    8.2,
+    "log Brake"
+  ],
+  [
+    8.2,
+    "log M_Wheel"
+  ],
+  [
+    8.2,
+    "log k9_airbrake"
+  ],
+  [
+    8.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    8.2,
+    "log k9_net_kw"
+  ],
+  [
+    8.2,
+    "log k9_inhibit"
+  ],
+  [
+    8.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    8.7,
+    "log pose"
+  ],
+  [
+    8.7,
+    "log Velocity"
+  ],
+  [
+    8.7,
+    "log Velocity_Ground"
+  ],
+  [
+    8.7,
+    "log Throttle"
+  ],
+  [
+    8.7,
+    "log Brake"
+  ],
+  [
+    8.7,
+    "log M_Wheel"
+  ],
+  [
+    8.7,
+    "log k9_airbrake"
+  ],
+  [
+    8.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    8.7,
+    "log k9_net_kw"
+  ],
+  [
+    8.7,
+    "log k9_inhibit"
+  ],
+  [
+    8.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    9.2,
+    "log pose"
+  ],
+  [
+    9.2,
+    "log Velocity"
+  ],
+  [
+    9.2,
+    "log Velocity_Ground"
+  ],
+  [
+    9.2,
+    "log Throttle"
+  ],
+  [
+    9.2,
+    "log Brake"
+  ],
+  [
+    9.2,
+    "log M_Wheel"
+  ],
+  [
+    9.2,
+    "log k9_airbrake"
+  ],
+  [
+    9.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    9.2,
+    "log k9_net_kw"
+  ],
+  [
+    9.2,
+    "log k9_inhibit"
+  ],
+  [
+    9.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    9.6,
+    "keyup Down"
+  ],
+  [
+    9.7,
+    "log pose"
+  ],
+  [
+    9.7,
+    "log Velocity"
+  ],
+  [
+    9.7,
+    "log Velocity_Ground"
+  ],
+  [
+    9.7,
+    "log Throttle"
+  ],
+  [
+    9.7,
+    "log Brake"
+  ],
+  [
+    9.7,
+    "log M_Wheel"
+  ],
+  [
+    9.7,
+    "log k9_airbrake"
+  ],
+  [
+    9.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    9.7,
+    "log k9_net_kw"
+  ],
+  [
+    9.7,
+    "log k9_inhibit"
+  ],
+  [
+    9.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    10.2,
+    "log pose"
+  ],
+  [
+    10.2,
+    "log Velocity"
+  ],
+  [
+    10.2,
+    "log Velocity_Ground"
+  ],
+  [
+    10.2,
+    "log Throttle"
+  ],
+  [
+    10.2,
+    "log Brake"
+  ],
+  [
+    10.2,
+    "log M_Wheel"
+  ],
+  [
+    10.2,
+    "log k9_airbrake"
+  ],
+  [
+    10.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    10.2,
+    "log k9_net_kw"
+  ],
+  [
+    10.2,
+    "log k9_inhibit"
+  ],
+  [
+    10.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    10.6,
+    "trigger parking_brake_set"
+  ],
+  [
+    10.7,
+    "log pose"
+  ],
+  [
+    10.7,
+    "log Velocity"
+  ],
+  [
+    10.7,
+    "log Velocity_Ground"
+  ],
+  [
+    10.7,
+    "log Throttle"
+  ],
+  [
+    10.7,
+    "log Brake"
+  ],
+  [
+    10.7,
+    "log M_Wheel"
+  ],
+  [
+    10.7,
+    "log k9_airbrake"
+  ],
+  [
+    10.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    10.7,
+    "log k9_net_kw"
+  ],
+  [
+    10.7,
+    "log k9_inhibit"
+  ],
+  [
+    10.7,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    11,
+    "trigger automatic_N"
+  ],
+  [
+    11.2,
+    "log pose"
+  ],
+  [
+    11.2,
+    "log Velocity"
+  ],
+  [
+    11.2,
+    "log Velocity_Ground"
+  ],
+  [
+    11.2,
+    "log Throttle"
+  ],
+  [
+    11.2,
+    "log Brake"
+  ],
+  [
+    11.2,
+    "log M_Wheel"
+  ],
+  [
+    11.2,
+    "log k9_airbrake"
+  ],
+  [
+    11.2,
+    "log engine_M_additional_load"
+  ],
+  [
+    11.2,
+    "log k9_net_kw"
+  ],
+  [
+    11.2,
+    "log k9_inhibit"
+  ],
+  [
+    11.2,
+    "log Axle_Steering_0_L"
+  ],
+  [
+    11.7,
+    "log pose"
+  ],
+  [
+    11.7,
+    "log Velocity"
+  ],
+  [
+    11.7,
+    "log Velocity_Ground"
+  ],
+  [
+    11.7,
+    "log Throttle"
+  ],
+  [
+    11.7,
+    "log Brake"
+  ],
+  [
+    11.7,
+    "log M_Wheel"
+  ],
+  [
+    11.7,
+    "log k9_airbrake"
+  ],
+  [
+    11.7,
+    "log engine_M_additional_load"
+  ],
+  [
+    11.7,
+    "log k9_net_kw"
+  ],
+  [
+    11.7,
+    "log k9_inhibit"
+  ],
+  [
+    11.7,
+    "log Axle_Steering_0_L"
+  ]
+]

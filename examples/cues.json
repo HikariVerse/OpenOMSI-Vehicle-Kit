@@ -1,0 +1,15 @@
+[
+  [0.50,"trigger bench_request"],
+  [0.90,"log bench_target"],
+  [1.05,"shot locked.png"],
+  [1.40,"trigger bench_on"],
+  [1.50,"trigger bench_request"],
+  [1.83,"log bench_pos"],
+  [2.60,"log bench_arrived"],
+  [2.75,"shot arrived.png"],
+  [3.10,"trigger bench_reset"],
+  [4.35,"log bench_power"],
+  [4.35,"log bench_pos"],
+  [4.35,"log bench_arrived"],
+  [4.60,"shot reset.png"]
+]

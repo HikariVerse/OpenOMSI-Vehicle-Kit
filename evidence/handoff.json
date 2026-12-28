@@ -1,0 +1,1269 @@
+{
+  "data": "Unzipped kit in new path with CJK and spaces, no external package, Windows, Blender CLI, test surface only.",
+  "python": "3.13.5",
+  "engine": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+  "unchanged": true,
+  "tests": {
+    "Vehicles/Bench/Bench.bus": "67db6f0399ab6a9a7e64f5b5e2896175e17d02785400aec84163c3b88ae4818d",
+    "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+    "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+    "Vehicles/Bench/Model/panel.cfg": "4409a0fabeb3f84a851a4a7cc41d3a93b26910f29931ee47ed6ecf652c4a79ec",
+    "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+    "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+    "Vehicles/Bench/Script/panel.osc": "244942286ba73e6842a8176767be85f13e4390617e118e72a9c9bea563663c43",
+    "Vehicles/Bench/Script/rates.txt": "6bdb931c8fe8435dbbc82d1d85af3dce704962d80cd18e9cfcd5a7ecb25bcb6a",
+    "Vehicles/Bench/Script/vars.txt": "09b4ee0733a6baacc5464072459196072199fe1cca4dc368879e61b1f5b1cc71",
+    "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+  },
+  "actions": [
+    {
+      "step": "doctor",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "doctor",
+        "--engine",
+        "$engine",
+        "--blender",
+        "$blender"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.541
+    },
+    {
+      "step": "integrity",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/verify_kit.py",
+        "--replay"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 2.261
+    },
+    {
+      "step": "selftest",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/selftest.py"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 13.707
+    },
+    {
+      "step": "find",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/find.py",
+        "车门开了人不上车",
+        "--scope",
+        "case",
+        "--limit",
+        "1",
+        "--json"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.183
+    },
+    {
+      "step": "init",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "init",
+        "Bench",
+        "../Study"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.259
+    },
+    {
+      "step": "base",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/audit.py",
+        "examples/Lab",
+        "--prefix",
+        "bench_",
+        "--out",
+        "../audit0"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.176
+    },
+    {
+      "step": "f1",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/observe.py",
+        "evidence/live/signals/variables.csv",
+        "examples/signals/rules.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.135
+    },
+    {
+      "step": "f2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/check_panel.py",
+        "evidence/live/signals"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.403
+    },
+    {
+      "step": "f3",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/observe.py",
+        "evidence/live/reversed/variables.csv",
+        "examples/signals/rules.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.106
+    },
+    {
+      "step": "f4",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/check_panel.py",
+        "evidence/live/reversed"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "wall_s": 0.351
+    },
+    {
+      "step": "fixture",
+      "args": [
+        "$blender",
+        "-b",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "tools/blend_export.py",
+        "--",
+        "--fixture",
+        "--out",
+        "../export"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 3.148
+    },
+    {
+      "step": "newscene",
+      "args": [
+        "$blender",
+        "-b",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "examples/pose_scene.py",
+        "--",
+        "../slope.blend"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 3.548
+    },
+    {
+      "step": "readscene",
+      "args": [
+        "$blender",
+        "-b",
+        "--factory-startup",
+        "--disable-autoexec",
+        "../slope.blend",
+        "--python-exit-code",
+        "1",
+        "-P",
+        "tools/blend_export.py",
+        "--",
+        "--collection",
+        "Probe",
+        "--out",
+        "../poses"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 2.975
+    },
+    {
+      "step": "positions",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "examples/read_pose.py",
+        "../poses"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.131
+    },
+    {
+      "step": "mount",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/mount.py",
+        "examples/Lab",
+        "../export",
+        "Bench",
+        "../mounted",
+        "--replace",
+        "examples/bench-replace.json"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.232
+    },
+    {
+      "step": "a2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/audit.py",
+        "../mounted/tree",
+        "--prefix",
+        "bench_",
+        "--decode",
+        "--out",
+        "../audit2"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.2
+    },
+    {
+      "step": "jig",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/jig.py",
+        "examples/pivot.json",
+        "--out",
+        "../axis"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.099
+    },
+    {
+      "step": "rise",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lesson.py",
+        "rise",
+        "--out",
+        "../rise"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.166
+    },
+    {
+      "step": "hinge",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lesson.py",
+        "hinge",
+        "--out",
+        "../hinge"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.189
+    },
+    {
+      "step": "paint",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lesson.py",
+        "paint",
+        "--out",
+        "../paint"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.179
+    },
+    {
+      "step": "sig",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/signals.py",
+        "../good"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.216
+    },
+    {
+      "step": "signeg",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/signals.py",
+        "../bad",
+        "--reverse-indicator"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.191
+    },
+    {
+      "step": "single",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "diff",
+        "../good",
+        "../bad",
+        "../one"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.201
+    },
+    {
+      "step": "a3",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/audit.py",
+        "../good",
+        "--prefix",
+        "bench_",
+        "--decode",
+        "--out",
+        "../audit3"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.226
+    },
+    {
+      "step": "a4",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/audit.py",
+        "../bad",
+        "--prefix",
+        "bench_",
+        "--decode",
+        "--out",
+        "../audit4"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.261
+    },
+    {
+      "step": "obs",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/observe.py",
+        "evidence/live/n0490.csv",
+        "examples/k9b-r06-rules.csv",
+        "--out",
+        "../state.json"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.168
+    },
+    {
+      "step": "road1",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/road.py",
+        "extract",
+        "evidence/live/straight",
+        "../drive.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.13
+    },
+    {
+      "step": "road2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/road.py",
+        "report",
+        "../drive.csv",
+        "--start",
+        "1.7",
+        "--end",
+        "11.7"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.132
+    },
+    {
+      "step": "frames",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/trace.py",
+        "evidence/perf01-timestamps.csv",
+        "22.5",
+        "32.5"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.181
+    },
+    {
+      "step": "doors",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/mix.py",
+        "evidence/live/audio/doors.txt",
+        "../doors.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.154
+    },
+    {
+      "step": "short",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/mix.py",
+        "evidence/live/audio/short.txt",
+        "../short.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.268
+    },
+    {
+      "step": "rolling",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "examples/rolling/check.py",
+        "evidence/live/rolling/connected",
+        "evidence/live/rolling/cut",
+        "--speed",
+        "evidence/live/rolling/speed"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.203
+    },
+    {
+      "step": "stage",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "stage",
+        "../Study/content",
+        "../Study/runs/stage01",
+        "--base",
+        "../Study/lab"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.179
+    },
+    {
+      "step": "plan",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/handoff.py",
+        "plan",
+        "../Study",
+        "../Study/change/rc01"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.185
+    },
+    {
+      "step": "gate",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/handoff.py",
+        "check",
+        "../Study",
+        "../Study/change/rc01",
+        "--out",
+        "../Study/change/r1.json"
+      ],
+      "exit": 2,
+      "expected": 2,
+      "wall_s": 0.201
+    },
+    {
+      "step": "pack",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "pack",
+        "../Study/content",
+        "../Study/release/local"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.204
+    },
+    {
+      "step": "verify",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/workshop.py",
+        "verify",
+        "../Study/release/local",
+        "--content",
+        "../Study/content"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.146
+    },
+    {
+      "step": "bench",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lab.py",
+        "bench",
+        "--exe",
+        "$engine",
+        "--lab",
+        "../Study/runs/stage01",
+        "--out",
+        "../b1"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 42.952
+    },
+    {
+      "step": "confirm",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/confirm.py",
+        "../b1"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.247
+    },
+    {
+      "step": "loop-g1",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lab.py",
+        "session",
+        "--exe",
+        "$engine",
+        "--lab",
+        "../good",
+        "--seconds",
+        "26",
+        "--delay",
+        "12",
+        "--warm-from",
+        "../b1",
+        "--cues",
+        "examples/signals/cues.json",
+        "--out",
+        "../g1"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 28.029
+    },
+    {
+      "step": "logs-g1",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/observe.py",
+        "../g1/session/variables.csv",
+        "examples/signals/rules.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.244
+    },
+    {
+      "step": "screen-g1",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/check_panel.py",
+        "../g1"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.355
+    },
+    {
+      "step": "loop-g2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/lab.py",
+        "session",
+        "--exe",
+        "$engine",
+        "--lab",
+        "../bad",
+        "--seconds",
+        "26",
+        "--delay",
+        "12",
+        "--warm-from",
+        "../b1",
+        "--cues",
+        "examples/signals/cues.json",
+        "--out",
+        "../g2"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 27.881
+    },
+    {
+      "step": "logs-g2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/observe.py",
+        "../g2/session/variables.csv",
+        "examples/signals/rules.csv"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 0.096
+    },
+    {
+      "step": "screen-g2",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/check_panel.py",
+        "../g2"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "wall_s": 0.289
+    },
+    {
+      "step": "roundtrip",
+      "args": [
+        "$python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/verify_kit.py",
+        "--replay"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "wall_s": 2.15
+    }
+  ],
+  "tested_inputs": {
+    "examples/bench-replace.json": "b865f3391c91ef6ecb0fd8681b141975c292f19b20f1143e5dbb4b06f52b4574",
+    "examples/bench-rules.csv": "f22cb30c59132f426714603a855702c3eaa8c4d631254b83b7fa7560dfe33497",
+    "examples/clicks.csv": "8ffc9530907e99b335b0e6533dcb97f8df73d6c0644eaf4dcf1ac03cb27e43ea",
+    "examples/clicks.json": "c6823b18d9150d005b723f7cc03e48e0cbbaf124e13722c1744853e3f2372de0",
+    "examples/cues.json": "dbb32948c841d0b8853c8792ce2d9ecafeaee1dad1ec8310b6b4a562cef4999b",
+    "examples/door-windows.json": "f9cc4ce196de9a0b1927d40f7e206e1cc5f5f6df195d0dff2b658ad85aac964b",
+    "examples/hinge.json": "de8e4f13f868ef881e2c24e3131a053b69b899417d073414411763f4c3d70cc7",
+    "examples/k9b-r06-cues.json": "ec73784d9729b51e7cf1b212bd8116e59596b0cfb297e2e89794b5ef210e8f7b",
+    "examples/k9b-r06-phases.csv": "cc41ce5f674bb3d93c970c85ac6d621a30f7c3f0d8d35a7fb1830117e3351e41",
+    "examples/k9b-r06-rules.csv": "00189a72e118581be74e7462a208c659ed68c7f1d9ad9f5cfe49adaf1d5359b8",
+    "examples/pivot.json": "bfb88022c45a8f5fd055e572df89b27e1286a8430cb52b5533f0918f70814c53",
+    "examples/pose_scene.py": "3611e654853f4101d6bc89ef569df5a3bb316c6195e9e5dbddcd7c259eebec73",
+    "examples/r06-straight.json": "feb104259a0aeb411ba6c079d224b80da44c6ef28ae4fd2074d9f11eb1534042",
+    "examples/read_pose.py": "8e114faeec87ae9d4208b50e5d122775f347f6bcded408b2ff8c20e0d91249ff",
+    "examples/rise.json": "6db8b513f32e3ba0a58cd3f70e792917b6eebd74c33a18b68b9ef98039746115",
+    "examples/slide.json": "a5f3f6f0526cc61dd8236cedbeabb9c69a5b581bd1e2889e52fcc648780bdf11",
+    "issues/cases.csv": "afb04550efbcd84c429b383ce436cd537d5e4f80b20b89f3dd121bb13e564624",
+    "issues/queries.csv": "6f668bc329b8aef90796367a1665a3f616f80aa755c623804b3fad75fd125428",
+    "issues/terms.json": "ca856583f8c07c0ebc7a551a5b758968302307f6e9a71a9bb07cf962f096235c",
+    "issues/topics.json": "4fc4db85560b8f90c3d30322bb18d41979138a760b93e179306bafd120476044",
+    "site/build.py": "8387b53f687d70b5c2dffb4556f26bfa080434a41f2d2dded5a0bc2cad065630",
+    "templates/acceptance.csv": "75f9fc9ca3ac0beff0dc9988a98362ffbdc29b387649550d13c7c1b309ee8bf0",
+    "templates/issues.csv": "93e56aca9b09204a63e2b8f3315d7f201f2d60630453b418eab47775361347fd",
+    "tools/audit.py": "126940183f3cfdb7427cb6e432c14c84849447671e8f4219fc072dbc7f9ef030",
+    "tools/blend_export.py": "1f2177081ff69e9a1b67629d0f35ab6bcfe83d6c80c014a2a5b090f95b6610df",
+    "tools/check_panel.py": "01f6d2a01bbc80c9c454e6b98c6d37d1ac75ca320f175711dbe002e1b352c53f",
+    "tools/confirm.py": "4062f649fc3a78cc5b3c958f67ee4de202ab2da1d064e274d33bb5dce0aed713",
+    "tools/find.py": "78d10e8674abe5afbe13e2f4b17694effc2274b64193b5e51d65c6dd58e4c41a",
+    "tools/handoff.py": "f8e01ab338864efaed8b9daf70dfe2aef0d47c2853ffa885a1e7e05ab5d0f518",
+    "tools/jig.py": "752aadac516ef4b2021ac17d4239eaf7b74b507454df5a02c3832d51615e75b8",
+    "tools/lab.py": "8b74b6315d3504a0c09f1c70a1a93a2350ce2dcb16f73c438e91f754ccd60853",
+    "tools/lesson.py": "a6f7bc0f5d4100f9b66e352d4388aeb7bbfe7a11e0bc30fec8162a2bf6a02704",
+    "tools/mix.py": "763844b2052a52f5476833647027bdb130ba2dfb4d4d09f10fe926e3974ab7bd",
+    "tools/mount.py": "2da03b56f8b0d704e006e9f9e3db7d932fc54e9c30867591301f0663e8319b65",
+    "tools/o3d.py": "1f3467e5f89ebf189332f6104b24ee52a4d71c5dcce59ef7018dd6d442258660",
+    "tools/observe.py": "0d053df928a3f78411b5232078c20e7b9cf4e5c9aceecd78b080696c41f8bda3",
+    "tools/private_run.py": "ea7a7b49dced6624f40e5e859ba1602d80c4a776826629de936735fcbb2d564f",
+    "tools/road.py": "7da3a248914df3de352088c137e82fd914110fd17c02884e10f6cc63a5d24b48",
+    "tools/selftest.py": "c5c4ef20b409a8bad3fc44e2fc7eeefd551f3e73259e3ad79e5d8355c9fe9165",
+    "tools/signals.py": "377502e4ad9f30a62311e0fcd739a07ea412bda6571a88336d8a86cadf7621b2",
+    "tools/soundcheck.py": "12e3f12ae86838b5867332afd982a75a9a1031d1cafcaeba8810fbb0233d672d",
+    "tools/trace.py": "c1931eb1744aec6eebdc41dcaf445577568545599b78366358214a847ea9a830",
+    "tools/verify_kit.py": "13f813d753401f120c36f3f943af208ff9f07ae62d7b983de1f6b0db6dbb003c",
+    "tools/walk.py": "37d570bdba8bbd41ea5b2e53c7b67472572847c84424a2efd3560c04606885d1",
+    "tools/workshop.py": "4e27a67d46569609ee1b81c61f6539b43f0cb775afcb7c18b6221497cec88c91",
+    "templates/project/changes.csv": "2b101fd607468d933f1635f211fa2e940c05b4a5a37ea7b42f479b79e8b633a9",
+    "templates/project/contracts.csv": "b0d96122015775c98815dd7638e0c9cfd1650ab50beee9617366d3de8c4cec85",
+    "templates/project/cues.sample.json": "2db30a5ae5d8496433e94f13df6d036e170301360b015e531e39fd5ead2dc6d3",
+    "templates/project/dependencies.csv": "d8ca72bc5081b2c763ac963b6274fab72cd17100f42582ae1704dd8543c9069b",
+    "templates/project/dimensions.csv": "0a007fcfefbb3aaff13b8f444875a1621e5b380ece93ad0470b7fb305d730d40",
+    "templates/project/experiments.csv": "edb29eaafcf80430055dfe6d7b6741061d1a0fc8e80dcd7e73d8162e9a9c2aa8",
+    "templates/project/inputs.csv": "0082bda07a70675f90560b082bed8c190ab01f23c6e872c4fb34fb06be0d5373",
+    "templates/project/parts.csv": "98d5832a688427733cf010cd0c45349a8bfc9cf6412629e84407cac8b1892481",
+    "templates/project/runs.csv": "580b473f47a5f5c259c873d4e93ce3e89d9491efd584087125c569d058ff2509",
+    "templates/project/shots.csv": "e2ef35ac4e99863c98394392a2ae4e8f19e364c88d6b9728f34ce946bbb53cc5",
+    "templates/project/sources.csv": "65160b80ddbcb5bc4cf9877893c470c4f30c7a14913773f6399e04ba0be1d1e4",
+    "templates/project/thresholds.csv": "11fe6afb10f0dbaed468d046008eb8605268125ad2b5ebd69dce92f320d437ed",
+    "templates/project/variants.csv": "ff9ca163221ce900f99fe7aba309ba29b330cae5f51d093b27276aca4bbb9dbe",
+    "examples/aisle/flow.cfg": "a73a6a9b7bfc26ad3206d1398713106b94cfebd6366b53e6fb546f30ce260368",
+    "examples/aisle/people.cfg": "61fe701caf9a8f6e95279e552e8f960bdd0f75e992fb521b7642bec406ec6c08",
+    "examples/aisle/trap.cfg": "1e0547dd37e37bffee415a7dbaf9a3a6836fdd1a51cb6c258107f1312ee8667e",
+    "examples/Lab/.workshop-lab": "97e58bdc7179d981e657a6284eeee77ce9699e60f82ee304e79d208d481c9890",
+    "examples/rolling/check.py": "87484e6254f419cde7430c0cb133a00f488a4a20bace56eae4fbe36c90e1529b",
+    "examples/rolling/make.py": "09d378e87f90bf275f9583ed71771177d5ee2416a14ad16a23a3da66810ca57e",
+    "examples/rolling/power.osc": "e881ded934e6efc5364a00442de902e322c7ca4c69b0f197b4c0463bc258f49c",
+    "examples/signals/control.osc": "5a84ed6c3194b6508cef9a31d83c0435d0de0e4aec819b0993361442e11a6382",
+    "examples/signals/cues.json": "2f7e85198b670529fcc17f5959f5df9a298a39b7395fac7c6d4fcff5f5271482",
+    "examples/signals/map.txt": "b6038dadbfe1ae0f76726f4854a68d5d1d6bd93874560fd95b2052b2c49c05bf",
+    "examples/signals/names.txt": "d57229ad947e169fcf4900b67cae22dfaecad43ced2b54c460a16dd489729c00",
+    "examples/signals/rules.csv": "855767e4977832626826931304c117c371c82a30710f5154a50e9839dd942368",
+    "examples/signals/strings.txt": "375d4ea2171bdc6b2ef25a0b6ea9dcf1c31500a137532cee52807f1fbae82f6b",
+    "examples/Lab/Vehicles/Bench/Bench.bus": "67db6f0399ab6a9a7e64f5b5e2896175e17d02785400aec84163c3b88ae4818d",
+    "examples/Lab/Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+    "examples/Lab/Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+    "examples/Lab/Vehicles/Bench/Model/panel.cfg": "4409a0fabeb3f84a851a4a7cc41d3a93b26910f29931ee47ed6ecf652c4a79ec",
+    "examples/Lab/Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+    "examples/Lab/Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+    "examples/Lab/Vehicles/Bench/Script/panel.osc": "244942286ba73e6842a8176767be85f13e4390617e118e72a9c9bea563663c43",
+    "examples/Lab/Vehicles/Bench/Script/rates.txt": "6bdb931c8fe8435dbbc82d1d85af3dce704962d80cd18e9cfcd5a7ecb25bcb6a",
+    "examples/Lab/Vehicles/Bench/Script/vars.txt": "09b4ee0733a6baacc5464072459196072199fe1cca4dc368879e61b1f5b1cc71",
+    "examples/Lab/Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496",
+    "examples/Lab/maps/Bench/global.cfg": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063",
+    "examples/Lab/maps/Bench/humans.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/Lab/maps/Bench/tile_0_0.map": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697"
+  },
+  "date_utc": "2026-12-26",
+  "method": "模拟新接手。书稿候选包在带中文和空格的全新路径解压，使用系统已有软件，无原工程参数，无 K9B 车辆拷贝。fresh 指工作目录。仅教学台重新起场，旧车与低速对照从记录复算。试验结束后补写交接页、索引及验收材料。",
+  "manifest_note": "本轮工具和样例输入摘要，文稿及网页迭代独立校验。tests 是本地打包练习的十件内容。由 args 数组执行，$python、$engine、$blender 指本机程序，cwd 是新解压的书根。mount 后把车辆和测试地图分开拷入空工程，见 start/handoff.md。拒签是预期行为。",
+  "host": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "optional": {
+      "PIL": true,
+      "win32service": true,
+      "numpy": true,
+      "soundfile": true,
+      "scipy": true,
+      "markdown": true,
+      "playwright": true
+    },
+    "blender_sha256": "284f4041f98e113f3dc10654a7193ffaaa9bfdfec8b87fa116620a48b5f6d4cb"
+  },
+  "results": {
+    "selftest": [
+      "Ran 55 tests in 13.458s",
+      "",
+      "OK"
+    ],
+    "query": "F24",
+    "pose_checks": [
+      "Source.o3d OK 0 2 1 dot 1.0",
+      "Mirror.o3d OK 0 1 2 dot 1.0"
+    ],
+    "rig_check": {
+      "ok": true,
+      "summary": {
+        "kind": "vehicle",
+        "name": "Workshop Moving panel test",
+        "parts": [
+          "Bench.bus"
+        ],
+        "meshes": 4,
+        "materials": 4,
+        "textures": 1,
+        "textures_missing": 0,
+        "paint_schemes": 0,
+        "variables": 268,
+        "triangles": 288,
+        "heaviest_mesh": {
+          "file": "Rig.o3d",
+          "triangles": 216,
+          "materials": 1
+        },
+        "most_materials_mesh": {
+          "file": "Rig.o3d",
+          "materials": 1
+        },
+        "heaviest_texture": {
+          "file": "swatch.png",
+          "bytes": 812
+        }
+      },
+      "errors": 0,
+      "warnings": 0
+    },
+    "confirm": {
+      "scope": "Bench fixture only",
+      "primitives": 3,
+      "states": {
+        "locked": {
+          "slide_center": 356.0,
+          "lamp": "red",
+          "rgb": [
+            109,
+            23,
+            17
+          ]
+        },
+        "half": {
+          "slide_center": 473.5,
+          "lamp": "red",
+          "rgb": [
+            109,
+            23,
+            17
+          ]
+        },
+        "arrived": {
+          "slide_center": 603.0,
+          "lamp": "green",
+          "rgb": [
+            21,
+            125,
+            104
+          ]
+        },
+        "reset": {
+          "slide_center": 356.0,
+          "lamp": "red",
+          "rgb": [
+            109,
+            23,
+            17
+          ]
+        }
+      }
+    },
+    "rig_warnings": [
+      "[2026-12-26T06:22:01Z WARN  omsi_texture] Did not find texture file \"water.tga\"!",
+      "[2026-12-26T06:22:01Z WARN  omsi_texture] Did not find texture file \"water_envmap.bmp\"!"
+    ],
+    "rig_files": {
+      ".workshop-lab": "477d98c52404b7d3d01627402db03ef52aee29ca689ef808e41f057815a405d9",
+      "maps/Bench/global.cfg": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063",
+      "maps/Bench/humans.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "maps/Bench/tile_0_0.map": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697",
+      "Vehicles/Bench/Bench.bus": "67db6f0399ab6a9a7e64f5b5e2896175e17d02785400aec84163c3b88ae4818d",
+      "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+      "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+      "Vehicles/Bench/Model/panel.cfg": "4409a0fabeb3f84a851a4a7cc41d3a93b26910f29931ee47ed6ecf652c4a79ec",
+      "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+      "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+      "Vehicles/Bench/Script/panel.osc": "244942286ba73e6842a8176767be85f13e4390617e118e72a9c9bea563663c43",
+      "Vehicles/Bench/Script/rates.txt": "6bdb931c8fe8435dbbc82d1d85af3dce704962d80cd18e9cfcd5a7ecb25bcb6a",
+      "Vehicles/Bench/Script/vars.txt": "09b4ee0733a6baacc5464072459196072199fe1cca4dc368879e61b1f5b1cc71",
+      "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+    },
+    "changed": [
+      "Vehicles/Bench/Model/Indicator.o3d"
+    ],
+    "guard_replay": {
+      "connected": {
+        "dy_m": 10.03009,
+        "sample_peak_ground_kmh": 11.878794,
+        "max_demand_Nm": 6120.0,
+        "max_delivered_Nm": 6120.0
+      },
+      "cut": {
+        "dy_m": 0.0,
+        "sample_peak_ground_kmh": 0.0,
+        "max_demand_Nm": 6120.0,
+        "max_delivered_Nm": 0.0
+      },
+      "speed": {
+        "moving_kmh": 2.184381,
+        "stopped_pos": 0.45000008,
+        "rejects": 3.0
+      }
+    },
+    "r06_state_replay": "164 observations, 0 mismatches",
+    "road_replay": {
+      "count": 21,
+      "time_field": "cue_s",
+      "first_s": 1.7,
+      "last_s": 11.7,
+      "largest_gap_s": 0.5000000000000002,
+      "ranges": {
+        "Velocity_Ground": [
+          0.0,
+          17.146263
+        ],
+        "Velocity": [
+          0.0,
+          17.139074
+        ],
+        "Throttle": [
+          0.0,
+          0.85
+        ],
+        "Brake": [
+          0.0,
+          1.0
+        ],
+        "M_Wheel": [
+          -8068.1855,
+          9912.002
+        ],
+        "Axle_Steering_0_L": [
+          0.0,
+          0.0
+        ],
+        "k9_net_kw": [
+          -38.465225,
+          87.9771
+        ]
+      },
+      "notes": [
+        "Scheduled wall offsets only. No simulation-time rate or braking distance inferred."
+      ],
+      "max_wheel_ground_gap_kmh": 2.1046650000000007,
+      "gap_at_s": 7.7,
+      "net_xy_displacement_m": 15.068534463701667,
+      "sampled_xy_path_m": 15.068595589385097
+    },
+    "frame_replay": {
+      "start": 22.5,
+      "end_exclusive": 32.5,
+      "observed_s": 9.997,
+      "intervals": 4390,
+      "fps": 439.13173952185656,
+      "mean_ms": 2.277220956719818,
+      "sd_ms": 0.5794707536771508,
+      "median_ms": 2.200000000001978,
+      "p95_ms": 3.2999999999994145,
+      "p99_ms": 3.999999999997783,
+      "low1_fps": 225.5253716042972,
+      "worst_ms": 6.699999999998596,
+      "over_16_667_ms": 0,
+      "yaw": "-1.450",
+      "pitch": "-12.120",
+      "review": []
+    },
+    "powerShell_extract": {
+      "test": "第二次同一材料，文中 PS 装配与打包和首次候选逐文件一致，解压后再验。",
+      "files": 10,
+      "same_zip_sha256": "d4fbd5b2d495cd1524c37e02595b5db31d7c302abf3239a2cb22fbfba2669864",
+      "same_content": true
+    },
+    "intentional_block": {
+      "content_id": "dc56a1dfb386fbce169a6c274189f7ea503fff74c05aeb54955e859ff10012a6",
+      "scope_id": "aa13ec91786335cc34f4b81d60858ec0bc22ca1e5e8b0f98745af70a54d3ba32",
+      "variants": 1,
+      "tests": 48,
+      "files": 10,
+      "scope": "local",
+      "counts": {
+        "待测": 48
+      },
+      "planned": 48,
+      "issues": 78,
+      "causes": {
+        "处置待核或不符交付目标": 10,
+        "用途、许可或依据缺项": 10,
+        "来源不存在或待核": 10,
+        "P0 待测": 31,
+        "P1 待测": 17
+      }
+    },
+    "positive": {
+      "inputs": {
+        "exe_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+        "bus": "Vehicles/Bench/Bench.bus",
+        "files": {
+          ".workshop-lab": "97e58bdc7179d981e657a6284eeee77ce9699e60f82ee304e79d208d481c9890",
+          "Fonts/Bench5.bmp": "2b42a571695e5519f8b9cc2e16bad55d0bc3610c6fa35c98c90f1aae714daff0",
+          "Fonts/Bench5.oft": "f82b71ff384f8fe2c95516e5fea0c22a5db75e8039af9739ac46dafb8ddc425f",
+          "maps/Bench/global.cfg": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063",
+          "maps/Bench/humans.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "maps/Bench/tile_0_0.map": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697",
+          "Vehicles/Bench/Bench.bus": "5bf05241356cff376c7f5768a9811aca35368ad0dea3a45be09bcbce7b3974a0",
+          "Vehicles/Bench/Model/Indicator.o3d": "82716d09c3180cf7f1b4f8ef5ed7d7db090da3c84f62373cbbcfc43cded730ee",
+          "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+          "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+          "Vehicles/Bench/Model/panel.cfg": "d8762c408bd59f42d2ce535382091dde4b59df1b2c34df7a524aababb000ce0a",
+          "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+          "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+          "Vehicles/Bench/Script/panel.osc": "5a84ed6c3194b6508cef9a31d83c0435d0de0e4aec819b0993361442e11a6382",
+          "Vehicles/Bench/Script/rates.txt": "b6038dadbfe1ae0f76726f4854a68d5d1d6bd93874560fd95b2052b2c49c05bf",
+          "Vehicles/Bench/Script/strings.txt": "375d4ea2171bdc6b2ef25a0b6ea9dcf1c31500a137532cee52807f1fbae82f6b",
+          "Vehicles/Bench/Script/vars.txt": "d57229ad947e169fcf4900b67cae22dfaecad43ced2b54c460a16dd489729c00",
+          "Vehicles/Bench/Texture/display.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496",
+          "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+        },
+        "mode": "session",
+        "warm": {
+          "pipelines-dx12-10de-28e0.bin": "2d8221bcd07641ac79c5a24ef4e8daf75c47c1234288c3d5465e3e5ada93ead1"
+        },
+        "ambience": {
+          "kind": "empty-local",
+          "path": "profile/ambience-fixture/pack.json",
+          "sha256": "f5b40e2c002bed74aa0e768609b73aaf36ba6bb7fc878329c968d37445f35dcb"
+        }
+      },
+      "result": {
+        "exit": 0,
+        "wall_seconds": 27.672,
+        "warning_lines": 3,
+        "missing": [],
+        "variables_observed": 53,
+        "variables_expected": 53,
+        "unexpected_fetch": false,
+        "input_faults": [],
+        "pixel_scale": 1.0,
+        "mouse_events": []
+      },
+      "warnings": [
+        "[2026-12-26T06:22:07Z WARN  openomsi_game::steam] Steam: initialization failed; integration unavailable: NoSteamClient(\"Cannot create IPC pipe to Steam client process.  Steam is probably not running.\")",
+        "[2026-12-26T06:22:10Z WARN  omsi_texture] Did not find texture file \"water.tga\"!",
+        "[2026-12-26T06:22:10Z WARN  omsi_texture] Did not find texture file \"water_envmap.bmp\"!"
+      ],
+      "states": "53 observations, 0 mismatches",
+      "pixel_readback": [
+        "off OFF-000 red OK 0",
+        "aux AUX-000 red OK 0",
+        "ready RUN-060 green OK 0",
+        "opening LCK-000 red OK 0",
+        "closing LCK-000 red OK 0",
+        "reopen PAX-000 red OK 0",
+        "closed RUN-060 green OK 0",
+        "reset OFF-000 red OK 0",
+        "53 readings, 0 mismatches"
+      ],
+      "outputs": {
+        "aux.png": "f38596d1208e29d3599f7342c35deba5b6698651362fb46dc7e75bee88be164c",
+        "closed.png": "71ce556d9196d0a3a0b57408f320f07383b4e699d47d0756d97dce1145dfa78c",
+        "closing.png": "3671bcc9e9dac5ede5d547378d3ab93f57c675f422c0d8777ee772bf8ded7a7b",
+        "off.png": "39a00ed79589b996d05450958e44aeb302da32adcb07773ea80147079e1158eb",
+        "opening.png": "cf1da1b65f0751c31e3715190c5ab2bb3d9a4045b335819a40d8dd1d736a0bf5",
+        "ready.png": "9ca9973cd38a51e84fc5ccf028c2682fe6a059aff93571dfd16f52c412af42a7",
+        "reopen.png": "97ab4432172b110dd4d0d7642a5124f054728b8df5cc3187abaeafdfeaf7c907",
+        "reset.png": "9c115b9ae665c82287a6f8d81aff456d4470c56f25a6c302f88738fc51cff641",
+        "variables.csv": "c41863b105ae8845ab4cd00591be6730c74dbb4bfbcede332e7021968afba435"
+      }
+    },
+    "reversed": {
+      "inputs": {
+        "exe_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+        "bus": "Vehicles/Bench/Bench.bus",
+        "files": {
+          ".workshop-lab": "97e58bdc7179d981e657a6284eeee77ce9699e60f82ee304e79d208d481c9890",
+          "Fonts/Bench5.bmp": "2b42a571695e5519f8b9cc2e16bad55d0bc3610c6fa35c98c90f1aae714daff0",
+          "Fonts/Bench5.oft": "f82b71ff384f8fe2c95516e5fea0c22a5db75e8039af9739ac46dafb8ddc425f",
+          "maps/Bench/global.cfg": "b3366dadd4836865aef0fa0e5e8852888d98675c26e935a7082f68c7a9c35063",
+          "maps/Bench/humans.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "maps/Bench/tile_0_0.map": "68faa4ebfcfe9b3e4817c31eb09739fe5db0f96c47b4195367ec2629d8011697",
+          "Vehicles/Bench/Bench.bus": "5bf05241356cff376c7f5768a9811aca35368ad0dea3a45be09bcbce7b3974a0",
+          "Vehicles/Bench/Model/Indicator.o3d": "1cd9f6b1ffb9b2693e30db17db1cf70ee50c290b1a92aad9e3d039b3bfd995e3",
+          "Vehicles/Bench/Model/LampOff.o3d": "2c6d3cfd6ef76560132bbb72b4b56fb1440896a84dad2b76b507bbae0b02f268",
+          "Vehicles/Bench/Model/LampOn.o3d": "c4fee598773f3ce24177338c5bb92a7f550657a7ab722474f074efc33a68de0d",
+          "Vehicles/Bench/Model/panel.cfg": "d8762c408bd59f42d2ce535382091dde4b59df1b2c34df7a524aababb000ce0a",
+          "Vehicles/Bench/Model/Rig.o3d": "9b6840948d2fe58d533190f690622e639d76f95c9854d233f633eca4fd13f2a3",
+          "Vehicles/Bench/Model/Slide.o3d": "975a285081c51d5c11229397c9e65b0e968a2051e71c06c93b4bb3070c19d295",
+          "Vehicles/Bench/Script/panel.osc": "5a84ed6c3194b6508cef9a31d83c0435d0de0e4aec819b0993361442e11a6382",
+          "Vehicles/Bench/Script/rates.txt": "b6038dadbfe1ae0f76726f4854a68d5d1d6bd93874560fd95b2052b2c49c05bf",
+          "Vehicles/Bench/Script/strings.txt": "375d4ea2171bdc6b2ef25a0b6ea9dcf1c31500a137532cee52807f1fbae82f6b",
+          "Vehicles/Bench/Script/vars.txt": "d57229ad947e169fcf4900b67cae22dfaecad43ced2b54c460a16dd489729c00",
+          "Vehicles/Bench/Texture/display.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496",
+          "Vehicles/Bench/Texture/swatch.png": "ccc3bd6c5ecaddf6932c42ae16f34f62e3997a688f5e2aed4880b346d7bcc496"
+        },
+        "mode": "session",
+        "warm": {
+          "pipelines-dx12-10de-28e0.bin": "2d8221bcd07641ac79c5a24ef4e8daf75c47c1234288c3d5465e3e5ada93ead1"
+        },
+        "ambience": {
+          "kind": "empty-local",
+          "path": "profile/ambience-fixture/pack.json",
+          "sha256": "f5b40e2c002bed74aa0e768609b73aaf36ba6bb7fc878329c968d37445f35dcb"
+        }
+      },
+      "result": {
+        "exit": 0,
+        "wall_seconds": 27.491,
+        "warning_lines": 3,
+        "missing": [],
+        "variables_observed": 53,
+        "variables_expected": 53,
+        "unexpected_fetch": false,
+        "input_faults": [],
+        "pixel_scale": 1.0,
+        "mouse_events": []
+      },
+      "warnings": [
+        "[2026-12-26T06:22:36Z WARN  openomsi_game::steam] Steam: initialization failed; integration unavailable: NoSteamClient(\"Cannot create IPC pipe to Steam client process.  Steam is probably not running.\")",
+        "[2026-12-26T06:22:39Z WARN  omsi_texture] Did not find texture file \"water.tga\"!",
+        "[2026-12-26T06:22:39Z WARN  omsi_texture] Did not find texture file \"water_envmap.bmp\"!"
+      ],
+      "states": "53 observations, 0 mismatches",
+      "pixel_readback": [
+        "off ??????? red FAIL 43",
+        "aux ??????? red FAIL 43",
+        "ready ??????? green FAIL 43",
+        "opening ??????? red FAIL 43",
+        "closing ??????? red FAIL 43",
+        "reopen ??????? red FAIL 43",
+        "closed ??????? green FAIL 43",
+        "reset ??????? red FAIL 43",
+        "53 readings, 0 mismatches"
+      ],
+      "outputs": {
+        "aux.png": "8858fd6bc4cca3c2820f50eaacd807045b791e5a1ce7f537a5d3f2bf32d83a07",
+        "closed.png": "bcede672f6a80bec4125dc9a2f66a888cdb53f35a5ad61acd2a0d9b3c6ec59f2",
+        "closing.png": "94e6e9c4dcc62e148f4de850893090d8711fbb3d97b3fbb0e4874bd63b4f8f5c",
+        "off.png": "130a5ee56b7dfe78e24f5c404a9c55406a1350e47c74d16b79cf92e2e977ae8d",
+        "opening.png": "0040bd722e1f456bcda2e4374e3f1fa128e3cf421751c874219f0fa390975e3a",
+        "ready.png": "b4a1e05258aec5e336d9951366c66f9306b353108491dc33f967cfb4afb58a28",
+        "reopen.png": "1f3c091023de0f6dba9f8dcdbbfcd26ee9415dc3bb7b6c499852d8ff21d046ed",
+        "reset.png": "ce66026cf5bb0fd110dcf3f52795c841319dee6140a9245cafa03021df8b4f25",
+        "variables.csv": "b54546ebbe80b5ffccad7db30a67760754fb79c1e3034b629425e58eff5f6072"
+      }
+    }
+  }
+}

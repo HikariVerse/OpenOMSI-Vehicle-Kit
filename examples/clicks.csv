@@ -1,0 +1,13 @@
+order,phase,name,kind,min,max,text
+1,locked,bench_power,number,0,0,
+2,locked,bench_target,number,0,0,
+3,on,bench_power,number,1,1,
+4,start,bench_target,number,1,1,
+5,start,bench_pos,number,0.05,0.95,
+6,end,bench_arrived,number,1,1,
+7,old,bench_target,number,1,1,
+8,new,bench_target,number,0,0,
+9,home,bench_pos,number,0,0,
+10,again,bench_arrived,number,1,1,
+11,reset,bench_power,number,0,0,
+12,parked,bench_pos,number,0,0,

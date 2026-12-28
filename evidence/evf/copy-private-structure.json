@@ -1,0 +1,83 @@
+{
+ "files": 2111,
+ "unique": 1923,
+ "bytes": 153831869,
+ "meshes": 947,
+ "fonts": 14,
+ "sounds": 627,
+ "spoken_stations": 143,
+ "entries": {
+  "B1": {
+   "meshes": 503,
+   "triangles": 578921,
+   "events": 177,
+   "points": 24,
+   "links": 23,
+   "places": 48
+  },
+  "B1A": {
+   "meshes": 503,
+   "triangles": 578921,
+   "events": 177,
+   "points": 24,
+   "links": 23,
+   "places": 48
+  },
+  "B1S": {
+   "meshes": 504,
+   "triangles": 578889,
+   "events": 177,
+   "points": 24,
+   "links": 23,
+   "places": 48
+  },
+  "B1T": {
+   "meshes": 504,
+   "triangles": 578917,
+   "events": 177,
+   "points": 24,
+   "links": 23,
+   "places": 48
+  },
+  "B1V": {
+   "meshes": 511,
+   "triangles": 583305,
+   "events": 182,
+   "points": 24,
+   "links": 23,
+   "places": 48
+  },
+  "B2": {
+   "meshes": 543,
+   "triangles": 613921,
+   "events": 195,
+   "points": 25,
+   "links": 24,
+   "places": 47
+  },
+  "B2E": {
+   "meshes": 543,
+   "triangles": 613921,
+   "events": 195,
+   "points": 25,
+   "links": 24,
+   "places": 47
+  },
+  "B2L": {
+   "meshes": 543,
+   "triangles": 613921,
+   "events": 195,
+   "points": 25,
+   "links": 24,
+   "places": 47
+  },
+  "B2R": {
+   "meshes": 543,
+   "triangles": 613921,
+   "events": 195,
+   "points": 25,
+   "links": 24,
+   "places": 47
+  }
+ }
+}

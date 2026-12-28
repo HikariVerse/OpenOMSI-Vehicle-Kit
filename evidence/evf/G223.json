@@ -1,0 +1,1660 @@
+{
+ "B1_platform_blank": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": 0.0,
+   "IBIS_TerminusCode": 0.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": 0.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_duty": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 0.0333,
+  "early": 0,
+  "board": 6,
+  "first_on": 11.65,
+  "back": 0,
+  "initial": {
+   "nj_duty": 1.0,
+   "nj_bound": 1.0,
+   "nj_count_tt": 8.0,
+   "nj_profile": 7601.0,
+   "IBIS_TerminusIndex": 12.0,
+   "IBIS_TerminusCode": 105.0,
+   "IBIS_RouteIndex": 9.0,
+   "target_index_int": 12.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 1.0,
+   "nj_bound": 1.0,
+   "nj_count_tt": 8.0,
+   "nj_profile": 7601.0,
+   "IBIS_TerminusIndex": 12.0,
+   "IBIS_TerminusCode": 105.0,
+   "IBIS_RouteIndex": 9.0,
+   "target_index_int": 12.0,
+   "nj_side": 1.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "door_really_open": true,
+   "target_selected": true,
+   "all_approached": true,
+   "all_boarded": true,
+   "powered_display": true,
+   "bound": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     14.7833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     24.0167,
+     "SittingInBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     15.6667,
+     "WalkingInBusToPlace"
+    ],
+    [
+     25.3667,
+     "SittingInBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     13.15,
+     "WalkingInBusToPlace"
+    ],
+    [
+     19.0,
+     "SittingInBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     13.9667,
+     "WalkingInBusToPlace"
+    ],
+    [
+     18.1667,
+     "SittingInBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     16.45,
+     "WalkingInBusToPlace"
+    ],
+    [
+     19.1167,
+     "SittingInBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     11.65,
+     "WalkingInBusToPlace"
+    ],
+    [
+     15.1333,
+     "SittingInBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_idle": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_idle_native": {
+  "waiting": 1,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_off": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "shut": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_reset": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 2.4333,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 6,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": 0.0,
+   "IBIS_TerminusCode": 0.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": 0.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true,
+   "released": true,
+   "no_return": true
+  },
+  "histories": {
+   "5": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     8.0333,
+     "WaitingForBus"
+    ]
+   ],
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     12.0833,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     14.0833,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     9.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     10.2667,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     9.8833,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B1_platform_select": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 9.2167,
+  "early": 0,
+  "board": 6,
+  "first_on": 14.15,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 30102.0,
+   "IBIS_TerminusIndex": 4.0,
+   "IBIS_TerminusCode": 3012.0,
+   "IBIS_RouteIndex": 1.0,
+   "target_index_int": 4.0,
+   "nj_side": 1.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "target_selected": true,
+   "all_approached": true,
+   "all_boarded": true,
+   "powered_display": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     16.3833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     24.6667,
+     "SittingInBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     19.7333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     29.4333,
+     "SittingInBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     18.0333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     26.9167,
+     "SittingInBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     18.7833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     27.4333,
+     "SittingInBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     17.2333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     21.6,
+     "SittingInBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     14.15,
+     "WalkingInBusToPlace"
+    ],
+    [
+     23.3833,
+     "SittingInBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_blank": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": 0.0,
+   "IBIS_TerminusCode": 0.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": 0.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_duty": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 0.0333,
+  "early": 0,
+  "board": 6,
+  "first_on": 11.9833,
+  "back": 0,
+  "initial": {
+   "nj_duty": 1.0,
+   "nj_bound": 1.0,
+   "nj_count_tt": 8.0,
+   "nj_profile": 7601.0,
+   "IBIS_TerminusIndex": 12.0,
+   "IBIS_TerminusCode": 105.0,
+   "IBIS_RouteIndex": 9.0,
+   "target_index_int": 12.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 1.0,
+   "nj_bound": 1.0,
+   "nj_count_tt": 8.0,
+   "nj_profile": 7601.0,
+   "IBIS_TerminusIndex": 12.0,
+   "IBIS_TerminusCode": 105.0,
+   "IBIS_RouteIndex": 9.0,
+   "target_index_int": 12.0,
+   "nj_side": 1.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "door_really_open": true,
+   "target_selected": true,
+   "all_approached": true,
+   "all_boarded": true,
+   "powered_display": true,
+   "bound": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     16.1,
+     "WalkingInBusToPlace"
+    ],
+    [
+     20.5,
+     "SittingInBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     14.45,
+     "WalkingInBusToPlace"
+    ],
+    [
+     24.65,
+     "SittingInBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     11.9833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     20.8167,
+     "SittingInBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     15.3167,
+     "WalkingInBusToPlace"
+    ],
+    [
+     24.7833,
+     "SittingInBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     17.1,
+     "WalkingInBusToPlace"
+    ],
+    [
+     19.5667,
+     "SittingInBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     0.0333,
+     "BusComing"
+    ],
+    [
+     0.05,
+     "WalkingToBus"
+    ],
+    [
+     12.7667,
+     "WalkingInBusToPlace"
+    ],
+    [
+     17.0167,
+     "SittingInBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_idle": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_idle_native": {
+  "waiting": 1,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_off": {
+  "waiting": 6,
+  "approach": 0,
+  "first_approach": null,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "shut": true,
+   "no_board": true,
+   "no_service": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_reset": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 2.4333,
+  "early": 0,
+  "board": 0,
+  "first_on": null,
+  "back": 6,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": 0.0,
+   "IBIS_TerminusCode": 0.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": 0.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "no_board": true,
+   "no_service": true,
+   "released": true,
+   "no_return": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     11.2333,
+     "WaitingForBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     10.9667,
+     "WaitingForBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     10.6167,
+     "WaitingForBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     8.9833,
+     "WaitingForBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     8.0167,
+     "WaitingForBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     2.4333,
+     "BusComing"
+    ],
+    [
+     2.45,
+     "WalkingToBus"
+    ],
+    [
+     5.9167,
+     "WalkingToBusstop"
+    ],
+    [
+     13.7333,
+     "WaitingForBus"
+    ]
+   ]
+  }
+ },
+ "B2_platform_select": {
+  "waiting": 6,
+  "approach": 6,
+  "first_approach": 9.2167,
+  "early": 0,
+  "board": 6,
+  "first_on": 14.15,
+  "back": 0,
+  "initial": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 0.0,
+   "IBIS_TerminusIndex": -1.0,
+   "IBIS_TerminusCode": -1.0,
+   "IBIS_RouteIndex": -1.0,
+   "target_index_int": -1.0,
+   "nj_side": 0.0,
+   "PAX_Entry0_Open": 0.0
+  },
+  "last": {
+   "nj_duty": 0.0,
+   "nj_bound": 0.0,
+   "nj_count_tt": 0.0,
+   "nj_profile": 40101.0,
+   "IBIS_TerminusIndex": 5.0,
+   "IBIS_TerminusCode": 4011.0,
+   "IBIS_RouteIndex": 2.0,
+   "target_index_int": 5.0,
+   "nj_side": 1.0,
+   "PAX_Entry0_Open": 1.0
+  },
+  "checked": {
+   "trace": true,
+   "no_premature_approach": true,
+   "cohort": true,
+   "no_timetable": true,
+   "unassigned_at_start": true,
+   "door_really_open": true,
+   "target_selected": true,
+   "all_approached": true,
+   "all_boarded": true,
+   "powered_display": true
+  },
+  "histories": {
+   "6": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     16.3833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     24.6667,
+     "SittingInBus"
+    ]
+   ],
+   "7": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     19.7333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     22.3833,
+     "SittingInBus"
+    ]
+   ],
+   "8": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     18.0333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     26.9167,
+     "SittingInBus"
+    ]
+   ],
+   "9": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     18.7833,
+     "WalkingInBusToPlace"
+    ],
+    [
+     27.8333,
+     "SittingInBus"
+    ]
+   ],
+   "10": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     17.2333,
+     "WalkingInBusToPlace"
+    ],
+    [
+     22.3333,
+     "SittingInBus"
+    ]
+   ],
+   "11": [
+    [
+     0.0167,
+     "WaitingForBus"
+    ],
+    [
+     9.2167,
+     "BusComing"
+    ],
+    [
+     9.2333,
+     "WalkingToBus"
+    ],
+    [
+     14.15,
+     "WalkingInBusToPlace"
+    ],
+    [
+     20.3833,
+     "SittingInBus"
+    ]
+   ]
+  }
+ }
+}

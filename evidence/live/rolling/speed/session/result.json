@@ -1,0 +1,11 @@
+{
+  "exit": 0,
+  "wall_seconds": 28.159,
+  "warning_lines": 3,
+  "missing": [],
+  "variables_observed": 350,
+  "variables_expected": 350,
+  "input_faults": [],
+  "pixel_scale": 1.0,
+  "mouse_events": []
+}

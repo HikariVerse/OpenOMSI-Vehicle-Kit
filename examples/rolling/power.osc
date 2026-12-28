@@ -1,0 +1,82 @@
+' Workshop low-speed link test. No real vehicle's power model or force targets.
+' This file EXTENDS the lab-only panel vars. The panel is a simulated access hatch.
+{init}
+0 (S.L.bench_power) (S.L.bench_ready) (S.L.bench_target) (S.L.bench_pos)
+0 (S.L.bench_arrived) (S.L.bench_permit) (S.L.bench_rejects)
+0 (S.L.bench_want) (S.L.M_Wheel)
+{end}
+
+{trigger:bench_on}
+1 (S.L.bench_power)
+{end}
+
+{trigger:bench_arm}
+(L.L.bench_power) (L.L.bench_target) ! && (L.L.bench_pos) 0.001 < &&
+(L.L.Throttle) 0.02 < &&
+{if}
+ 1 (S.L.bench_ready)
+{else}
+ (M.L.bench_reject)
+{endif}
+{end}
+
+{trigger:bench_request}
+(L.L.bench_power) (L.L.Velocity_Ground) abs 0.5 < &&
+(L.L.Throttle) 0.02 < &&
+{if}
+ (L.L.bench_target) ! (S.L.bench_target)
+{else}
+ (M.L.bench_reject)
+{endif}
+{end}
+
+{trigger:bench_reset}
+0 (S.L.bench_ready) (S.L.bench_power) (S.L.bench_target)
+{end}
+
+{macro:bench_reject}
+(L.L.bench_rejects) 1 + (S.L.bench_rejects)
+{end}
+
+{frame}
+(M.L.bench_position)
+(M.L.bench_enable)
+(M.L.bench_propulsion)
+(M.L.bench_brake)
+{end}
+
+{macro:bench_position}
+(L.L.bench_target)
+{if}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * + 1 min
+{else}
+ (L.L.bench_pos) (L.S.Timegap) (C.L.bench_rate) * - 0 max
+{endif}
+(S.L.bench_pos) 0.999 > (S.L.bench_arrived)
+{end}
+
+{macro:bench_enable}
+(L.L.bench_power) (L.L.bench_ready) &&
+(L.L.bench_target) ! && (L.L.bench_pos) 0.001 < &&
+(S.L.bench_permit)
+{end}
+
+{macro:bench_propulsion}
+(L.L.bench_permit) (L.L.Brake) 0.01 < &&
+{if}
+ (L.L.Throttle) 0 max 1 min (C.L.bench_torque) *
+ 18 (L.L.Velocity_Ground) abs - 0 max 3 min 3 / *
+{else}
+ 0
+{endif}
+(S.L.bench_want)
+(L.L.bench_want) (S.L.M_Wheel)
+{end}
+
+{macro:bench_brake}
+(L.L.Brake) 0 max 1 min
+(L.L.bench_permit) ! 0.35 * max
+(C.L.bench_corner_force) *
+(S.L.Axle_Brakeforce_0_L) (S.L.Axle_Brakeforce_0_R)
+(S.L.Axle_Brakeforce_1_L) (S.L.Axle_Brakeforce_1_R)
+{end}

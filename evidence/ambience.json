@@ -1,0 +1,213 @@
+{
+  "date_utc": "2026-12-26",
+  "engine": "0.3.62",
+  "engine_sha256": "f8cc2ea46ce3333552e64b08550c5b7f913c6db0a705200126a9339f873b5a30",
+  "note": "本机日志去除路径，只取环境包选取及获取特征。same_tree_key 是内容字典规范排序后的摘要。早期运行没有独立记载清单选择，ambience 为空值。窗口与离屏录音分别比较，计数不代表音质。",
+  "before_window": [
+    {
+      "bus": "Vehicles/Bench/Bench.bus",
+      "mode": "session",
+      "asset_count": 19,
+      "same_tree_key": "840b578790be251419eb2617b414313846864f0f3a548bad3a8739935f999e37",
+      "ambience": null,
+      "part_bytes": 30575040,
+      "log": [
+        "no recordings found (an `ambience` folder beside the program, ~/.openomsi/ambience or OMSI_AMBIENCE_DIR)",
+        "downloading the recordings (283 MB)"
+      ],
+      "observations": {
+        "exit": 0,
+        "warning_lines": 3,
+        "variables_observed": 53,
+        "variables_expected": 53
+      }
+    },
+    {
+      "bus": "Vehicles/Bench/Bench.bus",
+      "mode": "session",
+      "asset_count": 19,
+      "same_tree_key": "48d078079e162ee64f4f299ce63f4526449f0bae41813295fd275c80ec4437ef",
+      "ambience": null,
+      "part_bytes": 14631616,
+      "log": [
+        "no recordings found (an `ambience` folder beside the program, ~/.openomsi/ambience or OMSI_AMBIENCE_DIR)",
+        "downloading the recordings (283 MB)"
+      ],
+      "observations": {
+        "exit": 0,
+        "warning_lines": 3,
+        "variables_observed": 53,
+        "variables_expected": 53
+      }
+    }
+  ],
+  "before_cache": {
+    "suffix": "profile/user/ambience.zip.part",
+    "all_test_folders": 17,
+    "sizes_bytes": [
+      7989312,
+      8834880,
+      9534208,
+      14631616,
+      24663744,
+      30014080,
+      30575040,
+      39712179,
+      43839824,
+      56949394,
+      94756224,
+      104020413,
+      104769981,
+      106551296,
+      114667237,
+      118044900,
+      297379915
+    ],
+    "bytes": 1206934243,
+    "interpretation": "清理前多个独立测试用户目录中的临时文件总长度。不能从这里推断网络总流量。"
+  },
+  "silent_record": {
+    "bus": "Vehicles/Bench/Bench.bus",
+    "mode": "record",
+    "asset_count": 14,
+    "same_tree_key": "d832a13f5c9858a98070bab6b48baa9b7de08503b23d30df427801434c046782",
+    "ambience": {
+      "kind": "empty-local",
+      "path": "profile/ambience-fixture/pack.json",
+      "sha256": "f5b40e2c002bed74aa0e768609b73aaf36ba6bb7fc878329c968d37445f35dcb"
+    },
+    "part_bytes": 0,
+    "log": [
+      "0 recordings in 0 slots"
+    ],
+    "observations": {
+      "exit": 0,
+      "warning_lines": 2,
+      "variables_observed": 0,
+      "variables_expected": 0,
+      "unexpected_fetch": false,
+      "wav": {
+        "frames": 143200,
+        "seconds": 2.9833333333333334,
+        "nonzero": false,
+        "sha256": "ebc065c001ae80b320d202cb9d0302aa9c387ffeed98e0543fbdba0e7eb34e97"
+      },
+      "mix": {
+        "frames": 143200,
+        "starts": 0,
+        "seconds": 2.9833333333333334,
+        "open_ended": 0
+      }
+    }
+  },
+  "original_record": {
+    "bus": "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+    "mode": "record",
+    "asset_count": 3783,
+    "same_tree_key": "39214c6691a26609113bc0341420d72318aee73e4acaecb088aa0ac63cc64ea8",
+    "ambience": null,
+    "part_bytes": 0,
+    "log": [
+      "0 recordings in 0 slots"
+    ],
+    "observations": {
+      "exit": 0,
+      "warning_lines": 2,
+      "variables_observed": 0,
+      "variables_expected": 0,
+      "wav": {
+        "frames": 719200,
+        "seconds": 14.983333333333333,
+        "nonzero": true,
+        "sha256": "dab7c7c4739e16f650d10d789846e61cae49a94e816a839d1d89b742a3427015"
+      },
+      "mix": {
+        "frames": 719200,
+        "starts": 24,
+        "seconds": 14.983333333333333,
+        "open_ended": 2
+      }
+    }
+  },
+  "current_record": {
+    "bus": "Vehicles/K9B_R06/CK6120LGEV1_T4775.bus",
+    "mode": "record",
+    "asset_count": 3783,
+    "same_tree_key": "39214c6691a26609113bc0341420d72318aee73e4acaecb088aa0ac63cc64ea8",
+    "ambience": {
+      "kind": "provided",
+      "path": "content/Sounds/pack.json",
+      "sha256": "2fcc58007e5ab64786e5e140ffa620fd69f9eae984e7e2abc2f7e2eb8971999e"
+    },
+    "part_bytes": 0,
+    "log": [
+      "0 recordings in 0 slots"
+    ],
+    "observations": {
+      "exit": 0,
+      "warning_lines": 2,
+      "variables_observed": 0,
+      "variables_expected": 0,
+      "unexpected_fetch": false,
+      "wav": {
+        "frames": 719200,
+        "seconds": 14.983333333333333,
+        "nonzero": true,
+        "sha256": "dab7c7c4739e16f650d10d789846e61cae49a94e816a839d1d89b742a3427015"
+      },
+      "mix": {
+        "frames": 719200,
+        "starts": 24,
+        "seconds": 14.983333333333333,
+        "open_ended": 2
+      }
+    }
+  },
+  "scope": "只查该构建的环境音获取。没有把空环境清单用于验收真实环境声、地图雨声或性能。",
+  "after_window": [
+    {
+      "bus": "Vehicles/Bench/Bench.bus",
+      "mode": "session",
+      "asset_count": 19,
+      "same_tree_key": "840b578790be251419eb2617b414313846864f0f3a548bad3a8739935f999e37",
+      "ambience": {
+        "kind": "empty-local",
+        "path": "profile/ambience-fixture/pack.json",
+        "sha256": "f5b40e2c002bed74aa0e768609b73aaf36ba6bb7fc878329c968d37445f35dcb"
+      },
+      "part_bytes": 0,
+      "log": [
+        "0 recordings in 0 slots"
+      ],
+      "observations": {
+        "exit": 0,
+        "warning_lines": 3,
+        "variables_observed": 53,
+        "variables_expected": 53,
+        "unexpected_fetch": false
+      }
+    },
+    {
+      "bus": "Vehicles/Bench/Bench.bus",
+      "mode": "session",
+      "asset_count": 19,
+      "same_tree_key": "48d078079e162ee64f4f299ce63f4526449f0bae41813295fd275c80ec4437ef",
+      "ambience": {
+        "kind": "empty-local",
+        "path": "profile/ambience-fixture/pack.json",
+        "sha256": "f5b40e2c002bed74aa0e768609b73aaf36ba6bb7fc878329c968d37445f35dcb"
+      },
+      "part_bytes": 0,
+      "log": [
+        "0 recordings in 0 slots"
+      ],
+      "observations": {
+        "exit": 0,
+        "warning_lines": 3,
+        "variables_observed": 53,
+        "variables_expected": 53,
+        "unexpected_fetch": false
+      }
+    }
+  ]
+}

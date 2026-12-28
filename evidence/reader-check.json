@@ -1,0 +1,52 @@
+{
+  "ranked": 36,
+  "copy": "已复制",
+  "interactions": [
+    "filter",
+    "reset",
+    "search",
+    "Ctrl+K",
+    "arrow keys",
+    "Enter",
+    "Esc",
+    "source drawer",
+    "route",
+    "crosslink",
+    "zoom",
+    "cabinet",
+    "task tabs",
+    "panel states",
+    "range",
+    "5 scenes",
+    "2 heights",
+    "mobile menu",
+    "prompt equals markdown",
+    "rolling comparison",
+    "aisle direction vs 3 places"
+  ],
+  "pages": 492,
+  "widths": {
+    "1440": 492,
+    "1024": 51,
+    "768": 51,
+    "390": 51,
+    "320": 492
+  },
+  "unique_paths_including_external": 1165,
+  "browser": "159.0.4402.78",
+  "scope": "Local links and interaction. No upstream or project files requested.",
+  "offline": true,
+  "page_errors": 0,
+  "route_count_note": "pages 是含索引、详情和工具页在内的页面路由数量。宽度下的数字是不同路由个数。外部网页只检查链接格式，不验证可访问性。",
+  "clipboard_note": "复制测试在浏览器上下文内收集脚本文本并与 Markdown 比较，不改变真实剪贴板。",
+  "optional_album_in_separate_run": {
+    "root": "../Project-K9B",
+    "loaded_by_user_action_only": true,
+    "groups": 16,
+    "unique_images_decoded": 36,
+    "zoom_switch": true,
+    "errors": 0
+  },
+  "reader": "Edge headless, zh-CN, file://, offline",
+  "verified_utc": "2026-12-26"
+}

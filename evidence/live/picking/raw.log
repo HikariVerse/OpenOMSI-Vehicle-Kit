@@ -1,0 +1,46 @@
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script t=12.3: move 345,305
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script t=12.5: click
+[2026-12-26T04:42:52Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script t=12.7: log bench_power
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script: bench_power = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script t=12.7: log bench_target
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script: bench_target = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:52Z INFO  openomsi_game::input_script] input script t=12.9: move 509,310
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.1: click
+[2026-12-26T04:42:53Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.3: log bench_power
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script: bench_power = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.4: move 345,305
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.6: click
+[2026-12-26T04:42:53Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.9: log bench_target
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script: bench_target = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script t=13.9: log bench_pos
+[2026-12-26T04:42:53Z INFO  openomsi_game::input_script] input script: bench_pos = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:54Z INFO  openomsi_game::input_script] input script t=14.7: log bench_arrived
+[2026-12-26T04:42:54Z INFO  openomsi_game::input_script] input script: bench_arrived = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:54Z INFO  openomsi_game::input_script] input script t=14.7: shot moved.png
+[2026-12-26T04:42:54Z INFO  openomsi_game::input_script] input script t=14.9: move 345,305
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script t=15.1: click
+[2026-12-26T04:42:55Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script t=15.4: log bench_target
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script: bench_target = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script t=15.4: move 595,300
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script t=15.6: click
+[2026-12-26T04:42:55Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script t=15.8: log bench_target
+[2026-12-26T04:42:55Z INFO  openomsi_game::input_script] input script: bench_target = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:56Z INFO  openomsi_game::input_script] input script t=16.7: log bench_pos
+[2026-12-26T04:42:56Z INFO  openomsi_game::input_script] input script: bench_pos = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:56Z INFO  openomsi_game::input_script] input script t=16.8: move 345,305
+[2026-12-26T04:42:57Z INFO  openomsi_game::input_script] input script t=17.0: click
+[2026-12-26T04:42:57Z INFO  openomsi_game::player::mouse] mouse event bench_on
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script t=18.2: log bench_arrived
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script: bench_arrived = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script t=18.3: move 670,155
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script t=18.5: click
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script t=18.8: log bench_power
+[2026-12-26T04:42:58Z INFO  openomsi_game::input_script] input script: bench_power = Some((Some(1.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:59Z INFO  openomsi_game::input_script] input script t=19.6: log bench_pos
+[2026-12-26T04:42:59Z INFO  openomsi_game::input_script] input script: bench_pos = Some((Some(0.0), ""))  hover None / None shown as None
+[2026-12-26T04:42:59Z INFO  openomsi_game::input_script] input script t=19.6: shot parked.png

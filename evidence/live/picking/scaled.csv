@@ -1,0 +1,13 @@
+﻿order,name,value,text
+1,bench_power,0.0,
+2,bench_target,0.0,
+3,bench_power,1.0,
+4,bench_target,1.0,
+5,bench_pos,0.35000005,
+6,bench_arrived,1.0,
+7,bench_target,1.0,
+8,bench_target,0.0,
+9,bench_pos,0.0,
+10,bench_arrived,1.0,
+11,bench_power,0.0,
+12,bench_pos,0.0,

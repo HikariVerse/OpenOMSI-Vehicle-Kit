@@ -1,0 +1,9 @@
+{
+  "kind": "trans",
+  "variable": "bench_pos",
+  "pivot_m": [0, 0, 0],
+  "axis": [1, 0, 0],
+  "point_m": [-0.715, -0.16, 1.375],
+  "gain": 1.43,
+  "samples": [0, 0.5, 1]
+}

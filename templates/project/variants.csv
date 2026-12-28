@@ -1,0 +1,2 @@
+key,model,year,operator,doors,drive,rear_tires,axles_m,seat,sign,paint,features,bus,shared_source,exclude,test_ids
+{{KEY}},待确认,,,,,,,,,,,Vehicles/{{KEY}}/{{KEY}}.bus,,, 

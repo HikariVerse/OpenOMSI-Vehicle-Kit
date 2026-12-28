@@ -1,0 +1,3 @@
+[2026-12-26T05:33:50Z WARN  openomsi_game::steam] Steam: initialization failed; integration unavailable: NoSteamClient("Cannot create IPC pipe to Steam client process.  Steam is probably not running.")
+[2026-12-26T05:33:53Z WARN  omsi_texture] Did not find texture file "water.tga"!
+[2026-12-26T05:33:53Z WARN  omsi_texture] Did not find texture file "water_envmap.bmp"!
