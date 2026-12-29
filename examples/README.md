@@ -186,3 +186,7 @@ python -B -X utf8 examples/rolling/check.py "$w/power/run" "$w/cut/run" --speed 
 ## 离开教具
 
 保留试验方法，另起本车的 [第一份自有装配](../agent/02-build.md)。用自己的尺寸、轴、输入、许可、电气、客流和打包契约逐个替换假设。`examples/k9b-r06-*` 与 `r06-straight.json` 供 [证据复核](../evidence/README.md)，依赖原 R06 和相应场地。教具和新车都不能直接执行这些旧车输入。
+
+## 独立的运营与雨刮练习
+
+[教学 17 路](lesson-17.hof) 有双向站表、中文主行、英文副行和供核对的 T7。它不进入校准台或车辆目录。按 [三面电显](../manual/20-signs.md) → [IBIS](../manual/21-ibis.md) → [报站](../manual/22-announcements.md) 追踪 `Pier1`，再按[雨刮修复](../manual/23-wipers.md) 检验一个重叠点。四组练习独立于前面的八个基础练习。仓库根执行 `python -B -X utf8 tools/test_transit.py`，不需要车辆、游戏或图片。

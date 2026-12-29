@@ -51,3 +51,20 @@ case,同名品牌覆盖后残留另一辆车,F79
 case,部署副本和拍摄帧挤满磁盘,F80
 case,Windows 辅助电源截图缺失,F81
 case,源码能构建却看不到手改网格,F82
+case,按版式却切到了图牌,F83
+case,换到有图的线路还是只显示原文,F84
+case,外牌中文但车内走字屏还是英文,F85
+case,K++ 图牌露蓝线,F86
+case,RD24 长字截尾,F87
+case,设了终点却没有站表,F88
+case,按一次 Q 跳两站,F89
+case,每按两次才走完一站,F90
+case,打包后自动报站失效,F91
+case,两支雨刮投影重合,F92
+case,站序变化但喇叭无声,F93
+case,雨声过尖,F94
+manual,RD24,manual/20-signs
+manual,IBIS 设线,manual/21-ibis
+manual,长按 Q,manual/22-announcements
+manual,加长双雨刮,manual/23-wipers
+test,发布包变量登记,T69

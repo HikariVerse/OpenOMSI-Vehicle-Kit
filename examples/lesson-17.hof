@@ -1,0 +1,85 @@
+﻿' Synthetic teaching data. Keep outside Vehicles. No map, artwork or audio.
+[name]
+Workshop 17
+
+[servicetrip]
+OUT OF SERVICE
+
+[global_strings]
+1
+Workshop17
+
+stringcount_terminus
+8
+
+stringcount_busstop
+4
+
+[addterminus]
+171
+Museum
+博物馆
+滨河交通博物馆
+Riverside Transport Museum
+北门 至 博物馆
+
+
+
+Lab\17-out.png
+
+[addterminus]
+172
+North Gate
+北门
+北门
+North Gate
+博物馆 至 北门
+
+
+
+Lab\17-in.png
+
+[addbusstop]
+North Gate
+北门
+North Gate
+
+北门
+
+[addbusstop]
+Pier1
+一号码头
+Pier One
+
+一号码头
+
+[addbusstop]
+Museum
+滨河交通博物馆
+Riverside Transport Museum
+
+博物馆
+
+[infosystem_trip]
+1701
+North Gate - Museum
+171
+17
+
+[infosystem_busstop_list]
+3
+North Gate
+Pier1
+Museum
+
+[infosystem_trip]
+1702
+Museum - North Gate
+172
+17
+
+[infosystem_busstop_list]
+3
+Museum
+Pier1
+North Gate

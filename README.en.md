@@ -8,7 +8,13 @@
 
 A workshop for building, inspecting and preparing bus mods for OpenOMSI. Two electric bus projects exposed different problems. K9B connected the mesh pipeline to actual game observations. NJL6108EVF added two production batches, mechanically constrained doors and operational diagnostics. Here we share the reusable code, decisions and failure cases. The full bus projects, game and playable vehicle packages are separate.
 
-**Status** · The source techniques have a production history. The extracted APIs, new examples and integrated scenarios have not been tested in their new form. Historical evidence describes the earlier projects. The detailed handbook is primarily in Chinese.
+**Status** · The source techniques have a production history. Chapters 20–23 include offline checks with a [scope and results summary](evidence/service-record.json). Other extracted APIs and end-to-end installations still require validation. Historical evidence describes the earlier projects. The detailed handbook is primarily in Chinese.
+
+## Follow a service through the vehicle
+
+The [fictional line 17 depot](examples/lesson-17.hof) separates displayed Chinese names from stop IDs and sound filenames. Follow the [native text, K++ and RD24 displays](manual/20-signs.md), [IBIS route and timetable control](manual/21-ibis.md) and [announcement events](manual/22-announcements.md). A [wiper repair guide](manual/23-wipers.md) covers stagger, clearance, overlapping sweeps and rain audio.
+
+Run `python -B -X utf8 tools/test_transit.py` for synthetic controls. Use [service_check.py](tools/service_check.py) to audit multiple script prefixes per bus and [signs.py](examples/signs.py) with Pillow to inspect your own bitmaps. Keep the exercise outside the game installation. It includes no artwork, recordings or real map data.
 
 ## Choose a starting point
 

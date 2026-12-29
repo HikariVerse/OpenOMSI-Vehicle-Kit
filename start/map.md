@@ -10,7 +10,7 @@
 |---|---|
 | 量产差异怎样带动模型、座椅与通路 | [两批九入口](../review/05-platform.md) · [联动表](../templates/project/coupling.csv) |
 | 驾驶反馈怎么查到实际原因 | [门机、共面、候车与屏幕](../review/06-iteration.md) · [驻车、音效与性能](../review/07-driving.md) |
-| 如何自己验证 | [原始数据与三个离线练习](../evidence/evf.md) · [82 条故障](../issues/cases.csv) |
+| 如何自己验证 | [原始数据与三个离线练习](../evidence/evf.md) · [94 条故障](../issues/cases.csv) |
 | 工程如何收尾 | [14 存储与恢复](../manual/14-storage.md) · [15 发布与复制补丁](../manual/15-release.md) · [交付表](../templates/project/delivery.csv) |
 
 ## 想从哪里开始
@@ -21,12 +21,14 @@
 | 了解 K9B 从哪儿走过来 | [四柜与两种底盘](../review/01-origins.md) → [七个入口](../review/02-fleet.md) → [性能与回归](../review/03-diagnosis.md) → [R06 交车和遗留问题](../review/04-release.md) | 每次重做的原因、判据和现在能承诺的范围 |
 | 在陌生机器跑通第一条链 | [八个校准练习](../examples/README.md) · [工具命令](../tools/README.md) | 一套自制样件，覆盖几何、信号、输入和轮端对照 |
 | 接到一条模糊投诉 | [故障索引](../issues/README.md) · [定位手册](../agent/03-triage.md) | 一个最小区分实验。先查症状和现有证据，再动参数 |
-| 管理车型组合、候选与发布 | [记录模板](../templates/README.md) · [60 项验收表](../templates/acceptance.csv) · [交接演练](../start/handoff.md) | 按入口和运行编号留档。未测、失败、未知来源仍可见 |
+| 管理车型组合、候选与发布 | [记录模板](../templates/README.md) · [72 项验收表](../templates/acceptance.csv) · [交接演练](../start/handoff.md) | 按入口和运行编号留档。未测、失败、未知来源仍可见 |
 | 想重算原结论 | [证据与复算](../evidence/README.md) · [图录](../evidence/pictures.md) · [逐条出处](../evidence/catalog.csv) · [组件与授权](../NOTICE.md) | 能分清随书实测、原项目记录、源码推断和还需要谁确认 |
 
 ## 只读需要的章节
 
-**新增**　[16 曲面与零件](../manual/16-shape.md) · [17 材质与总装](../manual/17-binding.md) · [18 车辆系统](../manual/18-systems.md) · [19 实机采集](../manual/19-capture.md)
+**运营与雨天**　[20 原文、K++、RD24](../manual/20-signs.md) · [21 IBIS](../manual/21-ibis.md) · [22 报站](../manual/22-announcements.md) · [23 双雨刮与雨膜](../manual/23-wipers.md)
+
+**生产方法**　[16 曲面与零件](../manual/16-shape.md) · [17 材质与总装](../manual/17-binding.md) · [18 车辆系统](../manual/18-systems.md) · [19 实机采集](../manual/19-capture.md)
 
 **建车**　[01 目录与加载](../manual/01-runtime.md) · [02 尺寸与车身](../manual/02-proportions.md) · [03 内饰与程序化建模](../manual/03-cabin.md) · [04 O3D、UV、轴与导入](../manual/04-export.md)
 
@@ -47,6 +49,7 @@ python -B -X utf8 tools/find.py F61 --full
 python -B -X utf8 tools/find.py L23 --full
 python -B -X utf8 tools/workshop.py doctor
 python -B -X utf8 tools/selftest.py
+python -B -X utf8 tools/test_transit.py
 ```
 
 **第一次接手**，只读开工页与调查章，定位环境和目标配置。**第二次回来**，优先读本车 `resume.md`、最新实验和当前差异。搜索输出含相对路径与行号，按需读取局部。问题编号 F，证据编号放在〔〕中，验收编号以 [验收表](../templates/acceptance.csv) 为准。不要把范例的过关记录填进自己车辆的验收表。
@@ -55,4 +58,4 @@ python -B -X utf8 tools/selftest.py
 
 原工坊以 openOMSI 0.3.62 与 K9B R06 为基准。合订版加入创维 NJL6108EVF 两批车型至 RC1 复制版，后期引擎验证基于 0.3.64。历史阶段另标版本。跨引擎、轮胎、驱动、门机或控制器时，保留验证方法，重新取证参数与兼容性。每个试验写入自己的新目录，已发布车辆、素材、旧包和玩家安装保留原样。
 
-`site/` 只负责网页。维护者在工作副本调整 Markdown、CSV 或图表后，用 Python-Markdown 3.8 执行 `python -B -X utf8 site/build.py`。变更随书证据时先核实来源并更新 `evidence/catalog.csv` 对应项；完成审阅后再按 `manifest.json` 原格式更新每个成员的字节数和 SHA-256，执行 `verify_kit.py --replay`。可移植性与审查方法见 [交接演练](../start/handoff.md)。随书校验表只对应本次交接，不能用重新计算的表来证明原版未变。
+`site/` 只负责网页。维护者在工作副本调整 Markdown、CSV 或图表后，用 Python-Markdown 3.8 执行 `python -B -X utf8 site/build.py`。若本机有 Node.js，构建时会一并检查阅读器脚本语法。没有 Node.js 仍可生成索引，请在浏览器中点开章节、故障链接和来源弹窗。变更随书证据时先核实来源并更新 `evidence/catalog.csv` 对应项；完成审阅后再按 `manifest.json` 原格式更新每个成员的字节数和 SHA-256，执行 `verify_kit.py --replay`。可移植性与审查方法见 [交接演练](../start/handoff.md)。随书校验表只对应本次交接，不能用重新计算的表来证明原版未变。

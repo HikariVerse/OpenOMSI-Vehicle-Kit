@@ -1,0 +1,74 @@
+{
+  "format": "vehicle-kit.service-summary.1",
+  "scope": "两车 1.1 修订与工具包移植核查。汇总离线结果，未随附原车、地图、图像、音频、脚本执行器或日志。未在本轮启动游戏。",
+  "models": ["K9B", "NJL6108EVF"],
+  "entries_in_model_order": [7, 9],
+  "package_audit": {
+    "method": "解压旧候选后按入口运行 service_check，分别核对数值和字符串。旧包每车型另抽首个入口只查 tx_ 作对照。当前发布暂存树和本机安装分别复核。",
+    "prefixes": ["tx_", "txv_"],
+    "required_triggers": ["cp_microphone", "cp_microphone_off", "IBIS_vor", "IBIS_sync"],
+    "old_candidates": {
+      "entries_checked": 16,
+      "entries_failing": 16,
+      "missing_numbers_per_entry": 10,
+      "missing_strings_per_entry": 9,
+      "single_prefix_control_entries": 2,
+      "single_prefix_control_findings": 0
+    },
+    "current_staged_entries": 16,
+    "current_staged_findings": 0,
+    "current_installed_entries": 16,
+    "current_installed_findings": 0,
+    "limitation": "后期版本还删除了部分功能。应按每个版本实际引用的变量集合检验。静态检查不验证按键映射及扬声器。"
+  },
+  "signs": {
+    "method": "本地样本用 examples/signs.py 解码。RD24 另用数组旋转、补零、循环移位逐点比对全屏及侧裁。原工程严格脚本回放另查前两帧、换向及续页。",
+    "krueger_128x32": 355,
+    "krueger_256x64": 309,
+    "krueger_gap_rows": 14449,
+    "rd24_images": 177,
+    "rd24_width_above_220": 0,
+    "rd24_reference_ticks": [0, 1, 5, 37],
+    "rd24_full_and_side_masks_compared": 1416,
+    "full_dots": 4224,
+    "side_dots": 2688,
+    "requests_per_entry": 64,
+    "k9b_text_layouts": 3,
+    "rd24_page_sequence": [681, 1681, 681],
+    "passenger_target_and_krueger_unchanged": true
+  },
+  "service": {
+    "method": "原工程离线脚本回放。教学 17 路检查每个入口的路序、终点码、站数及原始 ID。两张配音地图另核预报、到站、门动作、Q、重播的文件存在性与请求次数。",
+    "lesson_entries": 16,
+    "lesson_trip_sequence": [1701, 1701, 1701, 1701, 1702],
+    "lesson_events": ["设线", "按下", "长按后释放", "再按", "换向"],
+    "lesson_stop_ids": ["North Gate", "Pier1", "Pier1", "Museum", "Museum"],
+    "lesson_audio_supplied": false,
+    "map_routes": ["金河 30-1", "深圳 90-1"],
+    "entry_route_replays": 32,
+    "expected_cumulative_audio_requests": [1, 1, 2, 2, 3, 4, 4, 5, 6],
+    "limitation": "文件存在和触发次数不证明播放成功、音量或中文字体覆盖。"
+  },
+  "wipers": {
+    "method": "原工程离线重算。读取候选网格、动画和 UV，使用同相位三角面分离轴间隙下界和玻璃正面投影面积。数组按 models 排列。",
+    "samples_per_entry": 881,
+    "poses_per_model": 601,
+    "control_points_per_blade": 33,
+    "nominal_length_mm_before": [914, 819],
+    "nominal_length_mm_after": [1051, 942],
+    "horizontal_overlap_mm_approx": [820, 505],
+    "vertical_offset_mm_approx": [109, 95],
+    "angles_abs_deg": [[67.5, 73], [68.5, 76.5]],
+    "phase_delay": [0.138, 0.132],
+    "swept_union_m2": [1.550430, 1.615978],
+    "swept_shared_m2": [0.328095, 0.141667],
+    "sampled_lower_bound_mm": [9.11, 17.0],
+    "bound_capped_at_mm": 17,
+    "half_relative_step_mm": [4.55, 4.49]
+  },
+  "rain_sound": {
+    "method": "创维两批项目历史离线处理记录。各数组为修改前、修改后整段单声道 PCM16、48 kHz 实频谱模平方在 3 kHz 以上的占比。未重新试听。",
+    "roof_percent": [29.75, 2.64],
+    "windscreen_percent": [38.20, 7.20]
+  }
+}

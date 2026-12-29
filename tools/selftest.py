@@ -510,7 +510,11 @@ class Tests(unittest.TestCase):
     def test_handoff_not_pass(self):
         project,folder,stamp=self.ledger()
         result=handoff.check(project,folder)
-        self.assertEqual(stamp['tests'],60)
+        expected=handoff.table(workshop.HOME/'templates/acceptance.csv','id')
+        self.assertEqual(len(expected),72)
+        self.assertIn('DOOR-01', expected)
+        self.assertTrue({f'T{i:02d}' for i in range(61,73)} <= expected.keys())
+        self.assertEqual(stamp['tests'],len(expected))
         self.assertEqual(result['counts'],{'待测':stamp['tests']})
         self.assertGreater(result['issues'],stamp['tests'])
         path=folder/'matrix.csv'
@@ -601,6 +605,12 @@ class Tests(unittest.TestCase):
             g.write('0.5,frame\n')
         with self.assertRaises(ValueError):
             measure(f,0,1.001)
+
+
+def load_tests(loader, tests, pattern):
+    import test_transit
+    tests.addTests(loader.loadTestsFromModule(test_transit))
+    return tests
 
 
 if __name__=='__main__':

@@ -229,3 +229,18 @@ python -B -X utf8 tools/workshop.py verify "$project/release/rc01" --content $tr
 | 性能对照〔P10〕〔P11〕 | `trace` 同窗和反序对照、`audit` 区分引用与唯一文件 | 特定显卡传感器、逐项消融、启用状态和几何分组 |
 | 声音制作和试验〔S03〕〔S04〕〔U05〕〔S05〕〔S06〕 | `record`、`mix`、`soundcheck` | 录音许可、旧素材、切点、曲线、事件与扬声器评价 |
 | 私有投放、增量检查、重建〔U07〕〔U08〕〔U09〕〔U10〕〔U11〕〔U13〕 | `mount`、`stage`、`handoff`、`pack` 和 `verify` | 批准覆盖集、补丁应用器、操作说明和每辆车的完成判据 |
+
+## 三种电显、IBIS、报站和双雨刮
+
+```powershell
+python -B -X utf8 tools/test_transit.py
+python -B -X utf8 tools/service_check.py ./Install --vehicle Demo --prefix tx_ --prefix txv_ --trigger cp_microphone --trigger cp_microphone_off --trigger IBIS_vor --trigger IBIS_sync
+python -B -X utf8 examples/signs.py k++ ./hd.png
+python -B -X utf8 examples/signs.py rd24 ./scroll.png --tick 5 --side
+```
+
+- [专项测试](test_transit.py) 只用标准库，已并入 `tools/selftest.py`。可追加 `Signs`、`Service` 或 `Wipers` 单独运行。只检查教学输入、合成对照和参考代码。
+- [入口检查](service_check.py) 只读 `Install/Vehicles/Demo` 下的全部 `.bus`。替换根目录、车辆目录名、私有前缀和必需触发器。每个 `--prefix` 匹配脚本读取及写入，区分数值和字符串。自有前缀无引用也报告错误。每个入口输出一行 JSON，行号从 1 起，0 表示整个入口。退出 0 表示指定范围无异常，1 表示存在错误，2 表示需复核或参数与输入问题。
+- 输入默认 `utf-8-sig`，按需传 `--encoding`。使用与 [audit.py](audit.py) 相同的入口引用及脚本扫描，包含入口直接引用的缺文件和脚本结构问题。没有执行宏，不深入扫描模型，不猜测动态变量、复杂包含、混合编码和玩家键位。品牌差分先合到独立完整副本再检查。实际声音还要做[按键、班次、录音和混音核查](../manual/22-announcements.md)。
+- [图片检查](../examples/signs.py) 命令行需要 Pillow。按两车使用的协议读一张本地图片。K++ 输出控制缝范围和待遮行。RD24 第 0 步为完整首帧，`--side` 只看右 112 列。参数 `--tick` 计滚动步数。命令不解析 HOF 或模拟材质、背光和帧率。详见[排版和点阵规则](../manual/20-signs.md)。
+- [IBIS 和按键](../examples/service.py) 与[雨刮几何](../examples/wipers.py) 是可导入的参考函数。前者接收已归一化的物理站，后者接收三维线段、通过相位或固定玻璃网格。两者均不读取游戏安装。

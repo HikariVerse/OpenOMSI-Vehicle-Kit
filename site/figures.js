@@ -126,7 +126,7 @@ function atlasRow(h){
  return `<figure class="chart"><div class="figtag">K9B / 公开候选展示 · 非下文历史编号原图</div><div class="photos">`+
  [['boarding','上客'],['aisle','过道'],['cab','驾驶位']].map(([k,v])=>{
  const url='showcase/k9b-'+k+(k==='cab'?'.png':'.jpg');
- return `<button class="shot" data-img="`{url}" data-title="`{v}"><img loading="lazy" src="`{url}" alt="`{v}"></button>`
+ return `<button class="shot" data-img="${url}" data-title="${v}"><img loading="lazy" src="${url}" alt="${v}"></button>`
  }).join('')+'</div></figure>'
 }
 function aisleView(){

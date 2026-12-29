@@ -4,6 +4,8 @@ import html
 import json
 import posixpath
 import re
+import shutil
+import subprocess
 import sys
 
 import markdown
@@ -85,6 +87,14 @@ def make():
         panels={k:[v['expected'],counter['frames'][k]['read']] for k,v in proof['frames'].items()})
     t='window.BOOK='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</script','<\\/script')+';\n'
     (HERE/'data.js').write_text(t,encoding='utf8',newline='\n')
+    # An invalid figure helper breaks every chapter, even with a valid index.
+    node=shutil.which('node')
+    if node:
+        for script in sorted(HERE.glob('*.js')):
+            subprocess.run([node,'--check',str(script)],check=True)
+        print('reader JavaScript syntax OK')
+    else:
+        print('Node.js unavailable, reader JavaScript syntax not checked')
     print(len(docs),'documents,',len(blocks),'searchable items,',len(t.encode()),'bytes')
 if __name__=='__main__':
     make()

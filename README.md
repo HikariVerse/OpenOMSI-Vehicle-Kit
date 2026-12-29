@@ -8,7 +8,20 @@
 
 这是从两轮纯电动公交 Mod 研发中整理的社区工具包。开发者和 AI Agent 可以从中取得 **Blender 程序化建模代码、O3D 工具、OpenOMSI 配置与脚本片段、采集方法和带原始读数的复盘**。整车模型、车辆专属源码、原始参考资料和车包仍由各自项目管理。
 
-> **当前状态**　原方法用于 K9B 和创维项目。新提取的接口、示例和组合流程尚未验证。这里没有可直接运营的整车，也不包含游戏。车辆截图为两轮项目的历史画面，[单独保留权利](showcase/RIGHTS.md)。
+> **当前状态**　原方法用于 K9B 和创维项目。第 20–23 章附有可复跑的离线检查，覆盖范围见[核查记录](evidence/service-record.json)。其余提取接口与组合安装仍需单独验证。这里没有可直接运营的整车，也不包含游戏。车辆截图为两轮项目的历史画面，[单独保留权利](showcase/RIGHTS.md)。
+
+## 从一趟 17 路看懂本次修订
+
+打开[双语教学 HOF](examples/lesson-17.hof)，用 `01700` 和 `01` 设线。第二站屏幕显示「一号码头」，录音仍按 `Pier1` 查询。试着把前牌改成首末站、侧牌留 K++、后牌切 RD24，再按一次 Q。哪些值应该变，哪些必须保持，四章分别给出做法和反例。
+
+| 要解决的问题 | 开发手册 | 可执行示例 |
+|---|---|---|
+| 三块外牌如何混用，为什么车内仍是英文 | [20 原生文字、K++ 和 RD24](manual/20-signs.md) | [查图、控制缝与点阵](examples/signs.py) |
+| 手动设线、跟班和校站如何交接 | [21 IBIS](manual/21-ibis.md) | [路序匹配与位置保持](examples/service.py) |
+| Q 长按、进出站、缺音或打包后无声 | [22 报站](manual/22-announcements.md) | [逐入口变量检查](tools/service_check.py) |
+| 两支雨刮怎样错开，雨滴何时重画 | [23 双雨刮、雨膜和雨声](manual/23-wipers.md) | [间隙和扫区](examples/wipers.py) |
+
+在仓库根运行 `python -B -X utf8 tools/test_transit.py`，只需 Python 标准库。教学文件留在 `examples`，没有配套地图、音频或图牌。检查自己的图片时另需 Pillow。
 
 ## 三种开始方式
 
@@ -79,8 +92,8 @@ print(post.key, len(post.faces))
 K9B 的历史基线为 openOMSI 0.3.62，创维后期为 0.3.64。建模记录使用 Blender 5.2.1 LTS。静态命令多用标准库。专项模块按需使用 NumPy、SciPy、Pillow、SoundFile 和可选的 Numba。独立桌面窗口采集需要 Windows 与 pywin32。详见[依赖和致谢](NOTICE.md)。
 
 ```text
-19 章技术手册   /   6 章 Agent 指南   /   7 篇双车复盘
-82 条故障案例   /   60 项验收条件     /   8 个基础练习
+23 章技术手册   /   6 章 Agent 指南   /   7 篇双车复盘
+94 条故障案例   /   72 项验收条件     /   8 个基础练习
 ```
 
 [故障库](issues/README.md) · [验收表](templates/acceptance.csv) · [测试证据](evidence/README.md) · [贡献指南](CONTRIBUTING.md) · [本轮增量](start/changes.md)

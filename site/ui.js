@@ -15,7 +15,7 @@ const labels={
  'evidence/evf':'创维证据与复算','start/prompt':'三行开工提示词','start/README':'新项目的第一小时','start/handoff':'交接演练与边界',
  'examples/README':'校准台八个练习','tools/README':'工具命令与限制','templates/README':'工程模板与记录','issues/README':'故障检索方法','evidence/pictures':'36 幅历史画面索引','evidence/README':'实测与复算','start/map':'完整阅读路线','start/changes':'生产源码对照表','README.en':'English','LICENSING':'授权范围','LICENSE-DOCS':'文档与教学授权','showcase/RIGHTS':'展示素材声明','CONTRIBUTING':'参与贡献','README':'总索引','NOTICE':'来源与使用边界'};
 [['review',['立项与白车身','七车装配与返工','性能与功能回归','R06 交付与遗留','创维双批次平台','试驾问题与返修','长停、过缝与声音']],
- ['manual',['加载与运行机制','尺寸、底盘与车身','客室与驾驶台','导出、UV 与转轴','脚本与上电','门控与动画','电显与乘客','物理与驾驶','触发与混音','雨、灯与吊环','涂装与选配','测试与验收','来源与授权','存储治理与复原','独立构建与覆盖安装','曲面与零件构造','材质与增量总装','门机、客流与声源','采集与性能归因']],
+ ['manual',['加载与运行机制','尺寸、底盘与车身','客室与驾驶台','导出、UV 与转轴','脚本与上电','门控与动画','电显与乘客','物理与驾驶','触发与混音','雨、灯与吊环','涂装与选配','测试与验收','来源与授权','存储治理与复原','独立构建与覆盖安装','曲面与零件构造','材质与增量总装','门机、客流与声源','采集与性能归因','原文、K++ 与 RD24','IBIS 设线与跟班','报站与声音定位','双雨刮、雨膜与雨声']],
  ['agent',['开工前调查','从建模到装配','定位与调试','断点恢复','发布与签收','双项目全流程']]].forEach(([k,a])=>{paths[k].forEach((x,i)=>labels[x]=String(i+1).padStart(2,'0')+'　'+a[i])});
 const navLinks=[['','首页'],['review','开发复盘'],['manual','技术手册'],['agent','Agent 手册'],['cases','故障库'],['library','工具与证据']];
 const tasks=[
@@ -173,7 +173,7 @@ function renderHits(){
  const label=kindNames[h.kind]+' '+(h.code.includes('#')?'':h.code);
  return `<a class="hit ${i===0?'highlight':''}" href="#/${dest(h)}"><small>${label}</small><div><b>${esc(h.name)}</b><span>${esc(snip.slice(0,91)||h.path)}</span></div></a>`;
  }).join('')||'<div class="nohits">试试相关部件、症状、文件名或切换为全部范围。</div>':
- `<div class="nohits">常用检索<div>${['车门开了人不上车','玻璃发白','方向盘','电机声69以后没了','门阀','涂装白边','F61','DOOR-01'].map(x=>`<button data-eg="${x}">${x}</button>`).join('')}</div></div>`;
+ `<div class="nohits">常用检索<div>${['车门开了人不上车','玻璃发白','方向盘','电机声69以后没了','门阀','涂装白边','RD24','IBIS 设线','长按 Q','雨刮重叠','F61','DOOR-01'].map(x=>`<button data-eg="${x}">${x}</button>`).join('')}</div></div>`;
  by('hits').scrollTop=0;
 }
 function searchOpen(){
