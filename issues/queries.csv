@@ -68,3 +68,13 @@ manual,IBIS 设线,manual/21-ibis
 manual,长按 Q,manual/22-announcements
 manual,加长双雨刮,manual/23-wipers
 test,发布包变量登记,T69
+case,雨刮最高点支臂像折断,F95
+case,换车接管后中屏变暗,F96
+case,自定义号牌后后牌或喷字仍是旧号,F97
+case,乘客卡门关不上,F98
+case,方向盘隐藏后无法恢复,F99
+manual,切车第一帧,manual/24-instruments
+manual,动态车牌,manual/25-plates
+manual,乘客卡门,manual/26-cab-release
+test,双气压针启动,T74
+test,前后与喷字一致,T77

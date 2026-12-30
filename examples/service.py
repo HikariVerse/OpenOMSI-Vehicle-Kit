@@ -1,4 +1,4 @@
-"""Small reference state machines for IBIS and PA. No map or audio assets.
+"""Route matching and historical physical-stop experiments. Use handover.Entries for B7/B8.
 
 Input indices are zero-based physical stops, already stripped of confirmed TT
 padding. Instantiate a fresh cursor when the active service changes.

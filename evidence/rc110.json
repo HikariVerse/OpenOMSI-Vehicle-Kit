@@ -1,0 +1,85 @@
+{
+  "scope": "K9B and NJL6108EVF, RC 1.1 final straight-arm and handover revision. Summarized from local vehicle checks. No simulator session.",
+  "candidate_sha256": {
+    "K9B-BrandPack.zip": "9f91fd37d6a8a56128c877f40266a08a612d8f8b9660808de1f4f4c791cbbeb4",
+    "K9B-v1.1.0-rc.1.zip": "f44e455f9e6a1212d6dace8a6fe7d5c0edaa5497bed8dcad16fd3a05465be71f",
+    "NJL6108EVF-BrandPack.zip": "696d75cfd35539e94eb7bdc063309b9d9c37b885e607d365b41347ba8d4e89fa",
+    "NJL6108EVF-v1.1.0-rc.1.zip": "5aea81f0b4b21ba3b5aeb0e72dcf0d46610331edb97c81a4e60083d69ef10cf7"
+  },
+  "vehicle_checks": {
+    "entries": {
+      "K9B": 7,
+      "NJL6108EVF": 9,
+      "with_and_without_brand": 32
+    },
+    "announcements": {
+      "reference": "K8 B8 dynamic comparison, K8 B7 and K9 B7 code comparison. K8 silent-forward condition.",
+      "unit": "one raw HOF entry",
+      "panel_sequences_per_entry": 9,
+      "back_presses_per_entry": 18,
+      "automatic_and_microphone_independent": true
+    },
+    "wipers": {
+      "poses": 601,
+      "joint_keys": 33,
+      "weather_frames_per_entry": 881,
+      "clearance_test_cap_mm": 17,
+      "order": [
+        "K9B",
+        "NJL6108EVF"
+      ],
+      "minimum_sampled_clearance_lower_bound_mm": [
+        17,
+        17
+      ],
+      "half_step_estimate_mm": [
+        5.35,
+        5.15
+      ],
+      "tip_inclination_deg": [
+        [
+          88.6,
+          88.7
+        ],
+        [
+          89.7,
+          88.8
+        ]
+      ],
+      "projected_union_m2": [
+        1.772696,
+        1.795051
+      ],
+      "projected_overlap_m2": [
+        0.335783,
+        0.131769
+      ]
+    },
+    "tft": {
+      "vehicle": "K9B",
+      "configs": 14,
+      "levels": 3,
+      "blank_texture_recreated_on_first_player_frame": true,
+      "changed_pixels_static_input": 0,
+      "display_only_estimates": [
+        "coolant 1/2",
+        "LV voltage"
+      ]
+    },
+    "plates": {
+      "script_steps": 4000,
+      "layouts": 128
+    },
+    "wheel": {
+      "camera_families": 3,
+      "cap_probe_rays_each": 5,
+      "centered": true
+    },
+    "door_sensor_states_per_configuration": 33
+  },
+  "limits": [
+    "Synthetic examples do not contain the vehicles or execute their scripts.",
+    "Physical keyboard, mouse picking, sound mix, passenger behavior and in-game rendering still require user testing.",
+    "Earlier service-record.json describes prior iterations, not the current row cursor or blade dimensions."
+  ]
+}

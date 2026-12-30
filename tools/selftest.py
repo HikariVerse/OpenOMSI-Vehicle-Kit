@@ -511,7 +511,7 @@ class Tests(unittest.TestCase):
         project,folder,stamp=self.ledger()
         result=handoff.check(project,folder)
         expected=handoff.table(workshop.HOME/'templates/acceptance.csv','id')
-        self.assertEqual(len(expected),72)
+        self.assertEqual(len(expected),81)
         self.assertIn('DOOR-01', expected)
         self.assertTrue({f'T{i:02d}' for i in range(61,73)} <= expected.keys())
         self.assertEqual(stamp['tests'],len(expected))
@@ -608,6 +608,8 @@ class Tests(unittest.TestCase):
 
 
 def load_tests(loader, tests, pattern):
+    import test_handover
+    tests.addTests(loader.loadTestsFromModule(test_handover))
     import test_transit
     tests.addTests(loader.loadTestsFromModule(test_transit))
     return tests

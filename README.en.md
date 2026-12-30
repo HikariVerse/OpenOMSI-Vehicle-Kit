@@ -10,6 +10,10 @@ A workshop for building, inspecting and preparing bus mods for OpenOMSI. Two ele
 
 **Status** · The source techniques have a production history. Chapters 20–23 include offline checks with a [scope and results summary](evidence/service-record.json). Other extracted APIs and end-to-end installations still require validation. Historical evidence describes the earlier projects. The detailed handbook is primarily in Chinese.
 
+## Handover and release workflow
+
+Start with [the release checklist](manual/26-cab-release.md), [instrument redraw](manual/24-instruments.md) and [dynamic plates](manual/25-plates.md). The revised [B7/B8 announcement guide](manual/22-announcements.md) counts original HOF entries. A timetable change and a microphone edge can both advance the cursor. Doors do not advance it. Run `python -B -X utf8 tools/test_handover.py` for synthetic examples. The [candidate report](evidence/rc110.json) distinguishes vehicle checks from simulator validation. The earlier service record predates the cursor and wiper changes.
+
 ## Follow a service through the vehicle
 
 The [fictional line 17 depot](examples/lesson-17.hof) separates displayed Chinese names from stop IDs and sound filenames. Follow the [native text, K++ and RD24 displays](manual/20-signs.md), [IBIS route and timetable control](manual/21-ibis.md) and [announcement events](manual/22-announcements.md). A [wiper repair guide](manual/23-wipers.md) covers stagger, clearance, overlapping sweeps and rain audio.
