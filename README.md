@@ -10,6 +10,8 @@
 
 > **当前状态**　原方法用于 K9B 和创维项目。第 20–26 章提供开发流程和离线示例。对照[本轮候选记录](evidence/rc110.json)与[早期实验](evidence/service-record.json)，整车渲染与听感仍需试驾。其余提取接口与组合安装仍需单独验证。这里没有可直接运营的整车，也不包含游戏。车辆截图为两轮项目的历史画面，[单独保留权利](showcase/RIGHTS.md)。
 
+**建模与视觉回归**　从[曲面放样、轮端剖面与灯腔](manual/16-shape.md)入手，再用[一扇窗和一个灯位校准材质](manual/17-binding.md)。[第 19 章](manual/19-capture.md)演示如何用 `wheel_residuals` 对齐同侧两轮心，按投影轴距衡量门角、窗柱的偏移，以及用 `measure(..., regions=...)` 比较同机位截图的局部变化。可用 `python -B tools/test_frames.py` 运行[合成数据测试](tools/test_frames.py)，需 NumPy 和 Pillow。
+
 ## 从一趟 17 路看懂本次修订
 
 **[按开发顺序走一遍两车更新](manual/26-cab-release.md)**　从入口表到雨夜验收。查切车中屏、门检、方向盘和动态车牌可直接搜索 F95–F99。

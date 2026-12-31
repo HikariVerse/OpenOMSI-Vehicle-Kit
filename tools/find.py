@@ -29,7 +29,7 @@ def catalog():
         if (HOME/name).exists():
             yield from chapters(HOME/name,'start')
     for kind in ('start','agent','manual','review','examples','templates','issues','tools','evidence'):
-        for f in sorted((HOME/kind).glob('*.md')):
+        for f in sorted((HOME/kind).glob('*.md'), key=lambda f: (f.name.casefold(), f.name)):
             yield from chapters(f,kind)
     for i,row in enumerate(rows('issues/cases.csv'),2):
         body='\n'.join(k+'  '+row[k] for k in ('判定','适用','初判','原因或边界','如何定位','处理','如何预防','验证','来源'))
